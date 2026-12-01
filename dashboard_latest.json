@@ -1,453 +1,454 @@
 {
   "region": {
-    "day_amt": 15359.0,
-    "month_amt": 1512263.99,
-    "wk28_amt": 15359.0,
-    "day_target": 25000.0,
-    "month_target": 1800000.0,
-    "day_rate": 61.44,
-    "month_rate": 84.01,
-    "day_yoy_pct": -78.12,
-    "month_yoy_pct": -20.09,
-    "day_jd": 1.3,
-    "day_kdj": 332.87,
-    "np_day_amt": 189.0,
-    "np_month_amt": 118708.12,
-    "np_day_qty": 1,
-    "np_month_qty": 116,
-    "np_day_pct": 1.23,
-    "np_month_pct": 7.85,
-    "xc_day_amt": 588.0,
-    "xc_month_amt": 33459.34,
-    "xc_day_qty": 2,
-    "xc_month_qty": 218,
-    "xc_day_pct": 3.83,
-    "xc_month_pct": 2.21,
+    "day_amt": 6863.0,
+    "month_amt": 6863.0,
+    "wk28_amt": 22222.0,
+    "day_target": 0.0,
+    "month_target": 0.0,
+    "day_rate": Infinity,
+    "month_rate": Infinity,
+    "day_yoy_pct": 0,
+    "month_yoy_pct": 0,
+    "day_jd": 1.21,
+    "day_kdj": 537.29,
+    "np_day_amt": 0.0,
+    "np_month_amt": 0.0,
+    "np_day_qty": 0,
+    "np_month_qty": 0,
+    "np_day_pct": 0.0,
+    "np_month_pct": 0.0,
+    "xc_day_amt": 89.0,
+    "xc_month_amt": 89.0,
+    "xc_day_qty": 1,
+    "xc_month_qty": 1,
+    "xc_day_pct": 1.3,
+    "xc_month_pct": 1.3,
     "qj_day_amt": 0.0,
-    "qj_month_amt": 620.24,
+    "qj_month_amt": 0.0,
     "qj_day_qty": 0,
-    "qj_month_qty": 7,
+    "qj_month_qty": 0,
     "qj_day_pct": 0.0,
-    "qj_month_pct": 0.04,
+    "qj_month_pct": 0.0,
     "qj_recommend_day_amt": 0.0,
-    "qj_recommend_month_amt": 425.24,
-    "mx_day_amt": 588.0,
-    "mx_month_amt": 41185.33,
+    "qj_recommend_month_amt": 0.0,
+    "mx_day_amt": 718.0,
+    "mx_month_amt": 718.0,
     "mx_day_qty": 2,
-    "mx_month_qty": 199,
-    "mx_day_pct": 3.83,
-    "mx_month_pct": 2.72,
-    "d11_day_amt": 875.62,
-    "d11_month_amt": 62672.54,
-    "d11_day_qty": 4,
-    "d11_month_qty": 235,
-    "d11_day_pct": 5.7,
-    "d11_month_pct": 4.14,
-    "yj_day_amt": 427.62,
-    "yj_month_amt": 58783.78,
-    "yj_day_qty": 2,
-    "yj_month_qty": 208,
-    "yj_day_pct": 2.78,
-    "yj_month_pct": 3.89,
-    "lt78_day_amt": 1418.57,
-    "lt78_month_amt": 132958.6,
-    "lt78_day_qty": 6,
-    "lt78_month_qty": 382,
-    "lt78_day_pct": 9.24,
-    "lt78_month_pct": 8.79,
-    "day_flow": 0,
-    "day_conv": 0.0
+    "mx_month_qty": 2,
+    "mx_day_pct": 10.46,
+    "mx_month_pct": 10.46,
+    "d11_day_amt": 210.61,
+    "d11_month_amt": 210.61,
+    "d11_day_qty": 1,
+    "d11_month_qty": 1,
+    "d11_day_pct": 3.07,
+    "d11_month_pct": 3.07,
+    "yj_day_amt": 210.61,
+    "yj_month_amt": 210.61,
+    "yj_day_qty": 1,
+    "yj_month_qty": 1,
+    "yj_day_pct": 3.07,
+    "yj_month_pct": 3.07,
+    "lt78_day_amt": 1716.0,
+    "lt78_month_amt": 1716.0,
+    "lt78_day_qty": 4,
+    "lt78_month_qty": 4,
+    "lt78_day_pct": 25.0,
+    "lt78_month_pct": 25.0,
+    "day_flow": 72,
+    "day_conv": 19.4,
+    "day_cnt_pos": 14
   },
   "store_flow": {
-    "扬州万象汇": null,
-    "扬州京华城": null,
-    "扬州江都金鹰": null,
-    "泰州万象城": null,
-    "淮安新亚": null,
-    "淮安万象城": null
+    "扬州万象汇": 9,
+    "扬州京华城": 16,
+    "扬州江都金鹰": 4,
+    "泰州万象城": 24,
+    "淮安新亚": 5,
+    "淮安万象城": 14
   },
   "stores": {
     "扬州万象汇": {
-      "day_amt": 1687.0,
-      "wk28_amt": 1687.0,
-      "month_amt": 281432.3,
-      "day_target": 4300.0,
-      "month_target": 310000.0,
-      "day_rate": 39.23,
-      "month_rate": 90.78,
-      "day_yoy_pct": -85.35,
-      "month_yoy_pct": -21.25,
-      "day_jd": 1.33,
-      "day_kdj": 219.22,
-      "day_cnt": 9,
-      "day_flow": null,
-      "day_conv": null,
-      "day_lt_amt": 229.0,
+      "day_amt": 1492.0,
+      "wk28_amt": 3179.0,
+      "month_amt": 1492.0,
+      "day_target": 0.0,
+      "month_target": 0.0,
+      "day_rate": Infinity,
+      "month_rate": Infinity,
+      "day_yoy_pct": null,
+      "month_yoy_pct": null,
+      "day_jd": 1.0,
+      "day_kdj": 497.33,
+      "day_cnt": 3,
+      "day_flow": 9,
+      "day_conv": 33.3,
+      "day_lt_amt": 629.0,
       "day_lt_qty": 1,
-      "month_lt_amt": 25885.16,
-      "month_lt_qty": 60,
+      "month_lt_amt": 629.0,
+      "month_lt_qty": 1,
       "day_mx_amt": 0.0,
-      "month_mx_amt": 6557.24,
-      "day_d11_amt": 229.0,
-      "month_d11_amt": 9751.94,
-      "day_d11_qty": 1,
-      "month_d11_qty": 30,
+      "month_mx_amt": 0.0,
+      "day_d11_amt": 0.0,
+      "month_d11_amt": 0.0,
+      "day_d11_qty": 0,
+      "month_d11_qty": 0,
       "day_yj_amt": 0.0,
-      "month_yj_amt": 11531.96,
+      "month_yj_amt": 0.0,
       "day_yj_qty": 0,
-      "month_yj_qty": 29,
-      "day_lt78_amt": 229.0,
-      "month_lt78_amt": 25885.16,
+      "month_yj_qty": 0,
+      "day_lt78_amt": 629.0,
+      "month_lt78_amt": 629.0,
       "day_lt78_qty": 1,
-      "month_lt78_qty": 60,
-      "lt78_sold_count": 23,
+      "month_lt78_qty": 1,
+      "lt78_sold_count": 1,
       "day_np_amt": 0.0,
       "day_np_qty": 0,
-      "month_np_amt": 35820.53,
-      "month_np_qty": 25,
+      "month_np_amt": 0.0,
+      "month_np_qty": 0,
       "day_xc_amt": 0.0,
       "day_xc_qty": 0,
-      "month_xc_amt": 5862.98,
-      "month_xc_qty": 29,
+      "month_xc_amt": 0.0,
+      "month_xc_qty": 0,
       "day_qj_amt": 0.0,
       "day_qj_qty": 0,
-      "month_qj_amt": 119.0,
-      "month_qj_qty": 1
+      "month_qj_amt": 0.0,
+      "month_qj_qty": 0
     },
     "扬州京华城": {
-      "day_amt": 4040.0,
-      "wk28_amt": 4040.0,
-      "month_amt": 341994.94,
-      "day_target": 7100.0,
-      "month_target": 500000.0,
-      "day_rate": 56.9,
-      "month_rate": 68.4,
-      "day_yoy_pct": -81.59,
-      "month_yoy_pct": -31.55,
-      "day_jd": 1.25,
-      "day_kdj": 505.0,
-      "day_cnt": 8,
-      "day_flow": null,
-      "day_conv": null,
-      "day_lt_amt": 269.0,
-      "day_lt_qty": 1,
-      "month_lt_amt": 30653.41,
-      "month_lt_qty": 85,
+      "day_amt": 1676.0,
+      "wk28_amt": 5716.0,
+      "month_amt": 1676.0,
+      "day_target": 0.0,
+      "month_target": 0.0,
+      "day_rate": Infinity,
+      "month_rate": Infinity,
+      "day_yoy_pct": null,
+      "month_yoy_pct": null,
+      "day_jd": 1.6,
+      "day_kdj": 335.2,
+      "day_cnt": 5,
+      "day_flow": 16,
+      "day_conv": 31.2,
+      "day_lt_amt": 458.0,
+      "day_lt_qty": 2,
+      "month_lt_amt": 458.0,
+      "month_lt_qty": 2,
       "day_mx_amt": 0.0,
-      "month_mx_amt": 4499.64,
-      "day_d11_amt": 0.0,
-      "month_d11_amt": 13662.32,
-      "day_d11_qty": 0,
-      "month_d11_qty": 46,
-      "day_yj_amt": 0.0,
-      "month_yj_amt": 16073.4,
-      "day_yj_qty": 0,
-      "month_yj_qty": 46,
-      "day_lt78_amt": 269.0,
-      "month_lt78_amt": 30653.41,
-      "day_lt78_qty": 1,
-      "month_lt78_qty": 85,
-      "lt78_sold_count": 26,
+      "month_mx_amt": 0.0,
+      "day_d11_amt": 210.61,
+      "month_d11_amt": 210.61,
+      "day_d11_qty": 1,
+      "month_d11_qty": 1,
+      "day_yj_amt": 210.61,
+      "month_yj_amt": 210.61,
+      "day_yj_qty": 1,
+      "month_yj_qty": 1,
+      "day_lt78_amt": 458.0,
+      "month_lt78_amt": 458.0,
+      "day_lt78_qty": 2,
+      "month_lt78_qty": 2,
+      "lt78_sold_count": 2,
       "day_np_amt": 0.0,
       "day_np_qty": 0,
-      "month_np_amt": 34982.73,
-      "month_np_qty": 32,
+      "month_np_amt": 0.0,
+      "month_np_qty": 0,
       "day_xc_amt": 0.0,
       "day_xc_qty": 0,
-      "month_xc_amt": 5225.62,
-      "month_xc_qty": 33,
+      "month_xc_amt": 0.0,
+      "month_xc_qty": 0,
       "day_qj_amt": 0.0,
       "day_qj_qty": 0,
       "month_qj_amt": 0.0,
       "month_qj_qty": 0
     },
     "扬州江都金鹰": {
-      "day_amt": 1394.0,
-      "wk28_amt": 1394.0,
-      "month_amt": 137959.6,
-      "day_target": 3000.0,
-      "month_target": 210000.0,
-      "day_rate": 46.47,
-      "month_rate": 65.7,
-      "day_yoy_pct": -81.71,
-      "month_yoy_pct": -49.05,
-      "day_jd": 1.2,
-      "day_kdj": 278.8,
-      "day_cnt": 5,
-      "day_flow": null,
-      "day_conv": null,
-      "day_lt_amt": 219.94,
-      "day_lt_qty": 1,
-      "month_lt_amt": 9752.28,
-      "month_lt_qty": 39,
+      "day_amt": 369.0,
+      "wk28_amt": 1763.0,
+      "month_amt": 369.0,
+      "day_target": 0.0,
+      "month_target": 0.0,
+      "day_rate": Infinity,
+      "month_rate": Infinity,
+      "day_yoy_pct": null,
+      "month_yoy_pct": null,
+      "day_jd": 1.0,
+      "day_kdj": 514.0,
+      "day_cnt": 2,
+      "day_flow": 4,
+      "day_conv": 50.0,
+      "day_lt_amt": 0.0,
+      "day_lt_qty": 0,
+      "month_lt_amt": 0.0,
+      "month_lt_qty": 0,
       "day_mx_amt": 0.0,
-      "month_mx_amt": 2554.05,
-      "day_d11_amt": 219.94,
-      "month_d11_amt": 6450.74,
-      "day_d11_qty": 1,
-      "month_d11_qty": 29,
-      "day_yj_amt": 219.94,
-      "month_yj_amt": 5631.54,
-      "day_yj_qty": 1,
-      "month_yj_qty": 28,
-      "day_lt78_amt": 219.94,
-      "month_lt78_amt": 9752.28,
-      "day_lt78_qty": 1,
-      "month_lt78_qty": 39,
-      "lt78_sold_count": 9,
+      "month_mx_amt": 0.0,
+      "day_d11_amt": 0.0,
+      "month_d11_amt": 0.0,
+      "day_d11_qty": 0,
+      "month_d11_qty": 0,
+      "day_yj_amt": 0.0,
+      "month_yj_amt": 0.0,
+      "day_yj_qty": 0,
+      "month_yj_qty": 0,
+      "day_lt78_amt": 0.0,
+      "month_lt78_amt": 0.0,
+      "day_lt78_qty": 0,
+      "month_lt78_qty": 0,
+      "lt78_sold_count": 0,
       "day_np_amt": 0.0,
       "day_np_qty": 0,
-      "month_np_amt": 11451.17,
-      "month_np_qty": 13,
+      "month_np_amt": 0.0,
+      "month_np_qty": 0,
       "day_xc_amt": 0.0,
       "day_xc_qty": 0,
-      "month_xc_amt": 3257.61,
-      "month_xc_qty": 25,
+      "month_xc_amt": 0.0,
+      "month_xc_qty": 0,
       "day_qj_amt": 0.0,
       "day_qj_qty": 0,
       "month_qj_amt": 0.0,
       "month_qj_qty": 0
     },
     "泰州万象城": {
-      "day_amt": 5131.0,
-      "wk28_amt": 5131.0,
-      "month_amt": 411307.55,
-      "day_target": 5400.0,
-      "month_target": 380000.0,
-      "day_rate": 95.02,
-      "month_rate": 108.24,
-      "day_yoy_pct": -64.27,
-      "month_yoy_pct": 15.77,
-      "day_jd": 1.27,
-      "day_kdj": 342.07,
-      "day_cnt": 15,
-      "day_flow": null,
-      "day_conv": null,
-      "day_lt_amt": 249.0,
+      "day_amt": 2708.0,
+      "wk28_amt": 7839.0,
+      "month_amt": 2708.0,
+      "day_target": 0.0,
+      "month_target": 0.0,
+      "day_rate": Infinity,
+      "month_rate": Infinity,
+      "day_yoy_pct": null,
+      "month_yoy_pct": null,
+      "day_jd": 1.0,
+      "day_kdj": 1354.0,
+      "day_cnt": 2,
+      "day_flow": 24,
+      "day_conv": 8.3,
+      "day_lt_amt": 629.0,
       "day_lt_qty": 1,
-      "month_lt_amt": 42326.97,
-      "month_lt_qty": 118,
-      "day_mx_amt": 89.0,
-      "month_mx_amt": 16292.96,
-      "day_d11_amt": 219.0,
-      "month_d11_amt": 23506.63,
-      "day_d11_qty": 1,
-      "month_d11_qty": 81,
+      "month_lt_amt": 629.0,
+      "month_lt_qty": 1,
+      "day_mx_amt": 629.0,
+      "month_mx_amt": 629.0,
+      "day_d11_amt": 0.0,
+      "month_d11_amt": 0.0,
+      "day_d11_qty": 0,
+      "month_d11_qty": 0,
       "day_yj_amt": 0.0,
-      "month_yj_amt": 18283.4,
+      "month_yj_amt": 0.0,
       "day_yj_qty": 0,
-      "month_yj_qty": 65,
-      "day_lt78_amt": 249.0,
-      "month_lt78_amt": 42326.97,
+      "month_yj_qty": 0,
+      "day_lt78_amt": 629.0,
+      "month_lt78_amt": 629.0,
       "day_lt78_qty": 1,
-      "month_lt78_qty": 118,
-      "lt78_sold_count": 26,
+      "month_lt78_qty": 1,
+      "lt78_sold_count": 1,
       "day_np_amt": 0.0,
       "day_np_qty": 0,
-      "month_np_amt": 6768.99,
-      "month_np_qty": 25,
-      "day_xc_amt": 89.0,
-      "day_xc_qty": 1,
-      "month_xc_amt": 11704.13,
-      "month_xc_qty": 85,
-      "day_qj_amt": 0.0,
-      "day_qj_qty": 0,
-      "month_qj_amt": 199.0,
-      "month_qj_qty": 2
-    },
-    "淮安新亚": {
-      "day_amt": 1613.0,
-      "wk28_amt": 1613.0,
-      "month_amt": 103496.9,
-      "day_target": 1500.0,
-      "month_target": 110000.0,
-      "day_rate": 107.53,
-      "month_rate": 94.09,
-      "day_yoy_pct": -63.83,
-      "month_yoy_pct": -22.65,
-      "day_jd": 1.6,
-      "day_kdj": 322.6,
-      "day_cnt": 5,
-      "day_flow": null,
-      "day_conv": null,
-      "day_lt_amt": 451.63,
-      "day_lt_qty": 2,
-      "month_lt_amt": 6394.06,
-      "month_lt_qty": 25,
-      "day_mx_amt": 0.0,
-      "month_mx_amt": 3754.52,
-      "day_d11_amt": 207.68,
-      "month_d11_amt": 2387.68,
-      "day_d11_qty": 1,
-      "month_d11_qty": 14,
-      "day_yj_amt": 207.68,
-      "month_yj_amt": 1934.68,
-      "day_yj_qty": 1,
-      "month_yj_qty": 11,
-      "day_lt78_amt": 451.63,
-      "month_lt78_amt": 6394.06,
-      "day_lt78_qty": 2,
-      "month_lt78_qty": 25,
-      "lt78_sold_count": 8,
-      "day_np_amt": 0.0,
-      "day_np_qty": 0,
-      "month_np_amt": 19967.08,
-      "month_np_qty": 8,
+      "month_np_amt": 0.0,
+      "month_np_qty": 0,
       "day_xc_amt": 0.0,
       "day_xc_qty": 0,
-      "month_xc_amt": 2959.78,
-      "month_xc_qty": 18,
+      "month_xc_amt": 0.0,
+      "month_xc_qty": 0,
       "day_qj_amt": 0.0,
       "day_qj_qty": 0,
-      "month_qj_amt": 195.0,
-      "month_qj_qty": 3
+      "month_qj_amt": 0.0,
+      "month_qj_qty": 0
     },
-    "淮安万象城": {
-      "day_amt": 1494.0,
-      "wk28_amt": 1494.0,
-      "month_amt": 213907.3,
-      "day_target": 3700.0,
-      "month_target": 260000.0,
-      "day_rate": 40.38,
-      "month_rate": 82.27,
-      "day_yoy_pct": -85.48,
-      "month_yoy_pct": -22.37,
-      "day_jd": 1.2,
-      "day_kdj": 298.8,
-      "day_cnt": 5,
-      "day_flow": null,
-      "day_conv": null,
+    "淮安新亚": {
+      "day_amt": 529.0,
+      "wk28_amt": 2142.0,
+      "month_amt": 529.0,
+      "day_target": 0.0,
+      "month_target": 0.0,
+      "day_rate": Infinity,
+      "month_rate": Infinity,
+      "day_yoy_pct": null,
+      "month_yoy_pct": null,
+      "day_jd": 1.0,
+      "day_kdj": 529.0,
+      "day_cnt": 1,
+      "day_flow": 5,
+      "day_conv": 20.0,
       "day_lt_amt": 0.0,
       "day_lt_qty": 0,
-      "month_lt_amt": 16620.52,
-      "month_lt_qty": 52,
-      "day_mx_amt": 499.0,
-      "month_mx_amt": 4689.92,
+      "month_lt_amt": 0.0,
+      "month_lt_qty": 0,
+      "day_mx_amt": 0.0,
+      "month_mx_amt": 0.0,
       "day_d11_amt": 0.0,
-      "month_d11_amt": 6730.03,
+      "month_d11_amt": 0.0,
       "day_d11_qty": 0,
-      "month_d11_qty": 34,
+      "month_d11_qty": 0,
       "day_yj_amt": 0.0,
-      "month_yj_amt": 5145.6,
+      "month_yj_amt": 0.0,
       "day_yj_qty": 0,
-      "month_yj_qty": 28,
+      "month_yj_qty": 0,
       "day_lt78_amt": 0.0,
-      "month_lt78_amt": 16620.52,
+      "month_lt78_amt": 0.0,
       "day_lt78_qty": 0,
-      "month_lt78_qty": 52,
-      "lt78_sold_count": 12,
-      "day_np_amt": 189.0,
-      "day_np_qty": 1,
-      "month_np_amt": 1820.62,
-      "month_np_qty": 10,
-      "day_xc_amt": 499.0,
-      "day_xc_qty": 1,
-      "month_xc_amt": 4260.22,
-      "month_xc_qty": 26,
+      "month_lt78_qty": 0,
+      "lt78_sold_count": 0,
+      "day_np_amt": 0.0,
+      "day_np_qty": 0,
+      "month_np_amt": 0.0,
+      "month_np_qty": 0,
+      "day_xc_amt": 0.0,
+      "day_xc_qty": 0,
+      "month_xc_amt": 0.0,
+      "month_xc_qty": 0,
       "day_qj_amt": 0.0,
       "day_qj_qty": 0,
-      "month_qj_amt": 107.24,
-      "month_qj_qty": 1
+      "month_qj_amt": 0.0,
+      "month_qj_qty": 0
+    },
+    "淮安万象城": {
+      "day_amt": 89.0,
+      "wk28_amt": 1583.0,
+      "month_amt": 89.0,
+      "day_target": 0.0,
+      "month_target": 0.0,
+      "day_rate": Infinity,
+      "month_rate": Infinity,
+      "day_yoy_pct": null,
+      "month_yoy_pct": null,
+      "day_jd": 1.0,
+      "day_kdj": 89.0,
+      "day_cnt": 1,
+      "day_flow": 14,
+      "day_conv": 7.1,
+      "day_lt_amt": 0.0,
+      "day_lt_qty": 0,
+      "month_lt_amt": 0.0,
+      "month_lt_qty": 0,
+      "day_mx_amt": 89.0,
+      "month_mx_amt": 89.0,
+      "day_d11_amt": 0.0,
+      "month_d11_amt": 0.0,
+      "day_d11_qty": 0,
+      "month_d11_qty": 0,
+      "day_yj_amt": 0.0,
+      "month_yj_amt": 0.0,
+      "day_yj_qty": 0,
+      "month_yj_qty": 0,
+      "day_lt78_amt": 0.0,
+      "month_lt78_amt": 0.0,
+      "day_lt78_qty": 0,
+      "month_lt78_qty": 0,
+      "lt78_sold_count": 0,
+      "day_np_amt": 0.0,
+      "day_np_qty": 0,
+      "month_np_amt": 0.0,
+      "month_np_qty": 0,
+      "day_xc_amt": 89.0,
+      "day_xc_qty": 1,
+      "month_xc_amt": 89.0,
+      "month_xc_qty": 1,
+      "day_qj_amt": 0.0,
+      "day_qj_qty": 0,
+      "month_qj_amt": 0.0,
+      "month_qj_qty": 0
     }
   },
   "wos": {
     "扬州万象汇": {
-      "day_amt": 509.0,
-      "wk28_amt": 509.0,
-      "month_amt": 29525.4,
-      "day_pct": 30.2,
-      "wk28_pct": 30.2,
-      "month_pct": 10.5
+      "day_amt": 629.0,
+      "wk28_amt": 1138.0,
+      "month_amt": 629.0,
+      "day_pct": 42.2,
+      "wk28_pct": 35.8,
+      "month_pct": 42.2
     },
     "扬州京华城": {
-      "day_amt": 1248.0,
+      "day_amt": 0.0,
       "wk28_amt": 1248.0,
-      "month_amt": 29419.4,
-      "day_pct": 30.9,
-      "wk28_pct": 30.9,
-      "month_pct": 8.6
+      "month_amt": 0.0,
+      "day_pct": 0.0,
+      "wk28_pct": 21.8,
+      "month_pct": 0.0
     },
     "扬州江都金鹰": {
       "day_amt": 0.0,
       "wk28_amt": 0.0,
-      "month_amt": 18991.4,
+      "month_amt": 0.0,
       "day_pct": 0.0,
       "wk28_pct": 0.0,
-      "month_pct": 13.8
+      "month_pct": 0.0
     },
     "泰州万象城": {
-      "day_amt": 438.0,
+      "day_amt": 0.0,
       "wk28_amt": 438.0,
-      "month_amt": 19184.7,
-      "day_pct": 8.5,
-      "wk28_pct": 8.5,
-      "month_pct": 4.7
+      "month_amt": 0.0,
+      "day_pct": 0.0,
+      "wk28_pct": 5.6,
+      "month_pct": 0.0
     },
     "淮安新亚": {
-      "day_amt": 419.0,
-      "wk28_amt": 419.0,
-      "month_amt": 12807.0,
-      "day_pct": 26.0,
-      "wk28_pct": 26.0,
-      "month_pct": 12.4
+      "day_amt": 529.0,
+      "wk28_amt": 948.0,
+      "month_amt": 529.0,
+      "day_pct": 100.0,
+      "wk28_pct": 44.3,
+      "month_pct": 100.0
     },
     "淮安万象城": {
       "day_amt": 0.0,
       "wk28_amt": 0.0,
-      "month_amt": 13965.1,
+      "month_amt": 0.0,
       "day_pct": 0.0,
       "wk28_pct": 0.0,
-      "month_pct": 6.5
+      "month_pct": 0.0
     }
   },
   "jl": {
     "扬州万象汇": {
-      "day_amt": -113.0,
-      "wk28_amt": -113.0,
-      "month_amt": 20135.7,
-      "day_pct": -6.7,
-      "wk28_pct": -6.7,
-      "month_pct": 7.2
+      "day_amt": 264.0,
+      "wk28_amt": 151.0,
+      "month_amt": 264.0,
+      "day_pct": 17.7,
+      "wk28_pct": 4.7,
+      "month_pct": 17.7
     },
     "扬州京华城": {
-      "day_amt": 279.0,
-      "wk28_amt": 279.0,
-      "month_amt": 16618.3,
-      "day_pct": 6.9,
-      "wk28_pct": 6.9,
-      "month_pct": 4.9
+      "day_amt": 362.0,
+      "wk28_amt": 641.0,
+      "month_amt": 362.0,
+      "day_pct": 21.6,
+      "wk28_pct": 11.2,
+      "month_pct": 21.6
     },
     "扬州江都金鹰": {
-      "day_amt": 0.0,
-      "wk28_amt": 0.0,
-      "month_amt": 4773.8,
-      "day_pct": 0.0,
-      "wk28_pct": 0.0,
-      "month_pct": 3.5
+      "day_amt": 129.0,
+      "wk28_amt": 129.0,
+      "month_amt": 129.0,
+      "day_pct": 35.0,
+      "wk28_pct": 7.3,
+      "month_pct": 35.0
     },
     "泰州万象城": {
-      "day_amt": 118.0,
+      "day_amt": 0.0,
       "wk28_amt": 118.0,
-      "month_amt": 16441.45,
-      "day_pct": 2.3,
-      "wk28_pct": 2.3,
-      "month_pct": 4.0
+      "month_amt": 0.0,
+      "day_pct": 0.0,
+      "wk28_pct": 1.5,
+      "month_pct": 0.0
     },
     "淮安新亚": {
-      "day_amt": 159.0,
+      "day_amt": 0.0,
       "wk28_amt": 159.0,
-      "month_amt": 9468.8,
-      "day_pct": 9.9,
-      "wk28_pct": 9.9,
-      "month_pct": 9.1
+      "month_amt": 0.0,
+      "day_pct": 0.0,
+      "wk28_pct": 7.4,
+      "month_pct": 0.0
     },
     "淮安万象城": {
       "day_amt": 0.0,
       "wk28_amt": 0.0,
-      "month_amt": 7425.4,
+      "month_amt": 0.0,
       "day_pct": 0.0,
       "wk28_pct": 0.0,
-      "month_pct": 3.5
+      "month_pct": 0.0
     }
   },
   "sample": {
@@ -536,46 +537,46 @@
       "target": 44285.7142857143,
       "day": 0.0,
       "wk28": 0.0,
-      "month": 36818.0,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 480.06,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 10106.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 480.06,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 2683.45,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
       "day_cnt": 0,
       "day_qty": 0,
       "day_jd": 0,
-      "month_cnt": 60,
-      "month_qty": 87,
-      "month_jd": 1.45,
-      "month_atv": 613.63
+      "month_cnt": 0,
+      "month_qty": 0,
+      "month_jd": 0,
+      "month_atv": 0
     },
     "文雅君": {
       "store": "扬州万象汇",
       "title": "中级陈列专家",
       "target": 88571.4285714286,
-      "day": 509.0,
-      "wk28": 509.0,
-      "month": 76423.0,
+      "day": 629.0,
+      "wk28": 1138.0,
+      "month": 629.0,
       "day_mx": 0.0,
-      "month_mx": 1380.46,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 13548.42,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 1569.46,
-      "day_lt78": 0.0,
-      "month_lt78": 7605.43,
-      "wk_wos": 509.0,
-      "day_wos": 509.0,
+      "month_xc": 0.0,
+      "day_lt78": 629.0,
+      "month_lt78": 629.0,
+      "wk_wos": 1138.0,
+      "day_wos": 629.0,
       "day_cnt": 1,
       "day_qty": 1,
       "day_jd": 1.0
@@ -584,162 +585,162 @@
       "store": "扬州万象汇",
       "title": "店员",
       "target": 88571.4285714286,
-      "day": 437.0,
+      "day": 0.0,
       "wk28": 437.0,
-      "month": 80879.4,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 1769.57,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 5034.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 1788.08,
-      "day_lt78": 229.0,
-      "month_lt78": 6330.21,
+      "month_xc": 0.0,
+      "day_lt78": 0.0,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
-      "day_cnt": 2,
-      "day_qty": 3,
-      "day_jd": 1.5
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     },
     "朱洪涛": {
       "store": "扬州万象汇",
       "title": "店员",
       "target": 88571.4285714286,
-      "day": 854.0,
-      "wk28": 854.0,
-      "month": 66569.2,
+      "day": 599.0,
+      "wk28": 1453.0,
+      "month": 599.0,
       "day_mx": 0.0,
-      "month_mx": 2927.15,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 7132.11,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 2025.38,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 7516.87,
-      "wk_wos": 0,
-      "day_wos": 0,
-      "day_cnt": 4,
-      "day_qty": 6,
-      "day_jd": 1.5
-    },
-    "陆文一": {
-      "store": "扬州京华城",
-      "title": "初级店长",
-      "target": 71428.5714285714,
-      "day": 629.0,
-      "wk28": 629.0,
-      "month": 51293.4,
-      "day_mx": 0.0,
-      "month_mx": 428.61,
-      "day_np": 0.0,
-      "wk28_np": 0.0,
-      "month_np": 7406.33,
-      "day_xc": 0.0,
-      "wk28_xc": 0.0,
-      "month_xc": 428.61,
-      "day_lt78": 0.0,
-      "month_lt78": 4090.65,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
       "day_cnt": 1,
       "day_qty": 1,
       "day_jd": 1.0
     },
+    "陆文一": {
+      "store": "扬州京华城",
+      "title": "初级店长",
+      "target": 71428.5714285714,
+      "day": 0.0,
+      "wk28": 629.0,
+      "month": 0.0,
+      "day_mx": 0.0,
+      "month_mx": 0.0,
+      "day_np": 0.0,
+      "wk28_np": 0.0,
+      "month_np": 0.0,
+      "day_xc": 0.0,
+      "wk28_xc": 0.0,
+      "month_xc": 0.0,
+      "day_lt78": 0.0,
+      "month_lt78": 0.0,
+      "wk_wos": 0,
+      "day_wos": 0,
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
+    },
     "丁茜": {
       "store": "扬州京华城",
       "title": "储备陈列专家",
       "target": 142857.142857143,
-      "day": 1367.0,
-      "wk28": 1367.0,
-      "month": 77297.6,
+      "day": 1314.0,
+      "wk28": 2681.0,
+      "month": 1314.0,
       "day_mx": 0.0,
-      "month_mx": 2210.05,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 2374.59,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 2210.05,
-      "day_lt78": 0.0,
-      "month_lt78": 8475.6,
+      "month_xc": 0.0,
+      "day_lt78": 458.0,
+      "month_lt78": 458.0,
       "wk_wos": 0,
       "day_wos": 0,
       "day_cnt": 3,
-      "day_qty": 3,
-      "day_jd": 1.0
+      "day_qty": 6,
+      "day_jd": 2.0
     },
     "董文兵": {
       "store": "扬州京华城",
       "title": "店员",
       "target": 142857.142857143,
-      "day": 517.0,
+      "day": 0.0,
       "wk28": 517.0,
-      "month": 81260.64,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 1339.48,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 15062.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 1528.48,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 4450.8,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
-      "day_cnt": 2,
-      "day_qty": 3,
-      "day_jd": 1.5
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     },
     "王永群": {
       "store": "扬州京华城",
       "title": "初级培训专家",
       "target": 142857.142857143,
-      "day": 1248.0,
+      "day": 0.0,
       "wk28": 1248.0,
-      "month": 114277.0,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 521.5,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 10139.81,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 1058.48,
-      "day_lt78": 269.0,
-      "month_lt78": 12636.16,
+      "month_xc": 0.0,
+      "day_lt78": 0.0,
+      "month_lt78": 0.0,
       "wk_wos": 1248.0,
-      "day_wos": 1248.0,
-      "day_cnt": 1,
-      "day_qty": 2,
-      "day_jd": 2.0
+      "day_wos": 0,
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     },
     "王伟": {
       "store": "扬州江都金鹰",
       "title": "初级店长",
       "target": 30000.0,
-      "day": 1125.0,
+      "day": 0.0,
       "wk28": 1125.0,
-      "month": 48628.6,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 1247.27,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 9995.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 1419.24,
-      "day_lt78": 219.94,
-      "month_lt78": 5318.28,
+      "month_xc": 0.0,
+      "day_lt78": 0.0,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
-      "day_cnt": 4,
-      "day_qty": 5,
-      "day_jd": 1.25
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     },
     "邰宇": {
       "store": "扬州江都金鹰",
@@ -747,17 +748,17 @@
       "target": 60000.0,
       "day": 0.0,
       "wk28": 0.0,
-      "month": 35533.2,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 910.15,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 738.11,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 910.15,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 2428.0,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
       "day_cnt": 0,
@@ -770,15 +771,15 @@
       "target": 60000.0,
       "day": 0.0,
       "wk28": 0.0,
-      "month": 11840.0,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 89.0,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 189.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 89.0,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
       "month_lt78": 0.0,
       "wk_wos": 0,
@@ -791,19 +792,19 @@
       "store": "扬州江都金鹰",
       "title": "店员",
       "target": 60000.0,
-      "day": 269.0,
-      "wk28": 269.0,
-      "month": 36186.0,
+      "day": 240.0,
+      "wk28": 509.0,
+      "month": 240.0,
       "day_mx": 0.0,
-      "month_mx": 69.0,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 529.06,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 600.59,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 1647.0,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
       "day_cnt": 1,
@@ -814,186 +815,186 @@
       "store": "泰州万象城",
       "title": "初级店长",
       "target": 42222.2222222222,
-      "day": 936.0,
-      "wk28": 936.0,
-      "month": 65636.5,
-      "day_mx": 0.0,
-      "month_mx": 3888.77,
+      "day": 629.0,
+      "wk28": 1565.0,
+      "month": 629.0,
+      "day_mx": 629.0,
+      "month_mx": 629.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 1477.46,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 1886.76,
-      "day_lt78": 0.0,
-      "month_lt78": 4241.4,
+      "month_xc": 0.0,
+      "day_lt78": 629.0,
+      "month_lt78": 629.0,
       "wk_wos": 0,
       "day_wos": 0,
-      "day_cnt": 4,
-      "day_qty": 4,
+      "day_cnt": 1,
+      "day_qty": 1,
       "day_jd": 1.0,
-      "month_cnt": 182,
-      "month_qty": 215,
-      "month_jd": 1.18,
-      "month_atv": 360.64
+      "month_cnt": 1,
+      "month_qty": 1,
+      "month_jd": 1.0,
+      "month_atv": 629.0
     },
     "于小进": {
       "store": "泰州万象城",
       "title": "店员",
       "target": 84444.4444444444,
-      "day": 1064.0,
+      "day": 0.0,
       "wk28": 1064.0,
-      "month": 69263.2,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 2747.99,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 378.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 2276.99,
-      "day_lt78": 249.0,
-      "month_lt78": 3112.79,
+      "month_xc": 0.0,
+      "day_lt78": 0.0,
+      "month_lt78": 0.0,
       "wk_wos": 438.0,
-      "day_wos": 438.0,
-      "day_cnt": 4,
-      "day_qty": 6,
-      "day_jd": 1.5
+      "day_wos": 0,
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     },
     "王丹": {
       "store": "泰州万象城",
       "title": "店员",
       "target": 84444.4444444444,
-      "day": 1037.0,
+      "day": 0.0,
       "wk28": 1037.0,
-      "month": 85734.6,
-      "day_mx": 89.0,
-      "month_mx": 2799.96,
+      "month": 0.0,
+      "day_mx": 0.0,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 2537.91,
-      "day_xc": 89.0,
+      "month_np": 0.0,
+      "day_xc": 0.0,
       "wk28_xc": 89.0,
-      "month_xc": 1017.75,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 11598.87,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
-      "day_cnt": 3,
-      "day_qty": 3,
-      "day_jd": 1.0
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     },
     "王璐": {
       "store": "泰州万象城",
       "title": "店员",
       "target": 84444.4444444444,
-      "day": 868.0,
+      "day": 0.0,
       "wk28": 868.0,
-      "month": 84481.2,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 3043.23,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 1627.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 3216.82,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 7191.43,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
-      "day_cnt": 2,
-      "day_qty": 2,
-      "day_jd": 1.0
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     },
     "王美玉": {
       "store": "泰州万象城",
       "title": "店员",
       "target": 84444.4444444444,
-      "day": 1108.0,
-      "wk28": 1108.0,
-      "month": 89212.6,
+      "day": 2079.0,
+      "wk28": 3187.0,
+      "month": 2079.0,
       "day_mx": 0.0,
-      "month_mx": 2952.78,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 748.62,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 3141.78,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 12721.29,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
       "day_cnt": 1,
-      "day_qty": 2,
-      "day_jd": 2.0
+      "day_qty": 1,
+      "day_jd": 1.0
     },
     "钱晨": {
       "store": "淮安新亚",
       "title": "初级培训专家",
       "target": 27500.0,
-      "day": 487.0,
+      "day": 0.0,
       "wk28": 487.0,
-      "month": 32368.0,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 1882.53,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 13096.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 918.79,
-      "day_lt78": 451.63,
-      "month_lt78": 1685.51,
+      "month_xc": 0.0,
+      "day_lt78": 0.0,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
-      "day_cnt": 1,
-      "day_qty": 3,
-      "day_jd": 3.0
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     },
     "汤绚尧": {
       "store": "淮安新亚",
       "title": "店员（长期兼职）",
       "target": 27500.0,
-      "day": 648.0,
+      "day": 0.0,
       "wk28": 648.0,
-      "month": 29929.0,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 900.54,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 6688.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 900.54,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 1560.55,
+      "month_lt78": 0.0,
       "wk_wos": 419.0,
-      "day_wos": 419.0,
-      "day_cnt": 2,
-      "day_qty": 2,
-      "day_jd": 1.0
+      "day_wos": 0,
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     },
     "王毅": {
       "store": "淮安新亚",
       "title": "中级陈列专家",
       "target": 27500.0,
-      "day": 319.0,
-      "wk28": 319.0,
-      "month": 31552.1,
+      "day": 529.0,
+      "wk28": 848.0,
+      "month": 529.0,
       "day_mx": 0.0,
-      "month_mx": 327.36,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 183.08,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 496.36,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 1415.0,
-      "wk_wos": 0,
-      "day_wos": 0,
+      "month_lt78": 0.0,
+      "wk_wos": 529.0,
+      "day_wos": 529.0,
       "day_cnt": 1,
       "day_qty": 1,
       "day_jd": 1.0
@@ -1027,17 +1028,17 @@
       "target": 37142.8571428571,
       "day": 0.0,
       "wk28": 0.0,
-      "month": 36703.2,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 80.36,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 723.62,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 792.15,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 2267.58,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
       "day_cnt": 0,
@@ -1050,17 +1051,17 @@
       "target": 74285.7142857143,
       "day": 0.0,
       "wk28": 0.0,
-      "month": 56698.7,
+      "month": 0.0,
       "day_mx": 0.0,
-      "month_mx": 340.1,
+      "month_mx": 0.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 530.0,
+      "month_np": 0.0,
       "day_xc": 0.0,
       "wk28_xc": 0.0,
-      "month_xc": 718.1,
+      "month_xc": 0.0,
       "day_lt78": 0.0,
-      "month_lt78": 5241.2,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
       "day_cnt": 0,
@@ -1071,98 +1072,98 @@
       "store": "淮安万象城",
       "title": "店员（长期兼职）",
       "target": 74285.7142857143,
-      "day": 895.0,
-      "wk28": 895.0,
-      "month": 56442.0,
-      "day_mx": 499.0,
-      "month_mx": 991.25,
-      "day_np": 189.0,
-      "wk28_np": 189.0,
-      "month_np": 189.0,
-      "day_xc": 499.0,
-      "wk28_xc": 499.0,
-      "month_xc": 991.25,
-      "day_lt78": 0.0,
-      "month_lt78": 1853.65,
-      "wk_wos": 0,
-      "day_wos": 0,
-      "day_cnt": 4,
-      "day_qty": 5,
-      "day_jd": 1.25
-    },
-    "周小庆": {
-      "store": "淮安万象城",
-      "title": "店员",
-      "target": 74285.7142857143,
-      "day": 599.0,
-      "wk28": 599.0,
-      "month": 55533.0,
-      "day_mx": 0.0,
-      "month_mx": 3278.21,
+      "day": 89.0,
+      "wk28": 984.0,
+      "month": 89.0,
+      "day_mx": 89.0,
+      "month_mx": 89.0,
       "day_np": 0.0,
       "wk28_np": 0.0,
-      "month_np": 378.0,
-      "day_xc": 0.0,
-      "wk28_xc": 0.0,
-      "month_xc": 620.72,
+      "month_np": 0.0,
+      "day_xc": 89.0,
+      "wk28_xc": 588.0,
+      "month_xc": 89.0,
       "day_lt78": 0.0,
-      "month_lt78": 7047.09,
+      "month_lt78": 0.0,
       "wk_wos": 0,
       "day_wos": 0,
       "day_cnt": 1,
       "day_qty": 1,
       "day_jd": 1.0
+    },
+    "周小庆": {
+      "store": "淮安万象城",
+      "title": "店员",
+      "target": 74285.7142857143,
+      "day": 0.0,
+      "wk28": 599.0,
+      "month": 0.0,
+      "day_mx": 0.0,
+      "month_mx": 0.0,
+      "day_np": 0.0,
+      "wk28_np": 0.0,
+      "month_np": 0.0,
+      "day_xc": 0.0,
+      "wk28_xc": 0.0,
+      "month_xc": 0.0,
+      "day_lt78": 0.0,
+      "month_lt78": 0.0,
+      "wk_wos": 0,
+      "day_wos": 0,
+      "day_cnt": 0,
+      "day_qty": 0,
+      "day_jd": 0
     }
   },
   "store_monthly_targets": {
     "扬州万象汇": {
-      "month": 310000.0,
-      "daily": 4300.0
+      "month": 0.0,
+      "daily": 0.0
     },
     "扬州京华城": {
-      "month": 500000.0,
-      "daily": 7100.0
+      "month": 0.0,
+      "daily": 0.0
     },
     "扬州江都金鹰": {
-      "month": 210000.0,
-      "daily": 3000.0
+      "month": 0.0,
+      "daily": 0.0
     },
     "泰州万象城": {
-      "month": 380000.0,
-      "daily": 5400.0
+      "month": 0.0,
+      "daily": 0.0
     },
     "淮安新亚": {
-      "month": 110000.0,
-      "daily": 1500.0
+      "month": 0.0,
+      "daily": 0.0
     },
     "淮安万象城": {
-      "month": 260000.0,
-      "daily": 3700.0
+      "month": 0.0,
+      "daily": 0.0
     }
   },
   "store_daily_targets": {
-    "扬州万象汇": 4300.0,
-    "扬州京华城": 7100.0,
-    "扬州江都金鹰": 3000.0,
-    "泰州万象城": 5400.0,
-    "淮安新亚": 1500.0,
-    "淮安万象城": 3700.0
+    "扬州万象汇": 0.0,
+    "扬州京华城": 0.0,
+    "扬州江都金鹰": 0.0,
+    "泰州万象城": 0.0,
+    "淮安新亚": 0.0,
+    "淮安万象城": 0.0
   },
   "store_yoy_day": {
-    "扬州万象汇": 11519.0,
-    "扬州京华城": 21948.3,
-    "扬州江都金鹰": 7622.6,
-    "泰州万象城": 14359.2,
-    "淮安新亚": 4459.5,
-    "淮安万象城": 10290.0
+    "扬州万象汇": 0,
+    "扬州京华城": 0,
+    "扬州江都金鹰": 0,
+    "泰州万象城": 0,
+    "淮安新亚": 0,
+    "淮安万象城": 0
   },
   "store_yoy_month_cum": {
-    "扬州万象汇": 357363.6,
-    "扬州京华城": 499625.18,
-    "扬州江都金鹰": 270799.4,
-    "泰州万象城": 355289.3,
-    "淮安新亚": 133800.1,
-    "淮安万象城": 275555.2
+    "扬州万象汇": 0,
+    "扬州京华城": 0,
+    "扬州江都金鹰": 0,
+    "泰州万象城": 0,
+    "淮安新亚": 0,
+    "淮安万象城": 0
   },
   "np14_track": {
     "launch_date": "2026-11-01",
@@ -1172,20 +1173,20 @@
         "lego": "72051",
         "matrix": {
           "扬州万象汇": {
-            "orders": 3,
-            "qty": 3
+            "orders": 0,
+            "qty": 0
           },
           "扬州京华城": {
-            "orders": 2,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "扬州江都金鹰": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           },
           "泰州万象城": {
-            "orders": 4,
-            "qty": 4
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
             "orders": 0,
@@ -1232,28 +1233,28 @@
         "lego": "42235",
         "matrix": {
           "扬州万象汇": {
-            "orders": 10,
-            "qty": 8
+            "orders": 0,
+            "qty": 0
           },
           "扬州京华城": {
-            "orders": 8,
-            "qty": 6
+            "orders": 0,
+            "qty": 0
           },
           "扬州江都金鹰": {
-            "orders": 5,
-            "qty": 3
+            "orders": 0,
+            "qty": 0
           },
           "泰州万象城": {
-            "orders": 23,
-            "qty": 21
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
-            "orders": 4,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "淮安万象城": {
-            "orders": 4,
-            "qty": 4
+            "orders": 0,
+            "qty": 0
           }
         }
       },
@@ -1262,8 +1263,8 @@
         "lego": "11382",
         "matrix": {
           "扬州万象汇": {
-            "orders": 2,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "扬州京华城": {
             "orders": 0,
@@ -1274,16 +1275,16 @@
             "qty": 0
           },
           "泰州万象城": {
-            "orders": 6,
-            "qty": 4
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
             "orders": 0,
             "qty": 0
           },
           "淮安万象城": {
-            "orders": 2,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           }
         }
       },
@@ -1304,7 +1305,7 @@
             "qty": 0
           },
           "泰州万象城": {
-            "orders": 2,
+            "orders": 0,
             "qty": 0
           },
           "淮安新亚": {
@@ -1312,38 +1313,38 @@
             "qty": 0
           },
           "淮安万象城": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           }
         }
       },
       {
         "name": "鸡骑士",
-        "lego": "21582",
+        "lego": null,
         "matrix": {
           "扬州万象汇": {
             "orders": 0,
             "qty": 0
           },
           "扬州京华城": {
-            "orders": 3,
-            "qty": 3
+            "orders": 0,
+            "qty": 0
           },
           "扬州江都金鹰": {
-            "orders": 2,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "泰州万象城": {
-            "orders": 5,
-            "qty": 5
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
-            "orders": 2,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "淮安万象城": {
-            "orders": 4,
-            "qty": 4
+            "orders": 0,
+            "qty": 0
           }
         }
       },
@@ -1379,7 +1380,7 @@
       },
       {
         "name": "橡胶果实",
-        "lego": "75647",
+        "lego": null,
         "matrix": {
           "扬州万象汇": {
             "orders": 0,
@@ -1394,8 +1395,8 @@
             "qty": 0
           },
           "泰州万象城": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
             "orders": 0,
@@ -1409,127 +1410,127 @@
       },
       {
         "name": "宝马 E30 M3",
-        "lego": "77263",
+        "lego": null,
         "matrix": {
           "扬州万象汇": {
-            "orders": 2,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "扬州京华城": {
-            "orders": 4,
-            "qty": 4
+            "orders": 0,
+            "qty": 0
           },
           "扬州江都金鹰": {
             "orders": 0,
             "qty": 0
           },
           "泰州万象城": {
-            "orders": 4,
-            "qty": 4
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
             "orders": 0,
             "qty": 0
           },
           "淮安万象城": {
-            "orders": 3,
-            "qty": 3
+            "orders": 0,
+            "qty": 0
           }
         }
       },
       {
         "name": "捷豹Project 7&路虎Defender",
-        "lego": "77264",
+        "lego": null,
         "matrix": {
           "扬州万象汇": {
-            "orders": 6,
-            "qty": 6
+            "orders": 0,
+            "qty": 0
           },
           "扬州京华城": {
-            "orders": 3,
-            "qty": 3
+            "orders": 0,
+            "qty": 0
           },
           "扬州江都金鹰": {
-            "orders": 2,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "泰州万象城": {
-            "orders": 6,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
-            "orders": 3,
-            "qty": 3
+            "orders": 0,
+            "qty": 0
           },
           "淮安万象城": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           }
         }
       },
       {
         "name": "道奇 Viper GTS-R 跑车",
-        "lego": "42234",
+        "lego": null,
         "matrix": {
           "扬州万象汇": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           },
           "扬州京华城": {
-            "orders": 5,
-            "qty": 5
+            "orders": 0,
+            "qty": 0
           },
           "扬州江都金鹰": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           },
           "泰州万象城": {
             "orders": 0,
             "qty": 0
           },
           "淮安新亚": {
-            "orders": 4,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "淮安万象城": {
-            "orders": 4,
-            "qty": 4
+            "orders": 0,
+            "qty": 0
           }
         }
       },
       {
         "name": "杜卡迪 Desmo450 MX 原厂摩托车",
-        "lego": "42238",
+        "lego": null,
         "matrix": {
           "扬州万象汇": {
-            "orders": 5,
-            "qty": 5
+            "orders": 0,
+            "qty": 0
           },
           "扬州京华城": {
-            "orders": 4,
-            "qty": 4
+            "orders": 0,
+            "qty": 0
           },
           "扬州江都金鹰": {
-            "orders": 4,
-            "qty": 5
+            "orders": 0,
+            "qty": 0
           },
           "泰州万象城": {
-            "orders": 8,
-            "qty": 8
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
             "orders": 0,
             "qty": 0
           },
           "淮安万象城": {
-            "orders": 4,
-            "qty": 4
+            "orders": 0,
+            "qty": 0
           }
         }
       },
       {
         "name": "蝙蝠战车 Tumbler",
-        "lego": "42239",
+        "lego": null,
         "matrix": {
           "扬州万象汇": {
             "orders": 0,
@@ -1540,12 +1541,12 @@
             "qty": 0
           },
           "扬州江都金鹰": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           },
           "泰州万象城": {
-            "orders": 2,
-            "qty": 2
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
             "orders": 0,
@@ -1559,7 +1560,7 @@
       },
       {
         "name": "道格钥匙链",
-        "lego": "854329",
+        "lego": null,
         "matrix": {
           "扬州万象汇": {
             "orders": 0,
@@ -1570,39 +1571,39 @@
             "qty": 0
           },
           "扬州江都金鹰": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           },
           "泰州万象城": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           },
           "淮安新亚": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           },
           "淮安万象城": {
-            "orders": 1,
-            "qty": 1
+            "orders": 0,
+            "qty": 0
           }
         }
       }
     ],
     "store_orders": {
-      "扬州万象汇": 29,
-      "扬州京华城": 29,
-      "扬州江都金鹰": 17,
-      "泰州万象城": 62,
-      "淮安新亚": 14,
-      "淮安万象城": 24
+      "扬州万象汇": 0,
+      "扬州京华城": 0,
+      "扬州江都金鹰": 0,
+      "泰州万象城": 0,
+      "淮安新亚": 0,
+      "淮安万象城": 0
     },
     "store_qty": {
-      "扬州万象汇": 27,
-      "扬州京华城": 27,
-      "扬州江都金鹰": 16,
-      "泰州万象城": 52,
-      "淮安新亚": 10,
-      "淮安万象城": 24
+      "扬州万象汇": 0,
+      "扬州京华城": 0,
+      "扬州江都金鹰": 0,
+      "泰州万象城": 0,
+      "淮安新亚": 0,
+      "淮安万象城": 0
     },
     "store_target": {
       "扬州万象汇": 269,
@@ -1622,34 +1623,34 @@
         "series": "TECHNIC",
         "matrix": {
           "扬州万象汇": {
-            "orders": 14,
-            "qty": 12,
-            "amt": 974.95
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
-            "orders": 20,
-            "qty": 18,
-            "amt": 1522.15
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州江都金鹰": {
-            "orders": 16,
-            "qty": 17,
-            "amt": 1412.05
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 63,
-            "qty": 63,
-            "amt": 5247.93
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
-            "orders": 11,
-            "qty": 12,
-            "amt": 977.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 18,
-            "qty": 14,
-            "amt": 1171.22
+            "orders": 1,
+            "qty": 1,
+            "amt": 89.0
           }
         }
       },
@@ -1659,34 +1660,34 @@
         "series": "BOTANICALS",
         "matrix": {
           "扬州万象汇": {
-            "orders": 4,
-            "qty": 4,
-            "amt": 738.23
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
-            "orders": 5,
-            "qty": 3,
-            "amt": 534.21
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州江都金鹰": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 174.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 9,
-            "qty": 5,
-            "amt": 914.61
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 171.99
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 173.21
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           }
         }
       },
@@ -1696,34 +1697,34 @@
         "series": "BOTANICALS",
         "matrix": {
           "扬州万象汇": {
-            "orders": 4,
-            "qty": 4,
-            "amt": 1977.06
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
-            "orders": 5,
-            "qty": 5,
-            "amt": 2443.28
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州江都金鹰": {
-            "orders": 2,
-            "qty": 2,
-            "amt": 968.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 8,
-            "qty": 8,
-            "amt": 3896.01
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
-            "orders": 2,
-            "qty": 2,
-            "amt": 950.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 499.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           }
         }
       },
@@ -1733,34 +1734,34 @@
         "series": "nan",
         "matrix": {
           "扬州万象汇": {
-            "orders": 6,
-            "qty": 6,
-            "amt": 1120.72
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
-            "orders": 4,
-            "qty": 4,
-            "amt": 725.98
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州江都金鹰": {
-            "orders": 4,
-            "qty": 4,
-            "amt": 703.56
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 6,
-            "qty": 6,
-            "amt": 1118.59
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
-            "orders": 2,
-            "qty": 2,
-            "amt": 338.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 4,
-            "qty": 4,
-            "amt": 756.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           }
         }
       },
@@ -1770,9 +1771,9 @@
         "series": "nan",
         "matrix": {
           "扬州万象汇": {
-            "orders": 2,
-            "qty": 2,
-            "amt": 1052.02
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
             "orders": 0,
@@ -1785,46 +1786,46 @@
             "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 526.99
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 522.79
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 3,
-            "qty": 3,
-            "amt": 1660.79
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           }
         }
       }
     ],
     "store_orders": {
-      "扬州万象汇": 30,
-      "扬州京华城": 34,
-      "扬州江都金鹰": 23,
-      "泰州万象城": 87,
-      "淮安新亚": 17,
-      "淮安万象城": 27
+      "扬州万象汇": 0,
+      "扬州京华城": 0,
+      "扬州江都金鹰": 0,
+      "泰州万象城": 0,
+      "淮安新亚": 0,
+      "淮安万象城": 1
     },
     "store_qty": {
-      "扬州万象汇": 28,
-      "扬州京华城": 30,
-      "扬州江都金鹰": 24,
-      "泰州万象城": 83,
-      "淮安新亚": 18,
-      "淮安万象城": 23
+      "扬州万象汇": 0,
+      "扬州京华城": 0,
+      "扬州江都金鹰": 0,
+      "泰州万象城": 0,
+      "淮安新亚": 0,
+      "淮安万象城": 1
     },
     "store_amt": {
-      "扬州万象汇": 5862.98,
-      "扬州京华城": 5225.62,
-      "扬州江都金鹰": 3257.61,
-      "泰州万象城": 11704.13,
-      "淮安新亚": 2959.78,
-      "淮安万象城": 4260.22
+      "扬州万象汇": 0.0,
+      "扬州京华城": 0.0,
+      "扬州江都金鹰": 0.0,
+      "泰州万象城": 0.0,
+      "淮安新亚": 0.0,
+      "淮安万象城": 89.0
     }
   },
   "mx7_track": {
@@ -1836,34 +1837,34 @@
         "series": "BOTANICALS",
         "matrix": {
           "扬州万象汇": {
-            "orders": 4,
-            "qty": 4,
-            "amt": 1977.06
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
-            "orders": 5,
-            "qty": 5,
-            "amt": 2443.28
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州江都金鹰": {
-            "orders": 2,
-            "qty": 2,
-            "amt": 968.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 8,
-            "qty": 8,
-            "amt": 3896.01
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
-            "orders": 2,
-            "qty": 2,
-            "amt": 950.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 499.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           }
         }
       },
@@ -1873,34 +1874,34 @@
         "series": "TECHNIC",
         "matrix": {
           "扬州万象汇": {
-            "orders": 14,
-            "qty": 12,
-            "amt": 974.95
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
-            "orders": 20,
-            "qty": 18,
-            "amt": 1522.15
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州江都金鹰": {
-            "orders": 16,
-            "qty": 17,
-            "amt": 1412.05
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 63,
-            "qty": 63,
-            "amt": 5247.93
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
-            "orders": 11,
-            "qty": 12,
-            "amt": 977.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 18,
-            "qty": 14,
-            "amt": 1171.22
+            "orders": 1,
+            "qty": 1,
+            "amt": 89.0
           }
         }
       },
@@ -1925,9 +1926,9 @@
             "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 1146.2
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
             "orders": 0,
@@ -1935,9 +1936,9 @@
             "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 1219.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           }
         }
       },
@@ -1947,34 +1948,34 @@
         "series": "BOTANICALS",
         "matrix": {
           "扬州万象汇": {
-            "orders": 4,
-            "qty": 4,
-            "amt": 738.23
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
-            "orders": 5,
-            "qty": 3,
-            "amt": 534.21
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州江都金鹰": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 174.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 9,
-            "qty": 5,
-            "amt": 914.61
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 171.99
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 173.21
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           }
         }
       },
@@ -1984,9 +1985,9 @@
         "series": "nan",
         "matrix": {
           "扬州万象汇": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 1099.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
             "orders": 0,
@@ -1999,9 +2000,9 @@
             "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 1039.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
             "orders": 0,
@@ -2036,19 +2037,19 @@
             "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 1679.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安新亚": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 1655.53
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "淮安万象城": {
-            "orders": 1,
-            "qty": 1,
-            "amt": 1627.49
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           }
         }
       },
@@ -2058,9 +2059,9 @@
         "series": "nan",
         "matrix": {
           "扬州万象汇": {
-            "orders": 2,
-            "qty": 2,
-            "amt": 1768.0
+            "orders": 0,
+            "qty": 0,
+            "amt": 0.0
           },
           "扬州京华城": {
             "orders": 0,
@@ -2073,9 +2074,9 @@
             "amt": 0.0
           },
           "泰州万象城": {
-            "orders": 3,
-            "qty": 3,
-            "amt": 2370.21
+            "orders": 1,
+            "qty": 1,
+            "amt": 629.0
           },
           "淮安新亚": {
             "orders": 0,
@@ -2091,12 +2092,12 @@
       }
     ],
     "store_amt": {
-      "扬州万象汇": 6557.24,
-      "扬州京华城": 4499.64,
-      "扬州江都金鹰": 2554.05,
-      "泰州万象城": 16292.96,
-      "淮安新亚": 3754.52,
-      "淮安万象城": 4689.92
+      "扬州万象汇": 0.0,
+      "扬州京华城": 0.0,
+      "扬州江都金鹰": 0.0,
+      "泰州万象城": 629.0,
+      "淮安新亚": 0.0,
+      "淮安万象城": 89.0
     }
   }
 }
