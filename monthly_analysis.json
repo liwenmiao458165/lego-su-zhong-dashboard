@@ -90,16 +90,16 @@
     ]
   },
   "扬州江都金鹰": {
-    "month_amt": 638.0,
-    "mom": -86.4,
+    "month_amt": 1187.0,
+    "mom": -74.7,
     "mom_prev": 4683.0,
-    "yoy": -10.9,
+    "yoy": 65.8,
     "yoy_prev": 716.0,
     "target": 235000.0,
-    "month_rate": 0.3,
-    "month_cnt": 3,
-    "month_qty": 3,
-    "month_atv": 212.67,
+    "month_rate": 0.5,
+    "month_cnt": 4,
+    "month_qty": 4,
+    "month_atv": 296.75,
     "month_jd": 1.0,
     "month_wos": 269.0,
     "new_amt": 0.0,
@@ -118,16 +118,16 @@
     "daily": [
       {
         "day": 1,
-        "amt": 638.0,
+        "amt": 1187.0,
         "target": 7580.65,
-        "rate": 8.4,
+        "rate": 15.7,
         "yoy_amt": 716.0,
-        "yoy_pct": -10.9,
+        "yoy_pct": 65.8,
         "lt": 0.0,
         "lt_qty": 0,
         "wos": 269.0,
         "jl": 129.0,
-        "tx_cnt": 3
+        "tx_cnt": 4
       }
     ],
     "daily_prev": [
@@ -270,12 +270,12 @@
     ]
   },
   "_region": {
-    "month_amt": 11343.0,
+    "month_amt": 11892.0,
     "mom_prev": 67871.0,
     "yoy_prev": 17689.3,
     "target": 2426000.0,
-    "month_cnt": 28,
-    "month_qty": 37,
+    "month_cnt": 29,
+    "month_qty": 38,
     "month_wos": 2334.0,
     "month_jl": 509.0,
     "month_lt": 2345.0,
@@ -286,11 +286,11 @@
     "month_mx_qty": 5,
     "month_xc": 259.74,
     "month_xc_qty": 3,
-    "mom": -83.3,
-    "yoy": -35.9,
+    "mom": -82.5,
+    "yoy": -32.8,
     "month_rate": 0.5,
-    "month_atv": 405.11,
-    "month_jd": 1.32,
+    "month_atv": 410.07,
+    "month_jd": 1.31,
     "new_amt": 0.0,
     "new_qty": 0,
     "new_cnt": 0,
@@ -298,11 +298,11 @@
     "daily": [
       {
         "day": 1,
-        "amt": 11343.0,
+        "amt": 11892.0,
         "target": 78258.06,
-        "rate": 14.5,
+        "rate": 15.2,
         "yoy_amt": 17689.3,
-        "yoy_pct": -39.0,
+        "yoy_pct": -35.9,
         "lt": 2345.0,
         "lt_qty": 5
       }
@@ -326,6 +326,7 @@
     },
     "扬州江都金鹰": {
       "CITY": 899.0,
+      "TECHNIC": 549.0,
       "HARRY POTTER TM": 269.0,
       "BOTANICALS": 129.0
     },
@@ -350,11 +351,11 @@
       "LEGO IDEAS": 1258.0,
       "EDITIONS": 1019.0,
       "LEL": 912.0,
+      "TECHNIC": 808.74,
       "DUPLO": 764.67,
       "NINJAGO": 718.0,
       "FRIENDS": 599.0,
       "DISNEY ANIMATION": 529.0,
-      "TECHNIC": 259.74,
       "SPEED CHAMPIONS": 246.0,
       "BOTANICALS": 129.0,
       "MINIFIGURES": 35.2
@@ -454,6 +455,10 @@
         "amt": 899.0,
         "qty": 1
       },
+      "法拉利 488 Pista 跑车": {
+        "amt": 549.0,
+        "qty": 1
+      },
       "自由的小精灵多比": {
         "amt": 269.0,
         "qty": 1
@@ -540,6 +545,10 @@
       },
       "丽安的温馨小屋": {
         "amt": 599.0,
+        "qty": 1
+      },
+      "法拉利 488 Pista 跑车": {
+        "amt": 549.0,
         "qty": 1
       },
       "安琪": {
@@ -817,18 +826,18 @@
         "store": "扬州江都金鹰",
         "title": "店员（长期兼职）",
         "target": 78333.3333333333,
-        "m_sales": 269.0,
-        "m_qty": 1,
-        "m_cnt": 1,
-        "m_atv": 269.0,
+        "m_sales": 818.0,
+        "m_qty": 2,
+        "m_cnt": 2,
+        "m_atv": 409.0,
         "m_jd": 1.0,
         "m_wos": 269.0,
         "m_lt": 0.0,
         "m_lt_qty": 0,
         "m_np": 0.0,
-        "m_rate": 0.3,
+        "m_rate": 1.0,
         "m_prev": 386.0,
-        "mom": -30.3
+        "mom": 111.9
       },
       {
         "name": "朱奕然",
@@ -1168,7 +1177,7 @@
     },
     "扬州江都金鹰": {
       "flow": 0,
-      "cnt": 3,
+      "cnt": 4,
       "rate": null
     },
     "泰州万象城": {
@@ -1188,7 +1197,7 @@
     },
     "_region": {
       "flow": 0,
-      "cnt": 28,
+      "cnt": 29,
       "rate": null
     }
   },
