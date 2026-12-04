@@ -68,31 +68,31 @@
       {
         "date": "12/4",
         "weekday": "周五",
-        "total": 11632.0,
+        "total": 14077.0,
         "wos": 0.0,
         "jl": 0.0,
-        "lt": 1228.0,
-        "lt_qty": 2,
-        "tx_cnt": 9,
-        "jd": 2.0,
-        "kdj": 1292.44,
+        "lt": 1967.0,
+        "lt_qty": 3,
+        "tx_cnt": 12,
+        "jd": 1.92,
+        "kdj": 1173.08,
         "target": 16300.0,
-        "rate": 71.4,
+        "rate": 86.4,
         "yoy_amt": 10308.0,
-        "yoy_pct": 12.8
+        "yoy_pct": 36.6
       }
     ],
-    "wk_amt": 32889.0,
+    "wk_amt": 35334.0,
     "wk_wos": 1656.0,
     "wk_jl": 2352.0,
-    "wk_lt": 2944.0,
-    "wk_total": 32889.0,
-    "month_amt": 31202.0,
-    "wk_yoy": -47.6,
+    "wk_lt": 3683.0,
+    "wk_total": 35334.0,
+    "month_amt": 33647.0,
+    "wk_yoy": -43.8,
     "wk28_amt": 38455.0,
     "wk_np_amt": 0.0,
     "wk_yoy_amt": 62822.6,
-    "wow": -14.5,
+    "wow": -8.1,
     "wk_hz": 0.0,
     "wk_hz_qty": 0,
     "wk_hz_amt": 0.0,
@@ -172,31 +172,31 @@
       {
         "date": "12/4",
         "weekday": "周五",
-        "total": 3111.0,
+        "total": 3719.0,
         "wos": 1068.0,
         "jl": 0.0,
         "lt": 489.0,
         "lt_qty": 1,
-        "tx_cnt": 7,
-        "jd": 1.29,
-        "kdj": 444.43,
+        "tx_cnt": 9,
+        "jd": 1.22,
+        "kdj": 413.22,
         "target": 16900.0,
-        "rate": 18.4,
+        "rate": 22.0,
         "yoy_amt": 7136.2,
-        "yoy_pct": -56.4
+        "yoy_pct": -47.9
       }
     ],
-    "wk_amt": 27767.99,
+    "wk_amt": 28375.99,
     "wk_wos": 5509.0,
     "wk_jl": 1232.0,
     "wk_lt": 5271.53,
-    "wk_total": 27767.99,
-    "month_amt": 23727.99,
-    "wk_yoy": -47.7,
+    "wk_total": 28375.99,
+    "month_amt": 24335.99,
+    "wk_yoy": -46.6,
     "wk28_amt": 27821.0,
     "wk_np_amt": 0.0,
     "wk_yoy_amt": 53106.6,
-    "wow": -0.2,
+    "wow": 2.0,
     "wk_hz": 678.0,
     "wk_hz_qty": 2,
     "wk_hz_amt": 678.0,
@@ -380,31 +380,31 @@
       {
         "date": "12/4",
         "weekday": "周五",
-        "total": 4027.0,
+        "total": 5335.0,
         "wos": 928.0,
         "jl": 231.0,
         "lt": 739.0,
         "lt_qty": 1,
-        "tx_cnt": 12,
-        "jd": 1.25,
-        "kdj": 335.58,
+        "tx_cnt": 14,
+        "jd": 1.21,
+        "kdj": 381.07,
         "target": 16900.0,
-        "rate": 23.8,
+        "rate": 31.6,
         "yoy_amt": 8149.0,
-        "yoy_pct": -50.6
+        "yoy_pct": -34.5
       }
     ],
-    "wk_amt": 28085.0,
+    "wk_amt": 29393.0,
     "wk_wos": 2213.0,
     "wk_jl": 1159.0,
     "wk_lt": 2324.0,
-    "wk_total": 28085.0,
-    "month_amt": 22954.0,
-    "wk_yoy": -26.0,
+    "wk_total": 29393.0,
+    "month_amt": 24262.0,
+    "wk_yoy": -22.5,
     "wk28_amt": 39559.0,
     "wk_np_amt": 0.0,
     "wk_yoy_amt": 37944.9,
-    "wow": -29.0,
+    "wow": -25.7,
     "wk_hz": 418.0,
     "wk_hz_qty": 2,
     "wk_hz_amt": 418.0,
@@ -624,29 +624,29 @@
     "wk_sd_amt": 0.0
   },
   "_region": {
-    "day_amt": 22764.1,
-    "month_amt": 96601.09,
+    "day_amt": 27125.1,
+    "month_amt": 100962.09,
     "wk28_amt": 151251.0,
     "day_target": 74800.0,
     "month_target": 2426000.0,
-    "day_rate": 30.43,
-    "month_rate": 3.98,
-    "day_yoy_pct": -34.03,
-    "month_yoy_pct": -13.34,
-    "day_jd": 1.49,
-    "day_kdj": 703.69,
+    "day_rate": 36.26,
+    "month_rate": 4.16,
+    "day_yoy_pct": -21.39,
+    "month_yoy_pct": -9.42,
+    "day_jd": 1.45,
+    "day_kdj": 690.24,
     "np_day_amt": 0.0,
     "np_month_amt": 0.0,
     "np_day_qty": 0,
     "np_month_qty": 0,
     "np_day_pct": 0.0,
     "np_month_pct": 0.0,
-    "xc_day_amt": 81.1,
-    "xc_month_amt": 2519.73,
-    "xc_day_qty": 1,
-    "xc_month_qty": 17,
-    "xc_day_pct": 0.36,
-    "xc_month_pct": 2.61,
+    "jz_day_amt": 0.0,
+    "jz_month_amt": 628.0,
+    "jz_day_qty": 0,
+    "jz_month_qty": 4,
+    "jz_day_pct": 0.0,
+    "jz_month_pct": 0.62,
     "qj_day_amt": 0.0,
     "qj_month_amt": 0.0,
     "qj_day_qty": 0,
@@ -655,37 +655,31 @@
     "qj_month_pct": 0.0,
     "qj_recommend_day_amt": 0.0,
     "qj_recommend_month_amt": 0.0,
-    "mx_day_amt": 1180.1,
-    "mx_month_amt": 3561.73,
-    "mx_day_qty": 2,
-    "mx_month_qty": 16,
-    "mx_day_pct": 5.18,
-    "mx_month_pct": 3.69,
-    "d11_day_amt": 978.0,
-    "d11_month_amt": 2974.61,
-    "d11_day_qty": 2,
-    "d11_month_qty": 7,
-    "d11_day_pct": 4.3,
-    "d11_month_pct": 3.08,
-    "yj_day_amt": 0.0,
-    "yj_month_amt": 897.61,
-    "yj_day_qty": 0,
-    "yj_month_qty": 4,
-    "yj_day_pct": 0.0,
-    "yj_month_pct": 0.93,
-    "lt78_day_amt": 2710.27,
-    "lt78_month_amt": 10675.8,
-    "lt78_day_qty": 5,
-    "lt78_month_qty": 21,
-    "lt78_day_pct": 11.91,
-    "lt78_month_pct": 11.05,
+    "hz_day_amt": 0.0,
+    "hz_month_amt": 1096.0,
+    "hz_day_qty": 0,
+    "hz_month_qty": 4,
+    "hz_day_pct": 0.0,
+    "hz_month_pct": 1.09,
+    "sd_day_amt": 3033.0,
+    "sd_month_amt": 5399.0,
+    "sd_day_qty": 7,
+    "sd_month_qty": 11,
+    "sd_day_pct": 11.18,
+    "sd_month_pct": 5.35,
+    "lt78_day_amt": 3449.27,
+    "lt78_month_amt": 11414.8,
+    "lt78_day_qty": 6,
+    "lt78_month_qty": 22,
+    "lt78_day_pct": 12.72,
+    "lt78_month_pct": 11.31,
     "day_flow": 194,
-    "day_conv": 18.0,
-    "day_cnt_pos": 35,
-    "wk_yoy": -47.2,
+    "day_conv": 21.6,
+    "day_cnt_pos": 42,
+    "wk_yoy": -45.1,
     "wk_np_amt": 0.0,
-    "wk_amt": 111960.09000000001,
-    "wow": -26.0,
+    "wk_amt": 116321.09000000001,
+    "wow": -23.1,
     "wk_yoy_amt": 211975.8,
     "daily": [
       {
@@ -743,19 +737,19 @@
       {
         "date": "12/4",
         "weekday": "周五",
-        "total": 22764.1,
-        "lt": 2710.27,
+        "total": 27125.1,
+        "lt": 3449.27,
         "wos": 1518.0,
         "jl": 231.0,
-        "tx_cnt": 35,
+        "tx_cnt": 42,
         "target": 74800.0,
-        "rate": 30.4,
+        "rate": 36.3,
         "yoy_amt": 34506.2,
-        "yoy_pct": -34.0
+        "yoy_pct": -21.4
       }
     ],
-    "wk_atv": 419.33,
-    "wk_lt": 12094.37,
+    "wk_atv": 424.53,
+    "wk_lt": 12833.37,
     "wk_lt_qty": 0,
     "wk_hz_amt": 1096.0,
     "wk_jz_amt": 628.0,
@@ -792,11 +786,11 @@
         "store": "扬州万象汇",
         "title": "店员",
         "target": 150000.0,
-        "wk_sales": 9079.0,
-        "wk_qty": 21,
-        "wk_cnt": 16,
-        "wk_atv": 567.44,
-        "wk_jd": 1.31,
+        "wk_sales": 9628.0,
+        "wk_qty": 22,
+        "wk_cnt": 17,
+        "wk_atv": 566.35,
+        "wk_jd": 1.29,
         "wk_wos": 0,
         "wk_lt": 229.0,
         "wk_lt_qty": 1,
@@ -807,23 +801,23 @@
         "wk_sd": 0.0,
         "wk_sd_qty": 0,
         "wk_np": 0.0,
-        "wk_rate": 6.1,
+        "wk_rate": 6.4,
         "wk28_sales": 8015.0,
-        "wow": 13.3
+        "wow": 20.1
       },
       {
         "name": "文雅君",
         "store": "扬州万象汇",
         "title": "店员",
         "target": 150000.0,
-        "wk_sales": 6317.0,
-        "wk_qty": 13,
-        "wk_cnt": 12,
-        "wk_atv": 526.42,
-        "wk_jd": 1.08,
+        "wk_sales": 8094.0,
+        "wk_qty": 16,
+        "wk_cnt": 13,
+        "wk_atv": 622.62,
+        "wk_jd": 1.23,
         "wk_wos": 1347.0,
-        "wk_lt": 1368.0,
-        "wk_lt_qty": 2,
+        "wk_lt": 2107.0,
+        "wk_lt_qty": 3,
         "wk_hz": 0.0,
         "wk_hz_qty": 0,
         "wk_jz": 0.0,
@@ -831,20 +825,20 @@
         "wk_sd": 0.0,
         "wk_sd_qty": 0,
         "wk_np": 0.0,
-        "wk_rate": 4.2,
+        "wk_rate": 5.4,
         "wk28_sales": 14697.0,
-        "wow": -57.0
+        "wow": -44.9
       },
       {
         "name": "朱洪涛",
         "store": "扬州万象汇",
         "title": "店员",
         "target": 150000.0,
-        "wk_sales": 3985.0,
-        "wk_qty": 15,
-        "wk_cnt": 12,
-        "wk_atv": 332.08,
-        "wk_jd": 1.25,
+        "wk_sales": 4104.0,
+        "wk_qty": 16,
+        "wk_cnt": 13,
+        "wk_atv": 315.69,
+        "wk_jd": 1.23,
         "wk_wos": 309.0,
         "wk_lt": 229.0,
         "wk_lt_qty": 1,
@@ -857,7 +851,7 @@
         "wk_np": 0.0,
         "wk_rate": 2.7,
         "wk28_sales": 4692.0,
-        "wow": -15.1
+        "wow": -12.5
       }
     ],
     "扬州京华城": [
@@ -938,11 +932,11 @@
         "store": "扬州京华城",
         "title": "店员（长期兼职）",
         "target": 121777.777777778,
-        "wk_sales": 3039.0,
-        "wk_qty": 11,
-        "wk_cnt": 10,
-        "wk_atv": 303.9,
-        "wk_jd": 1.1,
+        "wk_sales": 3168.0,
+        "wk_qty": 12,
+        "wk_cnt": 11,
+        "wk_atv": 288.0,
+        "wk_jd": 1.09,
         "wk_wos": 0,
         "wk_lt": 0.0,
         "wk_lt_qty": 0,
@@ -953,7 +947,7 @@
         "wk_sd": 0.0,
         "wk_sd_qty": 0,
         "wk_np": 0.0,
-        "wk_rate": 2.5,
+        "wk_rate": 2.6,
         "wk28_sales": 0,
         "wow": null
       },
@@ -962,10 +956,10 @@
         "store": "扬州京华城",
         "title": "初级店长",
         "target": 60888.8888888889,
-        "wk_sales": 2277.0,
-        "wk_qty": 3,
-        "wk_cnt": 3,
-        "wk_atv": 759.0,
+        "wk_sales": 2756.0,
+        "wk_qty": 4,
+        "wk_cnt": 4,
+        "wk_atv": 689.0,
         "wk_jd": 1.0,
         "wk_wos": 629.0,
         "wk_lt": 629.0,
@@ -977,9 +971,9 @@
         "wk_sd": 0.0,
         "wk_sd_qty": 0,
         "wk_np": 0.0,
-        "wk_rate": 3.7,
+        "wk_rate": 4.5,
         "wk28_sales": 4281.0,
-        "wow": -46.8
+        "wow": -35.6
       }
     ],
     "扬州江都金鹰": [
@@ -1106,6 +1100,30 @@
         "wow": 60.1
       },
       {
+        "name": "黄小莉1",
+        "store": "泰州万象城",
+        "title": "初级店长",
+        "target": 60777.7777777778,
+        "wk_sales": 5533.0,
+        "wk_qty": 18,
+        "wk_cnt": 15,
+        "wk_atv": 368.87,
+        "wk_jd": 1.2,
+        "wk_wos": 828.0,
+        "wk_lt": 739.0,
+        "wk_lt_qty": 2,
+        "wk_hz": 418.0,
+        "wk_hz_qty": 2,
+        "wk_jz": 0.0,
+        "wk_jz_qty": 0,
+        "wk_sd": 0.0,
+        "wk_sd_qty": 0,
+        "wk_np": 0.0,
+        "wk_rate": 9.1,
+        "wk28_sales": 5515.0,
+        "wow": 0.3
+      },
+      {
         "name": "王璐",
         "store": "泰州万象城",
         "title": "店员",
@@ -1134,11 +1152,11 @@
         "store": "泰州万象城",
         "title": "店员",
         "target": 121555.555555556,
-        "wk_sales": 5237.0,
-        "wk_qty": 13,
-        "wk_cnt": 10,
-        "wk_atv": 523.7,
-        "wk_jd": 1.3,
+        "wk_sales": 5326.0,
+        "wk_qty": 14,
+        "wk_cnt": 11,
+        "wk_atv": 484.18,
+        "wk_jd": 1.27,
         "wk_wos": 449.0,
         "wk_lt": 0.0,
         "wk_lt_qty": 0,
@@ -1149,9 +1167,9 @@
         "wk_sd": 0.0,
         "wk_sd_qty": 0,
         "wk_np": 0.0,
-        "wk_rate": 4.3,
+        "wk_rate": 4.4,
         "wk28_sales": 8354.0,
-        "wow": -37.3
+        "wow": -36.2
       },
       {
         "name": "王丹",
@@ -1176,30 +1194,6 @@
         "wk_rate": 3.9,
         "wk28_sales": 12209.0,
         "wow": -60.9
-      },
-      {
-        "name": "黄小莉1",
-        "store": "泰州万象城",
-        "title": "初级店长",
-        "target": 60777.7777777778,
-        "wk_sales": 4314.0,
-        "wk_qty": 17,
-        "wk_cnt": 14,
-        "wk_atv": 308.14,
-        "wk_jd": 1.21,
-        "wk_wos": 828.0,
-        "wk_lt": 739.0,
-        "wk_lt_qty": 2,
-        "wk_hz": 418.0,
-        "wk_hz_qty": 2,
-        "wk_jz": 0.0,
-        "wk_jz_qty": 0,
-        "wk_sd": 0.0,
-        "wk_sd_qty": 0,
-        "wk_np": 0.0,
-        "wk_rate": 7.1,
-        "wk28_sales": 5515.0,
-        "wow": -21.8
       }
     ],
     "淮安新亚": [
@@ -1378,13 +1372,13 @@
   "_series": {
     "扬州万象汇": {
       "ARCHITECTURE": 6299.0,
+      "ICONS": 4477.95,
       "NINJAGO": 3674.0,
+      "LEL": 3068.26,
       "TECHNIC": 3049.0,
-      "LEL": 2949.26,
-      "ICONS": 2739.95,
       "DUPLO": 2128.07,
+      "FRIENDS": 2096.0,
       "CITY": 1918.13,
-      "FRIENDS": 1547.0,
       "MINECRAFT": 1324.0,
       "BOTANICALS": 1183.0,
       "HARRY POTTER TM": 489.0,
@@ -1398,8 +1392,8 @@
     },
     "扬州京华城": {
       "CITY": 5636.79,
+      "LEL": 3030.44,
       "ICONS": 2787.0,
-      "LEL": 2422.44,
       "HARRY POTTER TM": 2157.0,
       "EDITIONS": 2118.0,
       "SPEED CHAMPIONS": 2039.0,
@@ -1428,12 +1422,12 @@
       "ICONS": -589.0
     },
     "泰州万象城": {
+      "TECHNIC": 4293.62,
       "ICONS": 3534.22,
       "NINJAGO": 3264.48,
-      "TECHNIC": 3074.62,
       "LEL": 2789.06,
       "DUPLO": 2650.01,
-      "CITY": 2441.6,
+      "CITY": 2530.6,
       "HARRY POTTER TM": 2228.0,
       "DISNEY ANIMATION": 1972.0,
       "MINECRAFT": 1261.84,
@@ -1475,11 +1469,11 @@
       "MINIFIGURES": 70.52
     },
     "_region": {
-      "CITY": 14250.62,
-      "TECHNIC": 12286.45,
+      "CITY": 14339.62,
+      "TECHNIC": 13505.45,
       "NINJAGO": 11541.71,
-      "LEL": 10041.13,
-      "ICONS": 8472.17,
+      "LEL": 10768.13,
+      "ICONS": 10210.17,
       "DUPLO": 7176.72,
       "ARCHITECTURE": 6948.0,
       "HARRY POTTER TM": 6402.1,
@@ -1487,7 +1481,7 @@
       "BOTANICALS": 4923.36,
       "MINECRAFT": 4503.17,
       "SPEED CHAMPIONS": 4408.17,
-      "FRIENDS": 3544.73,
+      "FRIENDS": 4093.73,
       "EDITIONS": 2347.0,
       "MONKIE KID": 1944.0,
       "CREATOR": 1454.81,
@@ -1511,6 +1505,14 @@
         "amt": 1915.38,
         "qty": 4
       },
+      "假日小屋": {
+        "amt": 1900.95,
+        "qty": 2
+      },
+      "圣诞特快列车": {
+        "amt": 1478.0,
+        "qty": 2
+      },
       "15周年纪念款 四武器铁匠铺": {
         "amt": 1258.0,
         "qty": 2
@@ -1527,10 +1529,6 @@
         "amt": 1099.0,
         "qty": 1
       },
-      "假日小屋": {
-        "amt": 901.95,
-        "qty": 1
-      },
       "生命源龙": {
         "amt": 899.0,
         "qty": 1
@@ -1542,10 +1540,6 @@
       "警用巡逻艇大追击": {
         "amt": 775.8,
         "qty": 3
-      },
-      "圣诞特快列车": {
-        "amt": 739.0,
-        "qty": 1
       },
       "森林动物奇趣探险": {
         "amt": 699.0,
@@ -1561,6 +1555,14 @@
       },
       "布加迪Chiron Pur Sport超级跑车": {
         "amt": 579.0,
+        "qty": 1
+      },
+      "圣诞饰品精选 2": {
+        "amt": 572.28,
+        "qty": 5
+      },
+      "梦幻糖果乐园": {
+        "amt": 549.0,
         "qty": 1
       },
       "宝马 M4 GT3 EVO 赛车": {
@@ -1590,10 +1592,6 @@
       "大号圣诞老奶奶小人仔": {
         "amt": 479.39,
         "qty": 1
-      },
-      "圣诞饰品精选 2": {
-        "amt": 453.28,
-        "qty": 4
       },
       "粉玫瑰花束": {
         "amt": 428.0,
@@ -1719,12 +1717,20 @@
         "amt": 53.6,
         "qty": 1
       },
+      "乐高®透明痛包挂件": {
+        "amt": 39.0,
+        "qty": 1
+      },
       "怪物史瑞克系列": {
         "amt": 35.2,
         "qty": 1
       }
     },
     "扬州京华城": {
+      "圣诞老人的圣诞节倒计时": {
+        "amt": 1437.0,
+        "qty": 3
+      },
       "霍格沃茨™城堡和庭院": {
         "amt": 1369.0,
         "qty": 1
@@ -1752,10 +1758,6 @@
       "海岸警卫队救援船和直升机": {
         "amt": 979.0,
         "qty": 1
-      },
-      "圣诞老人的圣诞节倒计时": {
-        "amt": 958.0,
-        "qty": 2
       },
       "法拉利 SF90 XX Stradale 跑车": {
         "amt": 941.69,
@@ -1905,6 +1907,10 @@
         "amt": 247.39,
         "qty": 1
       },
+      "黄色旅行箱": {
+        "amt": 245.0,
+        "qty": 2
+      },
       "布加迪 Centodieci 超级跑车": {
         "amt": 224.31,
         "qty": 1
@@ -1943,10 +1949,6 @@
       },
       "乐高香蕉人发光钥匙扣": {
         "amt": 119.0,
-        "qty": 1
-      },
-      "黄色旅行箱": {
-        "amt": 116.0,
         "qty": 1
       },
       "神奇独角兽": {
@@ -2084,6 +2086,10 @@
       "法拉利 488 Pista 跑车": {
         "amt": 1637.66,
         "qty": 3
+      },
+      "保时捷911 GT3 REXY AO Racing赛车": {
+        "amt": 1219.0,
+        "qty": 1
       },
       "圣诞特快列车": {
         "amt": 739.0,
@@ -2257,6 +2263,10 @@
         "amt": 199.0,
         "qty": 1
       },
+      "警用摩托车大追击": {
+        "amt": 178.0,
+        "qty": 2
+      },
       "可爱的仓鼠": {
         "amt": 170.52,
         "qty": 2
@@ -2326,10 +2336,6 @@
         "qty": 1
       },
       "电动超跑": {
-        "amt": 89.0,
-        "qty": 1
-      },
-      "警用摩托车大追击": {
         "amt": 89.0,
         "qty": 1
       },
@@ -2580,15 +2586,15 @@
         "qty": 1
       },
       "假日小屋": {
-        "amt": 4606.17,
-        "qty": 5
+        "amt": 5605.17,
+        "qty": 6
+      },
+      "圣诞老人的圣诞节倒计时": {
+        "amt": 3851.38,
+        "qty": 8
       },
       "法拉利 488 Pista 跑车": {
         "amt": 3745.66,
-        "qty": 7
-      },
-      "圣诞老人的圣诞节倒计时": {
-        "amt": 3372.38,
         "qty": 7
       },
       "Godzilla（哥斯拉）": {
@@ -2618,6 +2624,10 @@
       "警用巡逻艇大追击": {
         "amt": 2289.4,
         "qty": 9
+      },
+      "圣诞特快列车": {
+        "amt": 2217.0,
+        "qty": 3
       },
       "霍格沃茨城堡：东翼": {
         "amt": 2079.0,
@@ -2651,10 +2661,6 @@
         "amt": 1497.0,
         "qty": 3
       },
-      "圣诞特快列车": {
-        "amt": 1478.0,
-        "qty": 2
-      },
       "披萨外卖工厂": {
         "amt": 1358.04,
         "qty": 3
@@ -2679,6 +2685,10 @@
         "amt": 1240.28,
         "qty": 6
       },
+      "保时捷911 GT3 REXY AO Racing赛车": {
+        "amt": 1219.0,
+        "qty": 1
+      },
       "101忠狗": {
         "amt": 1199.0,
         "qty": 1
@@ -2694,6 +2704,10 @@
       "梅西的庆祝时刻": {
         "amt": 1099.0,
         "qty": 1
+      },
+      "梦幻糖果乐园": {
+        "amt": 1068.0,
+        "qty": 2
       },
       "治愈盆栽": {
         "amt": 1066.28,
@@ -2731,6 +2745,10 @@
         "amt": 958.39,
         "qty": 2
       },
+      "圣诞饰品精选 2": {
+        "amt": 920.31,
+        "qty": 8
+      },
       "黄色摩托车": {
         "amt": 918.93,
         "qty": 11
@@ -2742,10 +2760,6 @@
       "生命源龙": {
         "amt": 899.0,
         "qty": 1
-      },
-      "圣诞饰品精选 2": {
-        "amt": 801.31,
-        "qty": 7
       },
       "怀尔德菲勒的变形神龙机甲": {
         "amt": 799.0,
@@ -2807,6 +2821,10 @@
         "amt": 619.0,
         "qty": 1
       },
+      "警用摩托车大追击": {
+        "amt": 615.52,
+        "qty": 7
+      },
       "家庭住宅": {
         "amt": 599.0,
         "qty": 1
@@ -2847,17 +2865,9 @@
         "amt": 549.0,
         "qty": 1
       },
-      "警用摩托车大追击": {
-        "amt": 526.52,
-        "qty": 6
-      },
       "凯和寇的组合式战车": {
         "amt": 521.48,
         "qty": 2
-      },
-      "梦幻糖果乐园": {
-        "amt": 519.0,
-        "qty": 1
       },
       "末影龙": {
         "amt": 509.0,
@@ -3047,6 +3057,10 @@
         "amt": 246.0,
         "qty": 2
       },
+      "黄色旅行箱": {
+        "amt": 245.0,
+        "qty": 2
+      },
       "消防车": {
         "amt": 244.4,
         "qty": 1
@@ -3139,10 +3153,6 @@
         "amt": 118.0,
         "qty": 2
       },
-      "黄色旅行箱": {
-        "amt": 116.0,
-        "qty": 1
-      },
       "莉萝和史迪奇 安琪": {
         "amt": 110.64,
         "qty": 1
@@ -3169,6 +3179,10 @@
       },
       "金色小人仔钥匙扣": {
         "amt": 53.6,
+        "qty": 1
+      },
+      "乐高®透明痛包挂件": {
+        "amt": 39.0,
         "qty": 1
       }
     }
@@ -3225,12 +3239,12 @@
   "_conversion": {
     "扬州万象汇": {
       "flow": 0,
-      "cnt": 48,
+      "cnt": 51,
       "rate": null
     },
     "扬州京华城": {
       "flow": 0,
-      "cnt": 52,
+      "cnt": 54,
       "rate": null
     },
     "扬州江都金鹰": {
@@ -3240,7 +3254,7 @@
     },
     "泰州万象城": {
       "flow": 0,
-      "cnt": 60,
+      "cnt": 62,
       "rate": null
     },
     "淮安新亚": {
@@ -3255,19 +3269,19 @@
     },
     "_region": {
       "flow": 0,
-      "cnt": 220,
+      "cnt": 227,
       "rate": null
     }
   },
   "_weekly_conversion": {
     "扬州万象汇": {
       "flow": 0,
-      "cnt": 57,
+      "cnt": 60,
       "rate": null
     },
     "扬州京华城": {
       "flow": 0,
-      "cnt": 60,
+      "cnt": 62,
       "rate": null
     },
     "扬州江都金鹰": {
@@ -3277,7 +3291,7 @@
     },
     "泰州万象城": {
       "flow": 0,
-      "cnt": 75,
+      "cnt": 77,
       "rate": null
     },
     "淮安新亚": {
@@ -3292,7 +3306,7 @@
     },
     "_region": {
       "flow": 0,
-      "cnt": 267,
+      "cnt": 274,
       "rate": null
     }
   },
