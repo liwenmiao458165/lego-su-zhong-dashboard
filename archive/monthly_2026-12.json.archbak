@@ -1,32 +1,32 @@
 {
   "扬州万象汇": {
-    "month_amt": 46366.0,
-    "mom": 47.9,
-    "mom_prev": 31344.0,
-    "yoy": 62.3,
-    "yoy_prev": 28560.3,
+    "month_amt": 142971.1,
+    "mom": 229.9,
+    "mom_prev": 43335.8,
+    "yoy": 17.5,
+    "yoy_prev": 121719.5,
     "target": 528000.0,
-    "month_rate": 8.8,
-    "month_cnt": 65,
-    "month_qty": 84,
-    "month_atv": 713.32,
-    "month_jd": 1.29,
-    "month_wos": 1147.0,
+    "month_rate": 27.1,
+    "month_cnt": 181,
+    "month_qty": 250,
+    "month_atv": 789.9,
+    "month_jd": 1.38,
+    "month_wos": 2344.0,
     "new_amt": 0.0,
     "new_qty": 0,
     "new_cnt": 0,
     "new_rate": 0.0,
-    "month_jl": 2701.0,
-    "month_lt": 4083.0,
-    "month_lt_qty": 7,
+    "month_jl": 6416.0,
+    "month_lt": 8608.0,
+    "month_lt_qty": 16,
     "month_qj": 0.0,
     "month_qj_qty": 0,
-    "month_hz": 0.0,
-    "month_hz_qty": 0,
-    "month_jz": 498.0,
-    "month_jz_qty": 2,
-    "month_sd": 4878.0,
-    "month_sd_qty": 12,
+    "month_hz": 368.0,
+    "month_hz_qty": 2,
+    "month_jz": 996.0,
+    "month_jz_qty": 4,
+    "month_sd": 9839.0,
+    "month_sd_qty": 23,
     "daily": [
       {
         "day": 1,
@@ -79,41 +79,69 @@
         "wos": 0.0,
         "jl": 236.0,
         "tx_cnt": 26
+      },
+      {
+        "day": 5,
+        "amt": 65888.1,
+        "target": 17032.26,
+        "rate": 386.8,
+        "yoy_amt": 34262.3,
+        "yoy_pct": 92.3,
+        "lt": 2900.0,
+        "lt_qty": 6,
+        "wos": 0.0,
+        "jl": 1938.0,
+        "tx_cnt": 73
+      },
+      {
+        "day": 6,
+        "amt": 30717.0,
+        "target": 17032.26,
+        "rate": 180.3,
+        "yoy_amt": 58896.9,
+        "yoy_pct": -47.8,
+        "lt": 1625.0,
+        "lt_qty": 3,
+        "wos": 1197.0,
+        "jl": 1777.0,
+        "tx_cnt": 43
       }
     ],
     "daily_prev": [
       13260.0,
       5927.0,
       7901.0,
-      4256.0
+      4256.0,
+      5393.4,
+      6598.4
     ]
   },
   "扬州京华城": {
-    "month_amt": 36549.99,
-    "mom": -4.6,
-    "mom_prev": 38327.0,
-    "yoy": 53.4,
-    "yoy_prev": 23832.2,
+    "month_amt": 73011.99,
+    "mom": 34.2,
+    "mom_prev": 54411.4,
+    "yoy": -24.2,
+    "yoy_prev": 96324.2,
     "target": 548000.0,
-    "month_rate": 6.7,
-    "month_cnt": 73,
-    "month_qty": 98,
-    "month_atv": 500.68,
-    "month_jd": 1.34,
-    "month_wos": 4989.0,
+    "month_rate": 13.3,
+    "month_cnt": 165,
+    "month_qty": 220,
+    "month_atv": 442.5,
+    "month_jd": 1.33,
+    "month_wos": 3990.0,
     "new_amt": 0.0,
     "new_qty": 0,
     "new_cnt": 0,
     "new_rate": 0.0,
-    "month_jl": 1632.0,
-    "month_lt": 5211.53,
-    "month_lt_qty": 9,
+    "month_jl": 2873.0,
+    "month_lt": 5470.53,
+    "month_lt_qty": 11,
     "month_qj": 0.0,
     "month_qj_qty": 0,
-    "month_hz": 678.0,
-    "month_hz_qty": 2,
-    "month_jz": 0.0,
-    "month_jz_qty": 0,
+    "month_hz": 1176.0,
+    "month_hz_qty": 4,
+    "month_jz": 996.0,
+    "month_jz_qty": 4,
     "month_sd": 1936.0,
     "month_sd_qty": 4,
     "daily": [
@@ -168,26 +196,54 @@
         "wos": 1796.0,
         "jl": 679.0,
         "tx_cnt": 28
+      },
+      {
+        "day": 5,
+        "amt": 23087.0,
+        "target": 17677.42,
+        "rate": 130.6,
+        "yoy_amt": 29274.4,
+        "yoy_pct": -21.1,
+        "lt": 50.0,
+        "lt_qty": 1,
+        "wos": -999.0,
+        "jl": 1080.0,
+        "tx_cnt": 55
+      },
+      {
+        "day": 6,
+        "amt": 13375.0,
+        "target": 17677.42,
+        "rate": 75.7,
+        "yoy_amt": 43217.6,
+        "yoy_pct": -69.1,
+        "lt": 209.0,
+        "lt_qty": 1,
+        "wos": 0.0,
+        "jl": 161.0,
+        "tx_cnt": 37
       }
     ],
     "daily_prev": [
       20215.0,
       7370.0,
       4710.0,
-      6032.0
+      6032.0,
+      8554.2,
+      7530.2
     ]
   },
   "扬州江都金鹰": {
-    "month_amt": 5850.0,
-    "mom": -52.7,
-    "mom_prev": 12377.0,
-    "yoy": -57.9,
-    "yoy_prev": 13884.2,
+    "month_amt": 16428.0,
+    "mom": -37.1,
+    "mom_prev": 26098.4,
+    "yoy": -55.1,
+    "yoy_prev": 36615.4,
     "target": 235000.0,
-    "month_rate": 2.5,
-    "month_cnt": 19,
-    "month_qty": 23,
-    "month_atv": 307.89,
+    "month_rate": 7.0,
+    "month_cnt": 47,
+    "month_qty": 57,
+    "month_atv": 349.53,
     "month_jd": 1.21,
     "month_wos": 547.0,
     "new_amt": 0.0,
@@ -195,16 +251,16 @@
     "new_cnt": 0,
     "new_rate": 0.0,
     "month_jl": 378.0,
-    "month_lt": 629.0,
-    "month_lt_qty": 1,
+    "month_lt": 1527.0,
+    "month_lt_qty": 3,
     "month_qj": 0.0,
     "month_qj_qty": 0,
     "month_hz": 0.0,
     "month_hz_qty": 0,
-    "month_jz": 0.0,
-    "month_jz_qty": 0,
-    "month_sd": 0.0,
-    "month_sd_qty": 0,
+    "month_jz": 1256.0,
+    "month_jz_qty": 4,
+    "month_sd": 2196.0,
+    "month_sd_qty": 4,
     "daily": [
       {
         "day": 1,
@@ -257,41 +313,69 @@
         "wos": 0.0,
         "jl": 0.0,
         "tx_cnt": 4
+      },
+      {
+        "day": 5,
+        "amt": 7670.0,
+        "target": 7580.65,
+        "rate": 101.2,
+        "yoy_amt": 12768.2,
+        "yoy_pct": -39.9,
+        "lt": 0.0,
+        "lt_qty": 0,
+        "wos": 0.0,
+        "jl": 0.0,
+        "tx_cnt": 17
+      },
+      {
+        "day": 6,
+        "amt": 2908.0,
+        "target": 7580.65,
+        "rate": 38.4,
+        "yoy_amt": 9963.0,
+        "yoy_pct": -70.8,
+        "lt": 898.0,
+        "lt_qty": 2,
+        "wos": 0.0,
+        "jl": 0.0,
+        "tx_cnt": 11
       }
     ],
     "daily_prev": [
       4683.0,
       5169.0,
       1370.0,
-      1155.0
+      1155.0,
+      1315.0,
+      12406.4
     ]
   },
   "泰州万象城": {
-    "month_amt": 31220.0,
-    "mom": -12.7,
-    "mom_prev": 35743.0,
-    "yoy": 42.5,
-    "yoy_prev": 21905.9,
+    "month_amt": 78586.0,
+    "mom": 51.0,
+    "mom_prev": 52043.6,
+    "yoy": 36.8,
+    "yoy_prev": 57430.9,
     "target": 547000.0,
-    "month_rate": 5.7,
-    "month_cnt": 74,
-    "month_qty": 100,
-    "month_atv": 421.89,
+    "month_rate": 14.4,
+    "month_cnt": 216,
+    "month_qty": 291,
+    "month_atv": 363.82,
     "month_jd": 1.35,
-    "month_wos": 2673.0,
+    "month_wos": 3449.0,
     "new_amt": 0.0,
     "new_qty": 0,
     "new_cnt": 0,
     "new_rate": 0.0,
-    "month_jl": 1615.0,
-    "month_lt": 2933.0,
-    "month_lt_qty": 8,
-    "month_qj": 0.0,
-    "month_qj_qty": 0,
-    "month_hz": 418.0,
-    "month_hz_qty": 2,
-    "month_jz": 628.0,
-    "month_jz_qty": 4,
+    "month_jl": 2214.0,
+    "month_lt": 7006.7,
+    "month_lt_qty": 18,
+    "month_qj": 849.0,
+    "month_qj_qty": 1,
+    "month_hz": 1326.0,
+    "month_hz_qty": 4,
+    "month_jz": 1834.0,
+    "month_jz_qty": 8,
     "month_sd": 2366.0,
     "month_sd_qty": 4,
     "daily": [
@@ -346,35 +430,63 @@
         "wos": 1826.0,
         "jl": 805.0,
         "tx_cnt": 26
+      },
+      {
+        "day": 5,
+        "amt": 24139.0,
+        "target": 17645.16,
+        "rate": 136.8,
+        "yoy_amt": 16039.0,
+        "yoy_pct": 50.5,
+        "lt": 2174.4,
+        "lt_qty": 4,
+        "wos": 776.0,
+        "jl": 599.0,
+        "tx_cnt": 71
+      },
+      {
+        "day": 6,
+        "amt": 23227.0,
+        "target": 17645.16,
+        "rate": 131.6,
+        "yoy_amt": 19486.0,
+        "yoy_pct": 19.2,
+        "lt": 1899.3,
+        "lt_qty": 6,
+        "wos": 0.0,
+        "jl": 0.0,
+        "tx_cnt": 71
       }
     ],
     "daily_prev": [
       14886.0,
       5343.0,
       5557.0,
-      9957.0
+      9957.0,
+      8808.2,
+      7492.4
     ]
   },
   "淮安新亚": {
-    "month_amt": 8474.1,
-    "mom": -50.1,
-    "mom_prev": 16983.0,
-    "yoy": -8.6,
-    "yoy_prev": 9271.3,
+    "month_amt": 17040.1,
+    "mom": -27.9,
+    "mom_prev": 23622.0,
+    "yoy": -19.3,
+    "yoy_prev": 21118.8,
     "target": 157000.0,
-    "month_rate": 5.4,
-    "month_cnt": 24,
-    "month_qty": 26,
-    "month_atv": 353.09,
-    "month_jd": 1.08,
-    "month_wos": 738.0,
+    "month_rate": 10.9,
+    "month_cnt": 51,
+    "month_qty": 62,
+    "month_atv": 334.12,
+    "month_jd": 1.22,
+    "month_wos": 937.0,
     "new_amt": 0.0,
     "new_qty": 0,
     "new_cnt": 0,
     "new_rate": 0.0,
-    "month_jl": 1800.0,
-    "month_lt": 629.0,
-    "month_lt_qty": 1,
+    "month_jl": 2758.0,
+    "month_lt": 1347.0,
+    "month_lt_qty": 3,
     "month_qj": 0.0,
     "month_qj_qty": 0,
     "month_hz": 0.0,
@@ -435,41 +547,69 @@
         "wos": 0.0,
         "jl": 938.0,
         "tx_cnt": 10
+      },
+      {
+        "day": 5,
+        "amt": 4268.0,
+        "target": 5064.52,
+        "rate": 84.3,
+        "yoy_amt": 3885.0,
+        "yoy_pct": 9.9,
+        "lt": 269.0,
+        "lt_qty": 1,
+        "wos": 199.0,
+        "jl": 509.0,
+        "tx_cnt": 17
+      },
+      {
+        "day": 6,
+        "amt": 4298.0,
+        "target": 5064.52,
+        "rate": 84.9,
+        "yoy_amt": 7962.5,
+        "yoy_pct": -46.0,
+        "lt": 449.0,
+        "lt_qty": 1,
+        "wos": 0.0,
+        "jl": 449.0,
+        "tx_cnt": 10
       }
     ],
     "daily_prev": [
       8309.0,
       1940.0,
       6382.0,
-      352.0
+      352.0,
+      5027.0,
+      1612.0
     ]
   },
   "淮安万象城": {
-    "month_amt": 8867.0,
-    "mom": -50.8,
-    "mom_prev": 18025.0,
-    "yoy": -36.7,
-    "yoy_prev": 14014.0,
+    "month_amt": 34111.0,
+    "mom": 26.8,
+    "mom_prev": 26893.9,
+    "yoy": -17.6,
+    "yoy_prev": 41383.0,
     "target": 411000.0,
-    "month_rate": 2.2,
-    "month_cnt": 35,
-    "month_qty": 46,
-    "month_atv": 253.34,
-    "month_jd": 1.31,
-    "month_wos": 618.0,
+    "month_rate": 8.3,
+    "month_cnt": 111,
+    "month_qty": 146,
+    "month_atv": 307.31,
+    "month_jd": 1.32,
+    "month_wos": 1795.0,
     "new_amt": 0.0,
     "new_qty": 0,
     "new_cnt": 0,
     "new_rate": 0.0,
-    "month_jl": 1225.0,
-    "month_lt": 254.27,
-    "month_lt_qty": 1,
+    "month_jl": 2849.0,
+    "month_lt": 2518.27,
+    "month_lt_qty": 7,
     "month_qj": 0.0,
     "month_qj_qty": 0,
     "month_hz": 0.0,
     "month_hz_qty": 0,
-    "month_jz": 0.0,
-    "month_jz_qty": 0,
+    "month_jz": 1028.0,
+    "month_jz_qty": 2,
     "month_sd": 0.0,
     "month_sd_qty": 0,
     "daily": [
@@ -524,39 +664,67 @@
         "wos": -478.0,
         "jl": 0.0,
         "tx_cnt": 11
+      },
+      {
+        "day": 5,
+        "amt": 13341.0,
+        "target": 13258.06,
+        "rate": 100.6,
+        "yoy_amt": 4279.0,
+        "yoy_pct": 211.8,
+        "lt": 2055.0,
+        "lt_qty": 5,
+        "wos": 179.0,
+        "jl": 801.0,
+        "tx_cnt": 42
+      },
+      {
+        "day": 6,
+        "amt": 11903.0,
+        "target": 13258.06,
+        "rate": 89.8,
+        "yoy_amt": 23090.0,
+        "yoy_pct": -48.4,
+        "lt": 209.0,
+        "lt_qty": 1,
+        "wos": 998.0,
+        "jl": 823.0,
+        "tx_cnt": 34
       }
     ],
     "daily_prev": [
       6518.0,
       4557.0,
       2863.0,
-      4087.0
+      4087.0,
+      2475.7,
+      6393.2
     ]
   },
   "_region": {
-    "month_amt": 137327.09,
-    "mom_prev": 152799.0,
-    "yoy_prev": 111467.9,
+    "month_amt": 362148.19,
+    "mom_prev": 226405.1,
+    "yoy_prev": 374591.8,
     "target": 2426000.0,
-    "month_cnt": 290,
-    "month_qty": 377,
-    "month_wos": 10712.0,
-    "month_jl": 9351.0,
-    "month_lt": 13739.8,
-    "month_lt_qty": 27,
-    "month_qj": 0.0,
-    "month_qj_qty": 0,
-    "month_hz": 1096.0,
-    "month_hz_qty": 4,
-    "month_jz": 1126.0,
-    "month_jz_qty": 6,
-    "month_sd": 9180.0,
-    "month_sd_qty": 20,
-    "mom": -10.1,
-    "yoy": 23.2,
-    "month_rate": 5.7,
-    "month_atv": 473.54,
-    "month_jd": 1.3,
+    "month_cnt": 771,
+    "month_qty": 1026,
+    "month_wos": 13062.0,
+    "month_jl": 17488.0,
+    "month_lt": 26477.5,
+    "month_lt_qty": 58,
+    "month_qj": 849.0,
+    "month_qj_qty": 1,
+    "month_hz": 2870.0,
+    "month_hz_qty": 10,
+    "month_jz": 6110.0,
+    "month_jz_qty": 22,
+    "month_sd": 16337.0,
+    "month_sd_qty": 35,
+    "mom": 60.0,
+    "yoy": -3.3,
+    "month_rate": 14.9,
+    "month_atv": 469.71,
+    "month_jd": 1.33,
     "new_amt": 0.0,
     "new_qty": 0,
     "new_cnt": 0,
@@ -601,178 +769,331 @@
         "yoy_pct": 78.4,
         "lt": 5774.27,
         "lt_qty": 11
+      },
+      {
+        "day": 5,
+        "amt": 138393.1,
+        "target": 78258.06,
+        "rate": 176.8,
+        "yoy_amt": 100507.9,
+        "yoy_pct": 24.4,
+        "lt": 7448.4,
+        "lt_qty": 17
+      },
+      {
+        "day": 6,
+        "amt": 86428.0,
+        "target": 78258.06,
+        "rate": 110.4,
+        "yoy_amt": 162616.0,
+        "yoy_pct": -54.2,
+        "lt": 5289.3,
+        "lt_qty": 14
       }
     ]
   },
   "_series": {
     "扬州万象汇": {
-      "ARCHITECTURE": 12768.0,
-      "ICONS": 5380.03,
-      "LEL": 4565.58,
-      "NINJAGO": 3674.0,
-      "TECHNIC": 3547.0,
-      "CITY": 2480.33,
-      "FRIENDS": 2096.0,
-      "DUPLO": 1972.67,
-      "BOTANICALS": 1183.0,
-      "MINECRAFT": 986.0,
+      "ARCHITECTURE": 32175.0,
+      "ICONS": 29244.81,
+      "LEL": 14906.55,
+      "NINJAGO": 9360.6,
+      "TECHNIC": 9063.1,
+      "STAR WARS TM": 6599.0,
+      "CITY": 6036.93,
+      "MINECRAFT": 2727.0,
+      "FRIENDS": 2712.0,
+      "BOTANICALS": 2683.81,
+      "SPEED CHAMPIONS": 2613.89,
+      "DUPLO": 2429.67,
+      "LEGO IDEAS": 2157.0,
+      "EDITIONS": 2118.0,
+      "DISNEY ANIMATION": 2036.0,
+      "ART": 1699.0,
+      "SUPER HEROES": 986.0,
+      "CREATOR": 970.02,
+      "JURASSIC WORLD": 899.0,
       "HARRY POTTER TM": 725.0,
-      "SPEED CHAMPIONS": 695.9,
-      "LEGO IDEAS": 629.0,
-      "DISNEY ANIMATION": 599.0,
-      "CREATOR": 539.1,
+      "ONE PIECE": 599.0,
       "MONKIE KID": 309.0,
-      "SUPER HEROES": 119.0
+      "MINIFIGURES": 74.3
     },
     "扬州京华城": {
-      "LEL": 5534.69,
+      "CITY": 9658.51,
+      "NINJAGO": 9423.05,
+      "LEL": 9379.07,
+      "DISNEY ANIMATION": 5111.0,
+      "SPEED CHAMPIONS": 5103.97,
       "ICONS": 4644.73,
-      "CITY": 3476.6,
-      "DISNEY ANIMATION": 2676.0,
-      "NINJAGO": 2650.67,
-      "SPEED CHAMPIONS": 2524.12,
-      "TECHNIC": 2188.23,
-      "HARRY POTTER TM": 2157.0,
+      "TECHNIC": 4522.76,
+      "HARRY POTTER TM": 3752.46,
+      "DUPLO": 3566.75,
+      "MINECRAFT": 3237.5,
+      "BOTANICALS": 2658.04,
       "EDITIONS": 2118.0,
-      "BOTANICALS": 1558.93,
-      "DUPLO": 1401.21,
-      "MINECRAFT": 1238.33,
+      "FRIENDS": 1579.36,
+      "SUPER HEROES": 1418.0,
+      "CREATOR": 1104.23,
+      "JURASSIC WORLD": 1096.2,
+      "MONKIE KID": 1047.0,
       "LEGO IDEAS": 629.0,
-      "CREATOR": 422.23,
-      "MONKIE KID": 309.0,
-      "JURASSIC WORLD": 219.0,
-      "MINIFIGURES": 148.4
+      "STAR WARS TM": 268.0,
+      "MINIFIGURES": 226.4
     },
     "扬州江都金鹰": {
-      "NINJAGO": 2066.0,
-      "CITY": 2056.69,
-      "TECHNIC": 1290.8,
-      "LEL": 628.0,
+      "TECHNIC": 3713.8,
+      "NINJAGO": 3652.0,
+      "ICONS": 3101.72,
+      "CITY": 2792.69,
+      "LEL": 1488.28,
+      "DUPLO": 835.31,
+      "FRIENDS": 519.0,
+      "BOTANICALS": 478.0,
+      "MINECRAFT": 447.0,
+      "DISNEY ANIMATION": 419.0,
       "HARRY POTTER TM": 269.0,
       "SPEED CHAMPIONS": 239.0,
-      "MINECRAFT": 179.0,
-      "DUPLO": 166.31,
-      "BOTANICALS": 129.0,
-      "MINIFIGURES": 74.2
+      "MINIFIGURES": 152.2
     },
     "泰州万象城": {
-      "TECHNIC": 4323.62,
-      "NINJAGO": 4207.93,
-      "CITY": 3558.6,
+      "NINJAGO": 10695.22,
+      "CITY": 9099.44,
+      "TECHNIC": 8126.01,
+      "HARRY POTTER TM": 6457.57,
+      "SPEED CHAMPIONS": 6067.69,
+      "LEL": 5944.88,
+      "MINECRAFT": 5217.84,
+      "FRIENDS": 5184.29,
+      "DUPLO": 5051.01,
+      "BOTANICALS": 3264.18,
+      "DISNEY ANIMATION": 3157.25,
       "ICONS": 3126.93,
-      "DUPLO": 2650.01,
-      "LEL": 2235.35,
-      "HARRY POTTER TM": 2228.0,
-      "MINECRAFT": 1790.84,
       "MONKIE KID": 1578.0,
       "SUPER MARIO": 1449.0,
-      "DISNEY ANIMATION": 1423.0,
-      "SPEED CHAMPIONS": 940.9,
-      "BOTANICALS": 782.72,
+      "CHINESE FESTIVALS": 1383.26,
+      "SUPER HEROES": 1179.52,
+      "CREATOR": 852.48,
+      "EDITIONS": 819.0,
+      "MINIFIGURES": 686.44,
       "ARCHITECTURE": 649.0,
       "LEGO IDEAS": 629.0,
-      "CREATOR": 533.48,
-      "MINIFIGURES": 287.1,
-      "JURASSIC WORLD": 219.0,
-      "SUPER HEROES": 122.52
+      "JURASSIC WORLD": 219.0
     },
     "淮安新亚": {
-      "TECHNIC": 3300.95,
+      "TECHNIC": 3818.95,
+      "CITY": 1902.0,
       "NINJAGO": 1878.0,
+      "LEL": 1788.0,
+      "DISNEY ANIMATION": 1521.0,
+      "DUPLO": 1266.0,
       "HARRY POTTER TM": 1259.1,
-      "DUPLO": 829.0,
-      "CITY": 754.0,
-      "DISNEY ANIMATION": 529.0,
-      "SPEED CHAMPIONS": 488.0,
-      "CREATOR": 209.0,
-      "BOTANICALS": 169.0,
-      "LEL": 149.0,
-      "MINIFIGURES": 35.05
+      "SPEED CHAMPIONS": 1205.0,
+      "BOTANICALS": 997.0,
+      "MONKIE KID": 738.0,
+      "MINECRAFT": 497.0,
+      "CREATOR": 388.0,
+      "FRIENDS": 247.92,
+      "MINIFIGURES": 190.05
     },
     "淮安万象城": {
-      "CITY": 2199.53,
-      "TECHNIC": 1743.74,
-      "DUPLO": 1431.88,
-      "FRIENDS": 782.73,
-      "LEL": 764.38,
-      "SPEED CHAMPIONS": 699.79,
+      "CITY": 7521.95,
+      "TECHNIC": 4461.74,
+      "SUPER MARIO": 3346.68,
+      "DUPLO": 3288.78,
+      "LEL": 2931.38,
+      "DISNEY ANIMATION": 2508.84,
+      "SPEED CHAMPIONS": 2432.95,
+      "NINJAGO": 1683.65,
+      "MINECRAFT": 1642.0,
+      "FRIENDS": 1190.73,
+      "SUPER HEROES": 1029.0,
+      "BOTANICALS": 997.87,
+      "JURASSIC WORLD": 757.0,
+      "ICONS": 739.0,
       "MONKIE KID": 618.0,
-      "BOTANICALS": 539.87,
-      "DISNEY ANIMATION": 319.0,
-      "NINJAGO": 155.56,
-      "MINIFIGURES": 70.52
+      "CREATOR": 598.0,
+      "STAR WARS TM": 308.0,
+      "MINIFIGURES": 181.43
     },
     "_region": {
-      "TECHNIC": 16394.34,
-      "NINJAGO": 14632.16,
-      "CITY": 14525.75,
-      "LEL": 13877.0,
-      "ARCHITECTURE": 13417.0,
-      "ICONS": 13151.69,
-      "DUPLO": 8451.08,
-      "HARRY POTTER TM": 6638.1,
-      "SPEED CHAMPIONS": 5587.71,
-      "DISNEY ANIMATION": 5546.0,
-      "BOTANICALS": 4362.52,
-      "MINECRAFT": 4194.17,
-      "FRIENDS": 2878.73,
-      "MONKIE KID": 2814.0,
-      "EDITIONS": 2118.0,
-      "LEGO IDEAS": 1887.0,
-      "CREATOR": 1703.81,
-      "SUPER MARIO": 1449.0,
-      "MINIFIGURES": 615.27,
-      "JURASSIC WORLD": 438.0,
-      "SUPER HEROES": 241.52
+      "ICONS": 40857.19,
+      "CITY": 37011.52,
+      "NINJAGO": 36692.52,
+      "LEL": 36438.16,
+      "TECHNIC": 33706.36,
+      "ARCHITECTURE": 32824.0,
+      "SPEED CHAMPIONS": 17662.5,
+      "DUPLO": 16437.52,
+      "DISNEY ANIMATION": 14753.09,
+      "MINECRAFT": 13768.34,
+      "HARRY POTTER TM": 12463.13,
+      "FRIENDS": 11433.3,
+      "BOTANICALS": 11078.9,
+      "STAR WARS TM": 7175.0,
+      "EDITIONS": 5055.0,
+      "SUPER MARIO": 4795.68,
+      "SUPER HEROES": 4612.52,
+      "MONKIE KID": 4290.0,
+      "CREATOR": 3912.73,
+      "LEGO IDEAS": 3415.0,
+      "JURASSIC WORLD": 2971.2,
+      "ART": 1699.0,
+      "MINIFIGURES": 1510.82,
+      "CHINESE FESTIVALS": 1383.26,
+      "ONE PIECE": 599.0
     }
   },
   "_products": {
     "扬州万象汇": {
       "圣家族大教堂": {
-        "amt": 12768.0,
-        "qty": 2
+        "amt": 32175.0,
+        "qty": 5
       },
       "Godzilla（哥斯拉）": {
-        "amt": 3369.0,
+        "amt": 10137.0,
+        "qty": 3
+      },
+      "假日小屋": {
+        "amt": 7348.1,
+        "qty": 8
+      },
+      "执行者号超级歼星舰": {
+        "amt": 6599.0,
+        "qty": 1
+      },
+      "指环王：米那斯提力斯": {
+        "amt": 5769.0,
         "qty": 1
       },
       "圣诞老人的圣诞节倒计时": {
-        "amt": 2871.0,
+        "amt": 5264.61,
+        "qty": 11
+      },
+      "埃菲尔铁塔": {
+        "amt": 5199.0,
+        "qty": 1
+      },
+      "杜卡迪 Desmo450 MX 原厂摩托车": {
+        "amt": 2475.84,
         "qty": 6
       },
-      "假日小屋": {
-        "amt": 2803.03,
-        "qty": 3
-      },
-      "圣诞特快列车": {
-        "amt": 1478.0,
+      "忍者双生泰坦机甲": {
+        "amt": 2373.1,
         "qty": 2
       },
+      "圣诞特快列车": {
+        "amt": 2217.0,
+        "qty": 3
+      },
+      "圣诞饰品精选 2": {
+        "amt": 2129.38,
+        "qty": 19
+      },
+      "海绵宝宝：比奇堡": {
+        "amt": 1899.0,
+        "qty": 1
+      },
+      "道格拉斯™ DC-3™ PAN AM® 客机": {
+        "amt": 1899.0,
+        "qty": 1
+      },
       "15周年纪念款 四武器铁匠铺": {
+        "amt": 1895.0,
+        "qty": 3
+      },
+      "生命源龙": {
+        "amt": 1798.0,
+        "qty": 2
+      },
+      "克劳德·莫奈 — 睡莲池上的桥": {
+        "amt": 1699.0,
+        "qty": 1
+      },
+      "宝马 M4 GT3 EVO 赛车": {
+        "amt": 1687.0,
+        "qty": 3
+      },
+      "客运飞机": {
+        "amt": 1678.0,
+        "qty": 2
+      },
+      "街机弹珠机": {
+        "amt": 1636.71,
+        "qty": 1
+      },
+      "高速列车": {
+        "amt": 1580.54,
+        "qty": 10
+      },
+      "变形金刚：声波": {
+        "amt": 1549.0,
+        "qty": 1
+      },
+      "圣诞老人的圣诞雪橇冒险": {
+        "amt": 1528.07,
+        "qty": 6
+      },
+      "Ferrari FXX K 赛车": {
+        "amt": 1527.0,
+        "qty": 3
+      },
+      "圣诞袜": {
+        "amt": 1525.0,
+        "qty": 5
+      },
+      "橙色的猫": {
         "amt": 1258.0,
         "qty": 2
       },
-      "忍者双生泰坦机甲": {
-        "amt": 1249.0,
-        "qty": 1
+      "瓦力与伊娃": {
+        "amt": 1228.0,
+        "qty": 2
       },
       "丽安的温馨小屋": {
         "amt": 1198.0,
+        "qty": 2
+      },
+      "骷髅": {
+        "amt": 1157.0,
+        "qty": 3
+      },
+      "布加迪Chiron Pur Sport超级跑车": {
+        "amt": 1103.0,
         "qty": 2
       },
       "公路自行车": {
         "amt": 1099.0,
         "qty": 1
       },
+      "梅西的庆祝时刻": {
+        "amt": 1099.0,
+        "qty": 1
+      },
+      "足球": {
+        "amt": 1019.0,
+        "qty": 1
+      },
+      "15周年纪念款 忍者道场展示台": {
+        "amt": 1017.0,
+        "qty": 3
+      },
+      "捷豹Project 7&路虎Defender": {
+        "amt": 968.0,
+        "qty": 2
+      },
       "大号圣诞老奶奶小人仔": {
         "amt": 958.39,
         "qty": 2
+      },
+      "Wallace & Gromit（超级无敌掌门狗）": {
+        "amt": 899.0,
+        "qty": 1
       },
       "机场航站楼": {
         "amt": 899.0,
         "qty": 1
       },
-      "生命源龙": {
+      "沧龙船只袭击": {
         "amt": 899.0,
         "qty": 1
       },
@@ -780,15 +1101,31 @@
         "amt": 849.0,
         "qty": 1
       },
-      "圣诞饰品精选 2": {
-        "amt": 787.2,
-        "qty": 7
+      "决战龙之刃": {
+        "amt": 799.0,
+        "qty": 1
+      },
+      "僵尸地牢": {
+        "amt": 787.0,
+        "qty": 3
       },
       "森林动物奇趣探险": {
         "amt": 699.0,
         "qty": 1
       },
-      "橙色的猫": {
+      "独角兽咖啡馆": {
+        "amt": 698.0,
+        "qty": 2
+      },
+      "摇钱树": {
+        "amt": 667.0,
+        "qty": 3
+      },
+      "机场消防车": {
+        "amt": 629.0,
+        "qty": 1
+      },
+      "驯龙高手：没牙仔": {
         "amt": 629.0,
         "qty": 1
       },
@@ -796,12 +1133,12 @@
         "amt": 599.0,
         "qty": 1
       },
-      "瓦力与伊娃": {
+      "橡胶果实": {
         "amt": 599.0,
         "qty": 1
       },
-      "布加迪Chiron Pur Sport超级跑车": {
-        "amt": 579.0,
+      "安琪": {
+        "amt": 549.0,
         "qty": 1
       },
       "梦幻糖果乐园": {
@@ -812,16 +1149,20 @@
         "amt": 533.0,
         "qty": 2
       },
-      "宝马 M4 GT3 EVO 赛车": {
-        "amt": 529.0,
-        "qty": 1
-      },
       "法拉利 488 Pista 跑车": {
         "amt": 524.0,
         "qty": 1
       },
-      "僵尸地牢": {
+      "警察大追捕运囚车": {
+        "amt": 522.0,
+        "qty": 3
+      },
+      "乐高®运输面包车": {
         "amt": 518.0,
+        "qty": 2
+      },
+      "凯和寇的组合式战车": {
+        "amt": 513.4,
         "qty": 2
       },
       "NASA Artemis 太空发射系统": {
@@ -836,8 +1177,16 @@
         "amt": 489.0,
         "qty": 1
       },
-      "捷豹Project 7&路虎Defender": {
-        "amt": 469.0,
+      "法拉利 499P 超跑": {
+        "amt": 475.54,
+        "qty": 2
+      },
+      "法拉利 SF90 XX Stradale 跑车": {
+        "amt": 467.9,
+        "qty": 2
+      },
+      "大号圣诞老人小人仔": {
+        "amt": 465.0,
         "qty": 1
       },
       "鲜花装饰香水瓶": {
@@ -848,21 +1197,45 @@
         "amt": 428.0,
         "qty": 1
       },
-      "杜卡迪 Desmo450 MX 原厂摩托车": {
-        "amt": 415.62,
+      "决战名场面：反浩克装甲大战浩克": {
+        "amt": 427.55,
         "qty": 1
       },
-      "骷髅": {
-        "amt": 379.0,
-        "qty": 1
+      "波斯菊": {
+        "amt": 403.37,
+        "qty": 3
       },
-      "独角兽咖啡馆": {
+      "消防直升机": {
+        "amt": 383.6,
+        "qty": 4
+      },
+      "冰雪奇缘创意拼搭": {
+        "amt": 378.0,
+        "qty": 2
+      },
+      "齐尔瓦的猿龙猛兽": {
+        "amt": 358.0,
+        "qty": 2
+      },
+      "苦力怕": {
         "amt": 349.0,
         "qty": 1
       },
-      "警察大追捕运囚车": {
-        "amt": 343.0,
+      "钢琴与猫": {
+        "amt": 349.0,
+        "qty": 1
+      },
+      "治愈盆栽": {
+        "amt": 342.81,
         "qty": 2
+      },
+      "黄色摩托车": {
+        "amt": 329.26,
+        "qty": 4
+      },
+      "迷你霍格沃茨城堡": {
+        "amt": 319.0,
+        "qty": 1
       },
       "悟空小侠迷你机甲": {
         "amt": 309.0,
@@ -872,20 +1245,48 @@
         "amt": 269.0,
         "qty": 1
       },
-      "圣诞老人的圣诞雪橇冒险": {
-        "amt": 251.38,
+      "蝙蝠侠与罗宾™蝙蝠战车™": {
+        "amt": 269.0,
+        "qty": 1
+      },
+      "独角兽蛋糕送货车": {
+        "amt": 267.0,
+        "qty": 3
+      },
+      "仙蒂瑞拉和动物朋友的城堡": {
+        "amt": 259.0,
+        "qty": 1
+      },
+      "凯的神龙战斗机甲": {
+        "amt": 258.55,
+        "qty": 3
+      },
+      "傲骨梅": {
+        "amt": 249.0,
+        "qty": 1
+      },
+      "迈凯伦W1超跑": {
+        "amt": 249.0,
+        "qty": 1
+      },
+      "开花的仙人掌": {
+        "amt": 242.63,
         "qty": 1
       },
       "自由的小精灵多比": {
         "amt": 236.0,
         "qty": 1
       },
-      "摇钱树": {
-        "amt": 229.0,
+      "玫瑰": {
+        "amt": 231.0,
+        "qty": 2
+      },
+      "布加迪 Vision GT 超级跑车": {
+        "amt": 228.7,
         "qty": 1
       },
-      "法拉利 SF90 XX Stradale 跑车": {
-        "amt": 226.9,
+      "Ken Block '65 福特野马 Hoonicorn V1": {
+        "amt": 224.75,
         "qty": 1
       },
       "数字火车——学习数数": {
@@ -896,11 +1297,15 @@
         "amt": 197.67,
         "qty": 1
       },
-      "冰雪奇缘创意拼搭": {
-        "amt": 189.0,
+      "拖拉机与市场": {
+        "amt": 179.0,
         "qty": 1
       },
-      "齐尔瓦的猿龙猛兽": {
+      "杰的神龙机甲大战": {
+        "amt": 179.0,
+        "qty": 1
+      },
+      "苍白之园": {
         "amt": 179.0,
         "qty": 1
       },
@@ -908,19 +1313,59 @@
         "amt": 178.0,
         "qty": 2
       },
+      "迈尔斯·莫拉莱斯钥匙链": {
+        "amt": 177.0,
+        "qty": 3
+      },
+      "蜘蛛侠汽车大战毒液化金刚狼": {
+        "amt": 170.45,
+        "qty": 1
+      },
+      "劳埃德的神龙战斗机甲": {
+        "amt": 169.55,
+        "qty": 2
+      },
       "电动超跑": {
         "amt": 169.33,
         "qty": 2
+      },
+      "山地探险车": {
+        "amt": 169.0,
+        "qty": 1
       },
       "礼盒庆典": {
         "amt": 169.0,
         "qty": 1
       },
-      "波斯菊": {
-        "amt": 139.0,
+      "小鸡农场": {
+        "amt": 166.0,
+        "qty": 1
+      },
+      "可爱的仓鼠": {
+        "amt": 163.02,
+        "qty": 2
+      },
+      "快乐盆栽": {
+        "amt": 159.0,
+        "qty": 1
+      },
+      "BAM LW(小人仔组合)": {
+        "amt": 158.0,
+        "qty": 2
+      },
+      "伦敦明信片": {
+        "amt": 135.78,
         "qty": 1
       },
       "德国明信片": {
+        "amt": 129.0,
+        "qty": 1
+      },
+      "生日纸杯蛋糕": {
+        "amt": 129.0,
+        "qty": 1
+      },
+      "雏菊": {
         "amt": 129.0,
         "qty": 1
       },
@@ -928,19 +1373,35 @@
         "amt": 129.0,
         "qty": 1
       },
+      "圣诞老人发光钥匙扣": {
+        "amt": 119.0,
+        "qty": 1
+      },
+      "绿忍者发光钥匙扣": {
+        "amt": 119.0,
+        "qty": 1
+      },
+      "蓝忍者发光钥匙扣": {
+        "amt": 119.0,
+        "qty": 1
+      },
       "迈尔斯·莫拉莱斯机甲大战蜘蛛侠 2099": {
         "amt": 119.0,
         "qty": 1
       },
-      "玫瑰": {
-        "amt": 117.0,
+      "达斯·维德钥匙链": {
+        "amt": 112.6,
+        "qty": 2
+      },
+      "蝴蝶女孩发光钥匙扣": {
+        "amt": 110.03,
+        "qty": 1
+      },
+      "海绵宝宝玩偶": {
+        "amt": 108.52,
         "qty": 1
       },
       "3 合 1 创意萌宠": {
-        "amt": 89.0,
-        "qty": 1
-      },
-      "劳埃德的神龙战斗机甲": {
         "amt": 89.0,
         "qty": 1
       },
@@ -952,16 +1413,40 @@
         "amt": 89.0,
         "qty": 1
       },
-      "黄色摩托车": {
-        "amt": 82.38,
+      "警用摩托车": {
+        "amt": 89.0,
         "qty": 1
       },
-      "可爱的仓鼠": {
-        "amt": 81.1,
-        "qty": 1
+      "怪物史瑞克系列": {
+        "amt": 74.3,
+        "qty": 2
       },
       "John Deere 1470H 轮式森林收割机": {
         "amt": 69.0,
+        "qty": 1
+      },
+      "幽灵蜘蛛钥匙扣": {
+        "amt": 59.0,
+        "qty": 1
+      },
+      "蜘蛛侠钥匙扣": {
+        "amt": 59.0,
+        "qty": 1
+      },
+      "酷帅蝙蝠侠钥匙链": {
+        "amt": 59.0,
+        "qty": 1
+      },
+      "金色小人仔钥匙扣": {
+        "amt": 53.9,
+        "qty": 1
+      },
+      "鲨鱼人钥匙扣": {
+        "amt": 53.9,
+        "qty": 1
+      },
+      "风暴骑兵钥匙链": {
+        "amt": 53.25,
         "qty": 1
       },
       "乐高®透明痛包挂件": {
@@ -970,33 +1455,61 @@
       }
     },
     "扬州京华城": {
+      "忍者双生泰坦机甲": {
+        "amt": 3687.0,
+        "qty": 3
+      },
       "Godzilla（哥斯拉）": {
         "amt": 3399.0,
         "qty": 1
+      },
+      "圣诞老人的圣诞节倒计时": {
+        "amt": 3370.62,
+        "qty": 7
       },
       "假日小屋": {
         "amt": 2766.73,
         "qty": 3
       },
-      "圣诞老人的圣诞节倒计时": {
-        "amt": 2412.62,
-        "qty": 5
-      },
       "霍格沃茨™城堡和庭院": {
-        "amt": 1369.0,
-        "qty": 1
+        "amt": 2718.0,
+        "qty": 2
+      },
+      "法拉利 SF90 XX Stradale 跑车": {
+        "amt": 2144.0,
+        "qty": 9
+      },
+      "海岸警卫队直升机": {
+        "amt": 2016.0,
+        "qty": 4
+      },
+      "圣诞袜": {
+        "amt": 1800.37,
+        "qty": 6
+      },
+      "大号圣诞老奶奶小人仔": {
+        "amt": 1453.85,
+        "qty": 3
       },
       "龙珠：神龙 & 悟空": {
         "amt": 1279.0,
         "qty": 1
       },
+      "3合1建筑工程车": {
+        "amt": 1240.28,
+        "qty": 6
+      },
       "101忠狗": {
         "amt": 1199.0,
         "qty": 1
       },
-      "法拉利 SF90 XX Stradale 跑车": {
-        "amt": 1184.25,
-        "qty": 5
+      "15周年纪念款 劳埃德的泰坦机甲": {
+        "amt": 1149.0,
+        "qty": 1
+      },
+      "钢铁侠 Mark 3 收藏版": {
+        "amt": 1149.0,
+        "qty": 1
       },
       "安琪": {
         "amt": 1128.0,
@@ -1006,27 +1519,103 @@
         "amt": 1099.0,
         "qty": 1
       },
+      "悟空小侠迷你机甲": {
+        "amt": 1047.0,
+        "qty": 3
+      },
+      "迷你霍格沃茨城堡": {
+        "amt": 1023.1,
+        "qty": 3
+      },
       "足球": {
         "amt": 1019.0,
         "qty": 1
+      },
+      "Ferrari FXX K 赛车": {
+        "amt": 1018.0,
+        "qty": 2
+      },
+      "NASA Artemis 太空发射系统": {
+        "amt": 998.0,
+        "qty": 2
       },
       "15周年纪念款 忍者道场展示台": {
         "amt": 973.67,
         "qty": 3
       },
+      "长发公主的城堡": {
+        "amt": 899.0,
+        "qty": 1
+      },
+      "客运飞机": {
+        "amt": 869.0,
+        "qty": 1
+      },
       "生命源龙": {
         "amt": 869.0,
         "qty": 1
       },
-      "3合1建筑工程车": {
-        "amt": 823.61,
-        "qty": 4
+      "港口货运列车": {
+        "amt": 849.0,
+        "qty": 1
       },
-      "迷你霍格沃茨城堡": {
-        "amt": 698.0,
+      "杜卡迪 Desmo450 MX 原厂摩托车": {
+        "amt": 831.24,
+        "qty": 2
+      },
+      "法拉利 F1® 赛车维修站": {
+        "amt": 754.83,
+        "qty": 3
+      },
+      "3合1忙碌的建筑工地": {
+        "amt": 749.0,
+        "qty": 1
+      },
+      "决战龙之刃": {
+        "amt": 749.0,
+        "qty": 1
+      },
+      "警用巡逻艇大追击": {
+        "amt": 741.46,
+        "qty": 3
+      },
+      "骷髅": {
+        "amt": 741.33,
+        "qty": 2
+      },
+      "布加迪 Vision GT 超级跑车": {
+        "amt": 734.56,
+        "qty": 3
+      },
+      "草莓熊": {
+        "amt": 673.0,
+        "qty": 2
+      },
+      "15周年纪念款 X-1 忍者战车": {
+        "amt": 669.0,
+        "qty": 1
+      },
+      "智能探险火车": {
+        "amt": 669.0,
+        "qty": 1
+      },
+      "海滩观光火车": {
+        "amt": 649.0,
+        "qty": 1
+      },
+      "水泥搅拌车": {
+        "amt": 643.54,
+        "qty": 2
+      },
+      "猫儿历险记萌萌玛丽猫": {
+        "amt": 643.0,
         "qty": 2
       },
       "15周年纪念款 四武器铁匠铺": {
+        "amt": 629.0,
+        "qty": 1
+      },
+      "棘龙逃生": {
         "amt": 629.0,
         "qty": 1
       },
@@ -1034,13 +1623,17 @@
         "amt": 629.0,
         "qty": 1
       },
+      "欢聚友谊树屋": {
+        "amt": 629.0,
+        "qty": 1
+      },
+      "摇钱树": {
+        "amt": 628.61,
+        "qty": 3
+      },
       "1966 福特 GT40 MKII 赛车": {
         "amt": 619.0,
         "qty": 1
-      },
-      "圣诞袜": {
-        "amt": 600.25,
-        "qty": 2
       },
       "驯龙高手：没牙仔": {
         "amt": 599.0,
@@ -1054,37 +1647,37 @@
         "amt": 577.6,
         "qty": 3
       },
+      "史迪奇和小金": {
+        "amt": 569.0,
+        "qty": 1
+      },
       "黄色挖掘装载车": {
         "amt": 538.0,
         "qty": 2
       },
-      "法拉利 F1® 赛车维修站": {
-        "amt": 511.8,
+      "凋灵之战": {
+        "amt": 529.0,
+        "qty": 1
+      },
+      "梦幻糖果乐园": {
+        "amt": 519.0,
+        "qty": 1
+      },
+      "傲骨梅": {
+        "amt": 502.11,
         "qty": 2
       },
-      "Ferrari FXX K 赛车": {
-        "amt": 509.0,
-        "qty": 1
+      "水下探险": {
+        "amt": 499.99,
+        "qty": 2
       },
       "郁金香花束": {
         "amt": 499.53,
         "qty": 1
       },
-      "NASA Artemis 太空发射系统": {
-        "amt": 499.0,
-        "qty": 1
-      },
-      "海岸警卫队直升机": {
-        "amt": 499.0,
-        "qty": 1
-      },
       "粉黛花束": {
         "amt": 499.0,
         "qty": 1
-      },
-      "布加迪 Vision GT 超级跑车": {
-        "amt": 491.56,
-        "qty": 2
       },
       "魔法福特安格利亚飞车": {
         "amt": 489.0,
@@ -1094,49 +1687,85 @@
         "amt": 479.0,
         "qty": 1
       },
-      "大号圣诞老奶奶小人仔": {
-        "amt": 479.0,
-        "qty": 1
+      "蝴蝶女孩发光钥匙扣": {
+        "amt": 476.0,
+        "qty": 4
+      },
+      "黄色旅行箱": {
+        "amt": 470.44,
+        "qty": 4
+      },
+      "F1®大电影同款APXGP赛车": {
+        "amt": 454.21,
+        "qty": 2
+      },
+      "布加迪 Centodieci 超级跑车": {
+        "amt": 449.2,
+        "qty": 2
       },
       "披萨外卖工厂": {
         "amt": 449.0,
         "qty": 1
       },
-      "摇钱树": {
-        "amt": 419.61,
-        "qty": 2
+      "捷豹Project 7&路虎Defender": {
+        "amt": 449.0,
+        "qty": 1
       },
       "兰博基尼 Revuelto 与 Huracán STO": {
         "amt": 375.0,
         "qty": 1
       },
-      "骷髅": {
-        "amt": 372.33,
-        "qty": 1
+      "齐尔瓦的猿龙猛兽": {
+        "amt": 358.0,
+        "qty": 2
       },
-      "草莓熊": {
+      "独角兽咖啡馆": {
         "amt": 349.0,
         "qty": 1
+      },
+      "小鸡农场": {
+        "amt": 340.0,
+        "qty": 2
+      },
+      "惊喜街机": {
+        "amt": 329.0,
+        "qty": 1
+      },
+      "苍白之园": {
+        "amt": 328.57,
+        "qty": 2
+      },
+      "黄色摩托车": {
+        "amt": 326.52,
+        "qty": 4
       },
       "SEGA® Mega Drive™ 游戏机": {
         "amt": 322.44,
         "qty": 1
       },
-      "水泥搅拌车": {
-        "amt": 319.0,
-        "qty": 1
+      "警察大追捕运囚车": {
+        "amt": 320.38,
+        "qty": 2
       },
       "钢琴与猫": {
         "amt": 319.0,
         "qty": 1
       },
-      "悟空小侠迷你机甲": {
-        "amt": 309.0,
+      "骏马": {
+        "amt": 319.0,
         "qty": 1
+      },
+      "BAM LW(小人仔组合)": {
+        "amt": 310.46,
+        "qty": 4
       },
       "自由的小精灵多比": {
         "amt": 299.0,
         "qty": 1
+      },
+      "消防直升机": {
+        "amt": 297.0,
+        "qty": 3
       },
       "假日探险野营车": {
         "amt": 269.0,
@@ -1146,6 +1775,22 @@
         "amt": 269.0,
         "qty": 1
       },
+      "机甲大战：蜘蛛侠大战章鱼博士": {
+        "amt": 269.0,
+        "qty": 1
+      },
+      "首夜防卫战": {
+        "amt": 269.0,
+        "qty": 1
+      },
+      "鲜花装饰香水瓶": {
+        "amt": 269.0,
+        "qty": 1
+      },
+      "史蒂夫针叶林冒险": {
+        "amt": 260.61,
+        "qty": 3
+      },
       "典雅兰": {
         "amt": 254.77,
         "qty": 1
@@ -1154,29 +1799,37 @@
         "amt": 251.38,
         "qty": 1
       },
-      "水下探险": {
-        "amt": 250.99,
+      "Monster Jam™ Grave Digger™ 火冰回力车": {
+        "amt": 251.0,
+        "qty": 1
+      },
+      "富贵竹": {
+        "amt": 249.0,
+        "qty": 1
+      },
+      "法拉利 499P 超跑": {
+        "amt": 249.0,
         "qty": 1
       },
       "闪电麦坤": {
         "amt": 249.0,
         "qty": 1
       },
+      "幼年霸王龙运输车": {
+        "amt": 248.2,
+        "qty": 1
+      },
       "财神爷": {
         "amt": 247.39,
         "qty": 1
       },
-      "黄色旅行箱": {
-        "amt": 245.0,
-        "qty": 2
-      },
-      "警用巡逻艇大追击": {
-        "amt": 242.8,
+      "禁林：守护神咒": {
+        "amt": 246.46,
         "qty": 1
       },
-      "布加迪 Centodieci 超级跑车": {
-        "amt": 224.31,
-        "qty": 1
+      "怪物史瑞克系列": {
+        "amt": 226.4,
+        "qty": 6
       },
       "恐龙宝宝：无齿翼龙": {
         "amt": 219.0,
@@ -1186,11 +1839,23 @@
         "amt": 219.0,
         "qty": 1
       },
-      "小鸡农场": {
-        "amt": 179.0,
+      "黄色出租车": {
+        "amt": 207.23,
+        "qty": 2
+      },
+      "神奇独角兽": {
+        "amt": 197.23,
+        "qty": 2
+      },
+      "治愈盆栽": {
+        "amt": 189.0,
         "qty": 1
       },
-      "齐尔瓦的猿龙猛兽": {
+      "礼盒庆典": {
+        "amt": 189.0,
+        "qty": 1
+      },
+      "曼达洛围攻战战斗套装": {
         "amt": 179.0,
         "qty": 1
       },
@@ -1198,17 +1863,33 @@
         "amt": 178.47,
         "qty": 1
       },
-      "苍白之园": {
-        "amt": 167.01,
-        "qty": 1
-      },
-      "BAM LW(小人仔组合)": {
-        "amt": 158.0,
+      "劳埃德的神龙战斗机甲": {
+        "amt": 178.0,
         "qty": 2
       },
-      "怪物史瑞克系列": {
-        "amt": 148.4,
-        "qty": 4
+      "冰雪奇缘创意拼搭": {
+        "amt": 169.0,
+        "qty": 1
+      },
+      "高速列车": {
+        "amt": 169.0,
+        "qty": 1
+      },
+      "薯条餐车": {
+        "amt": 165.64,
+        "qty": 1
+      },
+      "杰的神龙机甲大战": {
+        "amt": 161.38,
+        "qty": 1
+      },
+      "快乐盆栽": {
+        "amt": 159.0,
+        "qty": 1
+      },
+      "电动超跑": {
+        "amt": 151.9,
+        "qty": 2
       },
       "波斯菊": {
         "amt": 127.16,
@@ -1226,28 +1907,92 @@
         "amt": 119.0,
         "qty": 1
       },
-      "太空宝宝发光钥匙扣": {
-        "amt": 108.86,
+      "鲨鱼发光钥匙扣": {
+        "amt": 119.0,
         "qty": 1
       },
-      "神奇独角兽": {
-        "amt": 103.23,
+      "红龙裝男孩发光钥匙扣": {
+        "amt": 109.8,
+        "qty": 1
+      },
+      "太空宝宝发光钥匙扣": {
+        "amt": 108.86,
         "qty": 1
       },
       "乐高热狗人发光钥匙扣": {
         "amt": 99.0,
         "qty": 1
       },
-      "黄色摩托车": {
-        "amt": 82.23,
+      "仙人掌发光钥匙扣": {
+        "amt": 99.0,
         "qty": 1
       },
-      "电动超跑": {
+      "旋风车队-建筑装载机": {
+        "amt": 89.0,
+        "qty": 1
+      },
+      "曼达洛人与古古的飞行摩托™": {
+        "amt": 89.0,
+        "qty": 1
+      },
+      "警用摩托车大追击": {
+        "amt": 89.0,
+        "qty": 1
+      },
+      "独角兽蛋糕送货车": {
+        "amt": 82.36,
+        "qty": 1
+      },
+      "3 合 1 创意萌宠": {
+        "amt": 81.54,
+        "qty": 1
+      },
+      "警用摩托车": {
+        "amt": 80.33,
+        "qty": 1
+      },
+      "高速改装赛车": {
         "amt": 69.0,
+        "qty": 1
+      },
+      "幽灵蜘蛛钥匙扣": {
+        "amt": 59.0,
+        "qty": 1
+      },
+      "唐老鸭钥匙链": {
+        "amt": 53.25,
+        "qty": 1
+      },
+      "乐高®迪士尼冰雪奇缘 2 艾莎钥匙链": {
+        "amt": 39.0,
         "qty": 1
       }
     },
     "扬州江都金鹰": {
+      "假日小屋": {
+        "amt": 1832.72,
+        "qty": 2
+      },
+      "法拉利 488 Pista 跑车": {
+        "amt": 1622.33,
+        "qty": 3
+      },
+      "15周年纪念款 忍者道场展示台": {
+        "amt": 1595.0,
+        "qty": 5
+      },
+      "龙珠：神龙 & 悟空": {
+        "amt": 1269.0,
+        "qty": 1
+      },
+      "15周年纪念款 四武器铁匠铺": {
+        "amt": 1258.0,
+        "qty": 2
+      },
+      "宝马 M4 GT3 EVO 赛车": {
+        "amt": 1093.33,
+        "qty": 2
+      },
       "客运飞机": {
         "amt": 899.0,
         "qty": 1
@@ -1256,16 +2001,16 @@
         "amt": 799.0,
         "qty": 1
       },
-      "15周年纪念款 忍者道场展示台": {
-        "amt": 638.0,
-        "qty": 2
-      },
-      "15周年纪念款 四武器铁匠铺": {
-        "amt": 629.0,
+      "智能探险火车": {
+        "amt": 669.0,
         "qty": 1
       },
-      "法拉利 488 Pista 跑车": {
-        "amt": 549.0,
+      "黄色挖掘装载车": {
+        "amt": 546.96,
+        "qty": 2
+      },
+      "梦幻糖果乐园": {
+        "amt": 519.0,
         "qty": 1
       },
       "Ferrari FXX K 赛车": {
@@ -1280,12 +2025,36 @@
         "amt": 460.04,
         "qty": 1
       },
+      "艾莎的冰雪城堡和雪上冒险": {
+        "amt": 419.0,
+        "qty": 1
+      },
+      "苍白之园": {
+        "amt": 358.0,
+        "qty": 2
+      },
+      "睡莲": {
+        "amt": 349.0,
+        "qty": 1
+      },
+      "警察大追捕运囚车": {
+        "amt": 338.0,
+        "qty": 2
+      },
       "自由的小精灵多比": {
         "amt": 269.0,
         "qty": 1
       },
-      "黄色挖掘装载车": {
-        "amt": 267.96,
+      "财神爷": {
+        "amt": 269.0,
+        "qty": 1
+      },
+      "旋风车队-警用卡车": {
+        "amt": 260.69,
+        "qty": 3
+      },
+      "圣诞老人的圣诞雪橇冒险": {
+        "amt": 252.8,
         "qty": 1
       },
       "Monster Jam™ Grave Digger™ 火冰回力车": {
@@ -1296,21 +2065,29 @@
         "amt": 239.0,
         "qty": 1
       },
-      "苍白之园": {
-        "amt": 179.0,
+      "圣诞老人发光钥匙扣": {
+        "amt": 238.0,
+        "qty": 2
+      },
+      "山地探险车": {
+        "amt": 189.0,
         "qty": 1
       },
-      "旋风车队-警用卡车": {
-        "amt": 171.69,
+      "黄色摩托车": {
+        "amt": 172.67,
         "qty": 2
+      },
+      "高速列车": {
+        "amt": 169.0,
+        "qty": 1
       },
       "拖拉机与市场": {
         "amt": 166.31,
         "qty": 1
       },
-      "警察大追捕运囚车": {
-        "amt": 159.0,
-        "qty": 1
+      "怪物史瑞克系列": {
+        "amt": 152.2,
+        "qty": 4
       },
       "玫瑰": {
         "amt": 129.0,
@@ -1320,19 +2097,55 @@
         "amt": 129.0,
         "qty": 1
       },
+      "圣诞饰品精选 2": {
+        "amt": 110.48,
+        "qty": 1
+      },
       "消防直升机": {
         "amt": 99.0,
         "qty": 1
       },
-      "怪物史瑞克系列": {
-        "amt": 74.2,
-        "qty": 2
+      "蝴蝶女孩发光钥匙扣": {
+        "amt": 99.0,
+        "qty": 1
+      },
+      "史蒂夫针叶林冒险": {
+        "amt": 89.0,
+        "qty": 1
+      },
+      "John Deere 1470H 轮式森林收割机": {
+        "amt": 83.67,
+        "qty": 1
+      },
+      "唐老鸭钥匙链": {
+        "amt": 59.0,
+        "qty": 1
       }
     },
     "泰州万象城": {
       "霍格沃茨城堡：东翼": {
-        "amt": 2079.0,
-        "qty": 1
+        "amt": 4178.0,
+        "qty": 2
+      },
+      "法拉利 488 Pista 跑车": {
+        "amt": 3279.99,
+        "qty": 6
+      },
+      "怀尔德菲勒的变形神龙机甲": {
+        "amt": 2347.0,
+        "qty": 3
+      },
+      "15周年纪念款 忍者道场展示台": {
+        "amt": 1965.38,
+        "qty": 6
+      },
+      "15周年纪念款 四武器铁匠铺": {
+        "amt": 1887.0,
+        "qty": 3
+      },
+      "美人鱼过山车": {
+        "amt": 1818.0,
+        "qty": 2
       },
       "假日小屋": {
         "amt": 1813.93,
@@ -1342,33 +2155,125 @@
         "amt": 1669.0,
         "qty": 1
       },
-      "法拉利 488 Pista 跑车": {
-        "amt": 1637.66,
-        "qty": 3
+      "法拉利 SF90 XX Stradale 跑车": {
+        "amt": 1636.77,
+        "qty": 7
+      },
+      "摇钱树": {
+        "amt": 1543.01,
+        "qty": 7
       },
       "咚奇刚 街机游戏": {
         "amt": 1449.0,
         "qty": 1
       },
+      "捷豹Project 7&路虎Defender": {
+        "amt": 1427.0,
+        "qty": 3
+      },
+      "霍格沃茨™城堡和庭院": {
+        "amt": 1372.57,
+        "qty": 1
+      },
+      "警用巡逻艇大追击": {
+        "amt": 1276.61,
+        "qty": 5
+      },
       "齐天大圣终极变形机甲": {
         "amt": 1269.0,
         "qty": 1
       },
-      "15周年纪念款 四武器铁匠铺": {
-        "amt": 1258.0,
+      "丽安的温馨小屋": {
+        "amt": 1235.57,
         "qty": 2
       },
       "保时捷911 GT3 REXY AO Racing赛车": {
         "amt": 1219.0,
         "qty": 1
       },
+      "欢聚友谊树屋": {
+        "amt": 1198.0,
+        "qty": 2
+      },
+      "黄色摩托车": {
+        "amt": 1151.35,
+        "qty": 14
+      },
+      "治愈盆栽": {
+        "amt": 1080.64,
+        "qty": 6
+      },
+      "安琪": {
+        "amt": 1058.0,
+        "qty": 2
+      },
+      "僵尸地牢": {
+        "amt": 1056.0,
+        "qty": 4
+      },
+      "迷你霍格沃茨城堡": {
+        "amt": 1004.56,
+        "qty": 3
+      },
+      "Ferrari FXX K 赛车": {
+        "amt": 993.76,
+        "qty": 2
+      },
+      "东坡望月楼": {
+        "amt": 964.26,
+        "qty": 1
+      },
       "客运飞机": {
         "amt": 899.0,
+        "qty": 1
+      },
+      "披萨外卖工厂": {
+        "amt": 898.0,
+        "qty": 2
+      },
+      "决战名场面：反浩克装甲大战浩克": {
+        "amt": 878.0,
+        "qty": 2
+      },
+      "兰博基尼 Revuelto 与 Huracán STO": {
+        "amt": 868.0,
+        "qty": 2
+      },
+      "艾莎的冰雪城堡和雪上冒险": {
+        "amt": 856.25,
+        "qty": 2
+      },
+      "圣诞花环": {
+        "amt": 849.0,
+        "qty": 1
+      },
+      "法拉利车队HP夏尔·勒克莱尔头盔": {
+        "amt": 819.0,
+        "qty": 1
+      },
+      "凯和寇的组合式战车": {
+        "amt": 790.48,
+        "qty": 3
+      },
+      "3合1忙碌的建筑工地": {
+        "amt": 769.0,
+        "qty": 1
+      },
+      "唤魔者村庄袭击": {
+        "amt": 769.0,
         "qty": 1
       },
       "圣诞特快列车": {
         "amt": 739.0,
         "qty": 1
+      },
+      "花墙": {
+        "amt": 734.3,
+        "qty": 1
+      },
+      "法拉利 499P 超跑": {
+        "amt": 721.12,
+        "qty": 3
       },
       "3合1现代温馨房屋": {
         "amt": 699.0,
@@ -1378,9 +2283,9 @@
         "amt": 698.0,
         "qty": 2
       },
-      "摇钱树": {
-        "amt": 687.0,
-        "qty": 3
+      "怪物史瑞克系列": {
+        "amt": 686.44,
+        "qty": 19
       },
       "巴黎 - 爱之城": {
         "amt": 649.0,
@@ -1390,13 +2295,33 @@
         "amt": 629.0,
         "qty": 1
       },
+      "飞机，工程车和悬浮船组合套装": {
+        "amt": 629.0,
+        "qty": 1
+      },
       "3 合 1 车道竞速": {
         "amt": 619.0,
         "qty": 1
       },
+      "3合1建筑工程车": {
+        "amt": 615.67,
+        "qty": 3
+      },
+      "15周年纪念款 X-1 忍者战车": {
+        "amt": 599.0,
+        "qty": 1
+      },
+      "凯的神龙战斗机甲": {
+        "amt": 594.36,
+        "qty": 7
+      },
       "驯龙高手：没牙仔": {
         "amt": 574.0,
         "qty": 1
+      },
+      "圣诞饰品精选 2": {
+        "amt": 561.6,
+        "qty": 5
       },
       "仙蒂瑞拉和动物朋友的城堡": {
         "amt": 558.0,
@@ -1406,21 +2331,33 @@
         "amt": 549.0,
         "qty": 1
       },
-      "治愈盆栽": {
-        "amt": 537.21,
-        "qty": 3
+      "喷气式客运飞机": {
+        "amt": 535.26,
+        "qty": 2
       },
-      "安琪": {
+      "粉黛花束": {
         "amt": 529.0,
         "qty": 1
       },
-      "凯和寇的组合式战车": {
-        "amt": 521.48,
+      "创意车辆集合": {
+        "amt": 525.01,
+        "qty": 3
+      },
+      "法拉利 F1® 赛车维修站": {
+        "amt": 511.8,
         "qty": 2
       },
       "圣诞老人的圣诞雪橇冒险": {
         "amt": 510.77,
         "qty": 2
+      },
+      "放大版乐高®小人仔": {
+        "amt": 509.0,
+        "qty": 1
+      },
+      "警察大追捕运囚车": {
+        "amt": 500.58,
+        "qty": 3
       },
       "NASA Artemis 太空发射系统": {
         "amt": 499.0,
@@ -1430,40 +2367,96 @@
         "amt": 499.0,
         "qty": 1
       },
+      "魔法福特安格利亚飞车": {
+        "amt": 489.0,
+        "qty": 1
+      },
+      "消防直升机": {
+        "amt": 480.65,
+        "qty": 5
+      },
+      "末影龙": {
+        "amt": 479.0,
+        "qty": 1
+      },
       "海岸警卫队直升机": {
         "amt": 479.0,
         "qty": 1
       },
-      "警用巡逻艇大追击": {
-        "amt": 469.61,
+      "布加迪 Centodieci 超级跑车": {
+        "amt": 478.0,
         "qty": 2
       },
-      "法拉利 SF90 XX Stradale 跑车": {
-        "amt": 457.9,
+      "海绵宝宝玩偶": {
+        "amt": 467.64,
+        "qty": 4
+      },
+      "F1®大电影同款APXGP赛车": {
+        "amt": 460.9,
         "qty": 2
+      },
+      "F1® 赛车手与迈凯伦赛车": {
+        "amt": 456.0,
+        "qty": 4
       },
       "动物创意拼搭": {
         "amt": 449.0,
         "qty": 1
       },
-      "披萨外卖工厂": {
-        "amt": 449.0,
+      "劳埃德的神龙战斗机甲": {
+        "amt": 445.0,
+        "qty": 5
+      },
+      "旋风车队-警用卡车": {
+        "amt": 437.54,
+        "qty": 5
+      },
+      "John Deere 1470H 轮式森林收割机": {
+        "amt": 433.91,
+        "qty": 5
+      },
+      "史蒂夫针叶林冒险": {
+        "amt": 421.18,
+        "qty": 5
+      },
+      "鲤鱼跃龙门": {
+        "amt": 419.0,
         "qty": 1
       },
-      "创意车辆集合": {
-        "amt": 346.01,
+      "F1® 运输卡车与奥迪F1® 赛车": {
+        "amt": 399.0,
+        "qty": 1
+      },
+      "与猪爷爷一起乘坐火车": {
+        "amt": 399.0,
+        "qty": 1
+      },
+      "骷髅": {
+        "amt": 399.0,
+        "qty": 1
+      },
+      "冰雪奇缘创意拼搭": {
+        "amt": 358.0,
+        "qty": 2
+      },
+      "山地探险车": {
+        "amt": 358.0,
+        "qty": 2
+      },
+      "草莓熊": {
+        "amt": 349.0,
+        "qty": 1
+      },
+      "创意积木盒": {
+        "amt": 338.0,
         "qty": 2
       },
       "猫儿历险记萌萌玛丽猫": {
         "amt": 336.0,
         "qty": 1
       },
-      "黄色摩托车": {
-        "amt": 329.96,
-        "qty": 4
-      },
-      "15周年纪念款 忍者道场展示台": {
-        "amt": 314.45,
+      "钢琴与猫": {
+        "amt": 319.0,
         "qty": 1
       },
       "悟空小侠迷你机甲": {
@@ -1474,21 +2467,45 @@
         "amt": 299.27,
         "qty": 1
       },
-      "怪物史瑞克系列": {
-        "amt": 287.1,
-        "qty": 8
-      },
-      "喷气式客运飞机": {
+      "宠物水上乐园": {
         "amt": 279.0,
         "qty": 1
       },
-      "僵尸地牢": {
+      "乐高®运输面包车": {
         "amt": 269.0,
         "qty": 1
       },
-      "凯的神龙战斗机甲": {
+      "自由的小精灵多比": {
+        "amt": 269.0,
+        "qty": 1
+      },
+      "首夜防卫战": {
+        "amt": 269.0,
+        "qty": 1
+      },
+      "旋风车队-建筑装载机": {
         "amt": 267.0,
         "qty": 3
+      },
+      "电动超跑": {
+        "amt": 267.0,
+        "qty": 3
+      },
+      "独角兽蛋糕送货车": {
+        "amt": 262.04,
+        "qty": 3
+      },
+      "向日葵": {
+        "amt": 258.0,
+        "qty": 2
+      },
+      "黄色出租车": {
+        "amt": 258.0,
+        "qty": 2
+      },
+      "创意花店": {
+        "amt": 252.68,
+        "qty": 1
       },
       "鸡骑士": {
         "amt": 250.99,
@@ -1498,25 +2515,37 @@
         "amt": 249.0,
         "qty": 1
       },
+      "财神爷": {
+        "amt": 247.39,
+        "qty": 1
+      },
       "开花的仙人掌": {
         "amt": 245.51,
         "qty": 1
       },
-      "法拉利 F1® 赛车维修站": {
-        "amt": 242.8,
+      "傲骨梅": {
+        "amt": 243.03,
         "qty": 1
       },
-      "F1®大电影同款APXGP赛车": {
-        "amt": 234.0,
+      "蝴蝶女孩发光钥匙扣": {
+        "amt": 238.0,
+        "qty": 2
+      },
+      "鲨鱼发光钥匙扣": {
+        "amt": 238.0,
+        "qty": 2
+      },
+      "红忍者发光钥匙扣": {
+        "amt": 233.57,
+        "qty": 2
+      },
+      "布加迪 Vision GT 超级跑车": {
+        "amt": 226.9,
         "qty": 1
       },
-      "海绵宝宝玩偶": {
-        "amt": 229.64,
-        "qty": 2
-      },
-      "圣诞饰品精选 2": {
-        "amt": 229.03,
-        "qty": 2
+      "劳埃德的威猛回力赛车": {
+        "amt": 219.0,
+        "qty": 1
       },
       "恐龙宝宝：无齿翼龙": {
         "amt": 219.0,
@@ -1530,29 +2559,33 @@
         "amt": 199.0,
         "qty": 1
       },
-      "消防直升机": {
-        "amt": 183.65,
-        "qty": 2
+      "经典角色集合": {
+        "amt": 197.67,
+        "qty": 1
       },
-      "劳埃德的神龙战斗机甲": {
-        "amt": 178.0,
-        "qty": 2
+      "小鸡农场": {
+        "amt": 179.0,
+        "qty": 1
+      },
+      "蜘蛛侠汽车大战毒液化金刚狼": {
+        "amt": 179.0,
+        "qty": 1
+      },
+      "齐尔瓦的猿龙猛兽": {
+        "amt": 179.0,
+        "qty": 1
       },
       "警用摩托车大追击": {
         "amt": 178.0,
         "qty": 2
       },
+      "摇滚盆栽": {
+        "amt": 173.7,
+        "qty": 1
+      },
       "可爱的仓鼠": {
         "amt": 170.52,
         "qty": 2
-      },
-      "冰雪奇缘创意拼搭": {
-        "amt": 169.0,
-        "qty": 1
-      },
-      "创意积木盒": {
-        "amt": 169.0,
-        "qty": 1
       },
       "高速列车": {
         "amt": 169.0,
@@ -1566,36 +2599,68 @@
         "amt": 149.0,
         "qty": 1
       },
+      "披萨小车": {
+        "amt": 139.0,
+        "qty": 1
+      },
       "迈尔斯·莫拉莱斯机甲大战蜘蛛侠 2099": {
         "amt": 122.52,
         "qty": 1
       },
-      "F1® 赛车手与迈凯伦赛车": {
+      "乐高幽灵发光钥匙扣": {
         "amt": 119.0,
+        "qty": 1
+      },
+      "乐高香蕉人发光钥匙扣": {
+        "amt": 119.0,
+        "qty": 1
+      },
+      "绿龙装女孩发光钥匙扣": {
+        "amt": 119.0,
+        "qty": 1
+      },
+      "霸王龙装备迷发光钥匙扣": {
+        "amt": 119.0,
+        "qty": 1
+      },
+      "蜘蛛侠钥匙扣": {
+        "amt": 118.0,
+        "qty": 2
+      },
+      "达斯·维德钥匙链": {
+        "amt": 118.0,
+        "qty": 2
+      },
+      "迈尔斯·莫拉莱斯钥匙链": {
+        "amt": 118.0,
+        "qty": 2
+      },
+      "圣诞老人发光钥匙扣": {
+        "amt": 114.57,
+        "qty": 1
+      },
+      "绿忍者发光钥匙扣": {
+        "amt": 113.91,
         "qty": 1
       },
       "莉萝和史迪奇 安琪": {
         "amt": 110.64,
         "qty": 1
       },
-      "John Deere 1470H 轮式森林收割机": {
-        "amt": 89.0,
+      "黄色旅行箱": {
+        "amt": 109.0,
         "qty": 1
       },
-      "旋风车队-建筑装载机": {
-        "amt": 89.0,
+      "蓝忍者发光钥匙扣": {
+        "amt": 103.94,
         "qty": 1
       },
-      "电动超跑": {
-        "amt": 89.0,
+      "警用摩托车": {
+        "amt": 80.33,
         "qty": 1
       },
-      "旋风车队-警用卡车": {
-        "amt": 81.54,
-        "qty": 1
-      },
-      "史蒂夫针叶林冒险": {
-        "amt": 73.85,
+      "酷帅蝙蝠侠钥匙链": {
+        "amt": 59.0,
         "qty": 1
       }
     },
@@ -1611,6 +2676,18 @@
       "忍者双生泰坦机甲": {
         "amt": 1249.0,
         "qty": 1
+      },
+      "草莓熊": {
+        "amt": 992.0,
+        "qty": 3
+      },
+      "复古蒸汽火车": {
+        "amt": 799.0,
+        "qty": 1
+      },
+      "悟空小侠迷你机甲": {
+        "amt": 738.0,
+        "qty": 2
       },
       "15周年纪念款 四武器铁匠铺": {
         "amt": 629.0,
@@ -1636,43 +2713,123 @@
         "amt": 479.0,
         "qty": 1
       },
+      "圣诞老人的圣诞节倒计时": {
+        "amt": 479.0,
+        "qty": 1
+      },
+      "大号圣诞老奶奶小人仔": {
+        "amt": 470.08,
+        "qty": 1
+      },
+      "布加迪 Centodieci 超级跑车": {
+        "amt": 458.0,
+        "qty": 2
+      },
+      "木兰花枝": {
+        "amt": 449.0,
+        "qty": 1
+      },
+      "杜卡迪 Desmo450 MX 原厂摩托车": {
+        "amt": 429.0,
+        "qty": 1
+      },
+      "睡莲": {
+        "amt": 379.0,
+        "qty": 1
+      },
+      "创意积木盒": {
+        "amt": 338.0,
+        "qty": 2
+      },
+      "黄色摩托车": {
+        "amt": 336.0,
+        "qty": 4
+      },
+      "兔八哥": {
+        "amt": 324.0,
+        "qty": 1
+      },
+      "苦力怕": {
+        "amt": 319.0,
+        "qty": 1
+      },
       "警察大追捕运囚车": {
         "amt": 318.0,
         "qty": 2
       },
+      "高速列车": {
+        "amt": 318.0,
+        "qty": 2
+      },
+      "圣诞老人的圣诞雪橇冒险": {
+        "amt": 279.0,
+        "qty": 1
+      },
       "喷气式客运飞机": {
         "amt": 271.0,
+        "qty": 1
+      },
+      "财神爷": {
+        "amt": 269.0,
+        "qty": 1
+      },
+      "布加迪 Vision GT 超级跑车": {
+        "amt": 249.0,
         "qty": 1
       },
       "法拉利 SF90 XX Stradale 跑车": {
         "amt": 249.0,
         "qty": 1
       },
-      "黄色摩托车": {
-        "amt": 247.0,
-        "qty": 3
+      "闪电麦坤": {
+        "amt": 249.0,
+        "qty": 1
       },
-      "布加迪 Centodieci 超级跑车": {
-        "amt": 239.0,
+      "宠物水上乐园": {
+        "amt": 247.92,
         "qty": 1
       },
       "鲜花装饰香水瓶": {
         "amt": 209.0,
         "qty": 1
       },
-      "创意积木盒": {
-        "amt": 169.0,
+      "3合1建筑工程车": {
+        "amt": 199.0,
         "qty": 1
+      },
+      "怪物史瑞克系列": {
+        "amt": 190.05,
+        "qty": 6
+      },
+      "复古相机": {
+        "amt": 179.0,
+        "qty": 1
+      },
+      "史蒂夫针叶林冒险": {
+        "amt": 178.0,
+        "qty": 2
       },
       "治愈盆栽": {
         "amt": 169.0,
         "qty": 1
       },
-      "高速列车": {
-        "amt": 149.0,
+      "薯条餐车": {
+        "amt": 167.42,
+        "qty": 1
+      },
+      "圣诞饰品精选 2": {
+        "amt": 119.0,
+        "qty": 1
+      },
+      "消防直升机": {
+        "amt": 92.58,
         "qty": 1
       },
       "电动超跑": {
+        "amt": 89.0,
+        "qty": 1
+      },
+      "警用摩托车大追击": {
         "amt": 89.0,
         "qty": 1
       },
@@ -1680,79 +2837,215 @@
         "amt": 76.0,
         "qty": 1
       },
-      "警用摩托车": {
+      "3 合 1 创意萌宠": {
         "amt": 69.0,
         "qty": 1
       },
-      "怪物史瑞克系列": {
-        "amt": 35.05,
+      "警用摩托车": {
+        "amt": 69.0,
         "qty": 1
       }
     },
     "淮安万象城": {
+      "咚奇刚 街机游戏": {
+        "amt": 2847.68,
+        "qty": 2
+      },
+      "长发公主的城堡": {
+        "amt": 1758.84,
+        "qty": 2
+      },
+      "Ferrari FXX K 赛车": {
+        "amt": 1532.81,
+        "qty": 3
+      },
+      "喷气式客运飞机": {
+        "amt": 1349.44,
+        "qty": 5
+      },
+      "布加迪Chiron Pur Sport超级跑车": {
+        "amt": 1086.19,
+        "qty": 2
+      },
+      "《复仇者联盟：毁灭之日》新复仇者联盟大厦": {
+        "amt": 1029.0,
+        "qty": 1
+      },
+      "客运飞机": {
+        "amt": 899.0,
+        "qty": 1
+      },
+      "骷髅": {
+        "amt": 798.0,
+        "qty": 2
+      },
+      "警用巡逻艇大追击": {
+        "amt": 787.0,
+        "qty": 3
+      },
+      "黄色挖掘装载车": {
+        "amt": 765.8,
+        "qty": 3
+      },
+      "圣诞特快列车": {
+        "amt": 739.0,
+        "qty": 1
+      },
+      "F1®大电影同款APXGP赛车": {
+        "amt": 736.16,
+        "qty": 3
+      },
+      "摇钱树": {
+        "amt": 648.61,
+        "qty": 3
+      },
+      "15周年纪念款 四武器铁匠铺": {
+        "amt": 629.0,
+        "qty": 1
+      },
       "悟空小侠迷你机甲": {
         "amt": 618.0,
         "qty": 2
+      },
+      "警用摩托车大追击": {
+        "amt": 615.52,
+        "qty": 7
+      },
+      "海滩观光火车": {
+        "amt": 599.0,
+        "qty": 1
+      },
+      "消防直升机": {
+        "amt": 572.82,
+        "qty": 6
       },
       "道奇 Viper GTS-R 跑车": {
         "amt": 549.0,
         "qty": 1
       },
-      "梦幻糖果乐园": {
-        "amt": 519.0,
-        "qty": 1
-      },
-      "警用巡逻艇大追击": {
-        "amt": 518.0,
+      "凯和寇的组合式战车": {
+        "amt": 538.0,
         "qty": 2
       },
-      "Ferrari FXX K 赛车": {
-        "amt": 513.0,
+      "幼年霸王龙运输车": {
+        "amt": 538.0,
+        "qty": 2
+      },
+      "创意积木盒": {
+        "amt": 537.0,
+        "qty": 3
+      },
+      "Monster Jam™ Grave Digger™ 火冰回力车": {
+        "amt": 523.0,
+        "qty": 2
+      },
+      "梦幻糖果乐园": {
+        "amt": 519.0,
         "qty": 1
       },
       "法拉利 488 Pista 跑车": {
         "amt": 511.0,
         "qty": 1
       },
-      "黄色挖掘装载车": {
-        "amt": 508.94,
+      "Game Boy™积木游戏机": {
+        "amt": 499.0,
+        "qty": 1
+      },
+      "乐高®得宝®豪华缤纷桶": {
+        "amt": 499.0,
+        "qty": 1
+      },
+      "捷豹Project 7&路虎Defender": {
+        "amt": 499.0,
+        "qty": 1
+      },
+      "消防车": {
+        "amt": 492.9,
         "qty": 2
       },
       "法拉利 SF90 XX Stradale 跑车": {
         "amt": 474.42,
         "qty": 2
       },
-      "警用摩托车大追击": {
-        "amt": 437.52,
-        "qty": 5
+      "宝马 E30 M3": {
+        "amt": 474.37,
+        "qty": 2
+      },
+      "高速列车": {
+        "amt": 472.8,
+        "qty": 3
+      },
+      "3合1建筑工程车": {
+        "amt": 438.0,
+        "qty": 2
+      },
+      "艾莎的冰雪城堡和雪上冒险": {
+        "amt": 431.0,
+        "qty": 1
       },
       "米奇的妙妙屋与米奇和布鲁托": {
         "amt": 419.0,
         "qty": 1
       },
-      "创意积木盒": {
-        "amt": 348.0,
+      "与猪爷爷一起乘坐火车": {
+        "amt": 369.0,
+        "qty": 1
+      },
+      "黄色旅行箱": {
+        "amt": 367.0,
+        "qty": 3
+      },
+      "治愈盆栽": {
+        "amt": 360.07,
         "qty": 2
       },
-      "高速列车": {
-        "amt": 323.8,
-        "qty": 2
+      "电动超跑": {
+        "amt": 356.0,
+        "qty": 4
+      },
+      "钢琴与猫": {
+        "amt": 349.0,
+        "qty": 1
+      },
+      "旋风车队-警用卡车": {
+        "amt": 341.1,
+        "qty": 4
+      },
+      "独角兽咖啡馆": {
+        "amt": 319.0,
+        "qty": 1
       },
       "草莓熊": {
         "amt": 319.0,
         "qty": 1
       },
-      "消防车": {
+      "迷你霍格沃茨城堡": {
+        "amt": 312.49,
+        "qty": 1
+      },
+      "15周年纪念款 忍者道场展示台": {
+        "amt": 286.0,
+        "qty": 1
+      },
+      "傲骨梅": {
         "amt": 269.0,
         "qty": 1
+      },
+      "史蒂夫针叶林冒险": {
+        "amt": 267.0,
+        "qty": 3
       },
       "创意花店": {
         "amt": 263.73,
         "qty": 1
       },
-      "喷气式客运飞机": {
-        "amt": 261.12,
-        "qty": 1
+      "黄色摩托车": {
+        "amt": 259.74,
+        "qty": 3
+      },
+      "黄色出租车": {
+        "amt": 258.0,
+        "qty": 2
       },
       "乐高®运输面包车": {
         "amt": 254.27,
@@ -1762,35 +3055,91 @@
         "amt": 252.58,
         "qty": 1
       },
+      "法拉利 499P 超跑": {
+        "amt": 249.0,
+        "qty": 1
+      },
+      "鲜花装饰香水瓶": {
+        "amt": 249.0,
+        "qty": 1
+      },
+      "财神爷": {
+        "amt": 247.39,
+        "qty": 1
+      },
       "开花的仙人掌": {
         "amt": 242.8,
         "qty": 1
       },
-      "宝马 E30 M3": {
-        "amt": 225.37,
-        "qty": 1
+      "红忍者发光钥匙扣": {
+        "amt": 238.0,
+        "qty": 2
       },
-      "3合1建筑工程车": {
+      "恐龙宝宝：无齿翼龙": {
         "amt": 219.0,
         "qty": 1
+      },
+      "经典角色集合": {
+        "amt": 219.0,
+        "qty": 1
+      },
+      "山地探险车": {
+        "amt": 189.0,
+        "qty": 1
+      },
+      "怪物史瑞克系列": {
+        "amt": 181.43,
+        "qty": 5
+      },
+      "创意车辆集合": {
+        "amt": 179.0,
+        "qty": 1
+      },
+      "小鸡农场": {
+        "amt": 179.0,
+        "qty": 1
+      },
+      "曼达洛围攻战战斗套装": {
+        "amt": 179.0,
+        "qty": 1
+      },
+      "苍白之园": {
+        "amt": 179.0,
+        "qty": 1
+      },
+      "薯条餐车": {
+        "amt": 179.0,
+        "qty": 1
+      },
+      "旋风车队-建筑装载机": {
+        "amt": 178.0,
+        "qty": 2
+      },
+      "警用摩托车": {
+        "amt": 178.0,
+        "qty": 2
+      },
+      "高速改装赛车": {
+        "amt": 178.0,
+        "qty": 2
       },
       "冰雪奇缘创意拼搭": {
         "amt": 176.88,
         "qty": 1
       },
-      "治愈盆栽": {
-        "amt": 171.07,
-        "qty": 1
-      },
-      "黄色摩托车": {
-        "amt": 170.74,
+      "劳埃德的神龙战斗机甲": {
+        "amt": 155.65,
         "qty": 2
       },
-      "心形饰品": {
+      "伦敦明信片": {
+        "amt": 149.0,
+        "qty": 1
+      },
+      "克隆人震击士兵™机甲": {
         "amt": 129.0,
         "qty": 1
       },
-      "黄色出租车": {
+      "心形饰品": {
         "amt": 129.0,
         "qty": 1
       },
@@ -1798,7 +3147,7 @@
         "amt": 126.0,
         "qty": 1
       },
-      "红忍者发光钥匙扣": {
+      "圣诞饰品精选 2": {
         "amt": 119.0,
         "qty": 1
       },
@@ -1806,259 +3155,559 @@
         "amt": 119.0,
         "qty": 1
       },
-      "消防直升机": {
-        "amt": 90.68,
+      "意大利明信片": {
+        "amt": 115.51,
         "qty": 1
       },
-      "劳埃德的神龙战斗机甲": {
-        "amt": 80.56,
+      "独角兽蛋糕送货车": {
+        "amt": 89.0,
         "qty": 1
       },
       "凯的神龙战斗机甲": {
         "amt": 75.0,
         "qty": 1
       },
-      "怪物史瑞克系列": {
-        "amt": 70.52,
-        "qty": 2
-      },
       "幽灵蜘蛛钥匙扣": {
+        "amt": 59.0,
+        "qty": 1
+      },
+      "达斯·维德钥匙链": {
         "amt": 59.0,
         "qty": 1
       }
     },
     "_region": {
       "圣家族大教堂": {
-        "amt": 12768.0,
-        "qty": 2
+        "amt": 32175.0,
+        "qty": 5
       },
       "假日小屋": {
-        "amt": 7383.69,
-        "qty": 8
+        "amt": 13761.48,
+        "qty": 15
       },
       "Godzilla（哥斯拉）": {
-        "amt": 6768.0,
-        "qty": 2
+        "amt": 13536.0,
+        "qty": 4
       },
       "圣诞老人的圣诞节倒计时": {
-        "amt": 5782.62,
-        "qty": 12
-      },
-      "15周年纪念款 四武器铁匠铺": {
-        "amt": 4403.0,
-        "qty": 7
-      },
-      "法拉利 488 Pista 跑车": {
-        "amt": 3745.66,
-        "qty": 7
-      },
-      "霍格沃茨™城堡和庭院": {
-        "amt": 2628.1,
-        "qty": 2
-      },
-      "法拉利 SF90 XX Stradale 跑车": {
-        "amt": 2592.47,
-        "qty": 11
+        "amt": 9613.23,
+        "qty": 20
       },
       "忍者双生泰坦机甲": {
-        "amt": 2498.0,
+        "amt": 7309.1,
+        "qty": 6
+      },
+      "15周年纪念款 四武器铁匠铺": {
+        "amt": 6927.0,
+        "qty": 11
+      },
+      "执行者号超级歼星舰": {
+        "amt": 6599.0,
+        "qty": 1
+      },
+      "法拉利 488 Pista 跑车": {
+        "amt": 6461.32,
+        "qty": 12
+      },
+      "15周年纪念款 忍者道场展示台": {
+        "amt": 5837.05,
+        "qty": 18
+      },
+      "指环王：米那斯提力斯": {
+        "amt": 5769.0,
+        "qty": 1
+      },
+      "Ferrari FXX K 赛车": {
+        "amt": 5570.57,
+        "qty": 11
+      },
+      "霍格沃茨™城堡和庭院": {
+        "amt": 5349.67,
+        "qty": 4
+      },
+      "客运飞机": {
+        "amt": 5244.0,
+        "qty": 6
+      },
+      "埃菲尔铁塔": {
+        "amt": 5199.0,
+        "qty": 1
+      },
+      "法拉利 SF90 XX Stradale 跑车": {
+        "amt": 4972.09,
+        "qty": 21
+      },
+      "咚奇刚 街机游戏": {
+        "amt": 4296.68,
+        "qty": 3
+      },
+      "霍格沃茨城堡：东翼": {
+        "amt": 4178.0,
         "qty": 2
+      },
+      "宝马 M4 GT3 EVO 赛车": {
+        "amt": 3858.33,
+        "qty": 7
+      },
+      "杜卡迪 Desmo450 MX 原厂摩托车": {
+        "amt": 3736.08,
+        "qty": 9
+      },
+      "圣诞特快列车": {
+        "amt": 3695.0,
+        "qty": 5
+      },
+      "圣诞袜": {
+        "amt": 3624.64,
+        "qty": 12
+      },
+      "摇钱树": {
+        "amt": 3487.23,
+        "qty": 16
+      },
+      "捷豹Project 7&路虎Defender": {
+        "amt": 3343.0,
+        "qty": 7
+      },
+      "警用巡逻艇大追击": {
+        "amt": 3338.07,
+        "qty": 13
+      },
+      "安琪": {
+        "amt": 3264.0,
+        "qty": 6
+      },
+      "圣诞饰品精选 2": {
+        "amt": 3158.46,
+        "qty": 28
+      },
+      "怀尔德菲勒的变形神龙机甲": {
+        "amt": 3146.0,
+        "qty": 4
+      },
+      "骷髅": {
+        "amt": 3095.33,
+        "qty": 8
+      },
+      "圣诞老人的圣诞雪橇冒险": {
+        "amt": 3074.6,
+        "qty": 12
+      },
+      "悟空小侠迷你机甲": {
+        "amt": 3021.0,
+        "qty": 9
+      },
+      "大号圣诞老奶奶小人仔": {
+        "amt": 2882.32,
+        "qty": 6
+      },
+      "高速列车": {
+        "amt": 2878.34,
+        "qty": 18
+      },
+      "3合1建筑工程车": {
+        "amt": 2690.62,
+        "qty": 13
+      },
+      "生命源龙": {
+        "amt": 2667.0,
+        "qty": 3
+      },
+      "迷你霍格沃茨城堡": {
+        "amt": 2659.15,
+        "qty": 8
+      },
+      "长发公主的城堡": {
+        "amt": 2657.84,
+        "qty": 3
+      },
+      "黄色摩托车": {
+        "amt": 2575.54,
+        "qty": 31
+      },
+      "龙珠：神龙 & 悟空": {
+        "amt": 2548.0,
+        "qty": 2
+      },
+      "橙色的猫": {
+        "amt": 2516.0,
+        "qty": 4
+      },
+      "海岸警卫队直升机": {
+        "amt": 2495.0,
+        "qty": 5
+      },
+      "NASA Artemis 太空发射系统": {
+        "amt": 2475.0,
+        "qty": 5
+      },
+      "丽安的温馨小屋": {
+        "amt": 2433.57,
+        "qty": 4
       },
       "定制款福特野马GT赛车": {
         "amt": 2370.95,
         "qty": 3
       },
-      "圣诞特快列车": {
-        "amt": 2217.0,
-        "qty": 3
+      "草莓熊": {
+        "amt": 2333.0,
+        "qty": 7
       },
-      "安琪": {
-        "amt": 2186.0,
+      "梅西的庆祝时刻": {
+        "amt": 2198.0,
+        "qty": 2
+      },
+      "布加迪Chiron Pur Sport超级跑车": {
+        "amt": 2189.19,
         "qty": 4
       },
-      "霍格沃茨城堡：东翼": {
-        "amt": 2079.0,
+      "喷气式客运飞机": {
+        "amt": 2155.7,
+        "qty": 8
+      },
+      "治愈盆栽": {
+        "amt": 2141.52,
+        "qty": 12
+      },
+      "僵尸地牢": {
+        "amt": 2112.0,
+        "qty": 8
+      },
+      "梦幻糖果乐园": {
+        "amt": 2106.0,
+        "qty": 4
+      },
+      "足球": {
+        "amt": 2038.0,
+        "qty": 2
+      },
+      "警察大追捕运囚车": {
+        "amt": 1998.96,
+        "qty": 12
+      },
+      "智能探险火车": {
+        "amt": 1929.0,
+        "qty": 3
+      },
+      "消防直升机": {
+        "amt": 1925.65,
+        "qty": 20
+      },
+      "海绵宝宝：比奇堡": {
+        "amt": 1899.0,
         "qty": 1
       },
-      "NASA Artemis 太空发射系统": {
-        "amt": 1976.0,
-        "qty": 4
+      "道格拉斯™ DC-3™ PAN AM® 客机": {
+        "amt": 1899.0,
+        "qty": 1
       },
-      "15周年纪念款 忍者道场展示台": {
-        "amt": 1926.12,
-        "qty": 6
+      "黄色挖掘装载车": {
+        "amt": 1850.76,
+        "qty": 7
       },
-      "橙色的猫": {
-        "amt": 1887.0,
+      "凯和寇的组合式战车": {
+        "amt": 1841.88,
+        "qty": 7
+      },
+      "欢聚友谊树屋": {
+        "amt": 1827.0,
         "qty": 3
       },
-      "客运飞机": {
-        "amt": 1798.0,
+      "美人鱼过山车": {
+        "amt": 1818.0,
         "qty": 2
       },
-      "生命源龙": {
-        "amt": 1768.0,
-        "qty": 2
+      "披萨外卖工厂": {
+        "amt": 1807.04,
+        "qty": 4
       },
-      "警用巡逻艇大追击": {
-        "amt": 1763.41,
+      "驯龙高手：没牙仔": {
+        "amt": 1802.0,
+        "qty": 3
+      },
+      "艾莎的冰雪城堡和雪上冒险": {
+        "amt": 1706.25,
+        "qty": 4
+      },
+      "克劳德·莫奈 — 睡莲池上的桥": {
+        "amt": 1699.0,
+        "qty": 1
+      },
+      "法拉利 499P 超跑": {
+        "amt": 1694.66,
         "qty": 7
       },
       "终极战斗神龙": {
         "amt": 1669.0,
         "qty": 1
       },
-      "宝马 M4 GT3 EVO 赛车": {
-        "amt": 1607.0,
-        "qty": 3
+      "F1®大电影同款APXGP赛车": {
+        "amt": 1651.27,
+        "qty": 7
       },
-      "悟空小侠迷你机甲": {
-        "amt": 1545.0,
-        "qty": 5
-      },
-      "Ferrari FXX K 赛车": {
-        "amt": 1521.0,
-        "qty": 3
-      },
-      "咚奇刚 街机游戏": {
-        "amt": 1449.0,
+      "街机弹珠机": {
+        "amt": 1636.71,
         "qty": 1
       },
-      "大号圣诞老奶奶小人仔": {
-        "amt": 1437.39,
-        "qty": 3
+      "布加迪 Centodieci 超级跑车": {
+        "amt": 1624.2,
+        "qty": 7
       },
-      "披萨外卖工厂": {
-        "amt": 1358.04,
-        "qty": 3
+      "变形金刚：声波": {
+        "amt": 1549.0,
+        "qty": 1
       },
-      "摇钱树": {
-        "amt": 1335.61,
+      "决战龙之刃": {
+        "amt": 1548.0,
+        "qty": 2
+      },
+      "法拉利 F1® 赛车维修站": {
+        "amt": 1535.63,
         "qty": 6
       },
-      "黄色挖掘装载车": {
-        "amt": 1314.9,
-        "qty": 5
+      "粉黛花束": {
+        "amt": 1527.0,
+        "qty": 3
       },
-      "龙珠：神龙 & 悟空": {
-        "amt": 1279.0,
-        "qty": 1
+      "3合1忙碌的建筑工地": {
+        "amt": 1518.0,
+        "qty": 2
+      },
+      "怪物史瑞克系列": {
+        "amt": 1510.82,
+        "qty": 42
+      },
+      "魔法福特安格利亚飞车": {
+        "amt": 1467.0,
+        "qty": 3
+      },
+      "布加迪 Vision GT 超级跑车": {
+        "amt": 1439.16,
+        "qty": 6
+      },
+      "独角兽咖啡馆": {
+        "amt": 1366.0,
+        "qty": 4
+      },
+      "苦力怕": {
+        "amt": 1366.0,
+        "qty": 4
+      },
+      "钢琴与猫": {
+        "amt": 1336.0,
+        "qty": 4
+      },
+      "决战名场面：反浩克装甲大战浩克": {
+        "amt": 1305.55,
+        "qty": 3
+      },
+      "史蒂夫针叶林冒险": {
+        "amt": 1304.79,
+        "qty": 15
+      },
+      "财神爷": {
+        "amt": 1280.17,
+        "qty": 5
       },
       "齐天大圣终极变形机甲": {
         "amt": 1269.0,
         "qty": 1
       },
-      "圣诞老人的圣诞雪橇冒险": {
-        "amt": 1266.11,
+      "15周年纪念款 X-1 忍者战车": {
+        "amt": 1268.0,
+        "qty": 2
+      },
+      "傲骨梅": {
+        "amt": 1263.14,
         "qty": 5
       },
-      "3合1建筑工程车": {
-        "amt": 1240.28,
-        "qty": 6
+      "海滩观光火车": {
+        "amt": 1248.0,
+        "qty": 2
+      },
+      "兰博基尼 Revuelto 与 Huracán STO": {
+        "amt": 1243.0,
+        "qty": 3
+      },
+      "瓦力与伊娃": {
+        "amt": 1228.0,
+        "qty": 2
       },
       "保时捷911 GT3 REXY AO Racing赛车": {
         "amt": 1219.0,
         "qty": 1
       },
+      "创意积木盒": {
+        "amt": 1213.0,
+        "qty": 7
+      },
+      "机场消防车": {
+        "amt": 1208.0,
+        "qty": 2
+      },
+      "黄色旅行箱": {
+        "amt": 1204.44,
+        "qty": 10
+      },
+      "旋风车队-警用卡车": {
+        "amt": 1204.33,
+        "qty": 14
+      },
       "101忠狗": {
         "amt": 1199.0,
         "qty": 1
       },
-      "丽安的温馨小屋": {
-        "amt": 1198.0,
-        "qty": 2
+      "鲜花装饰香水瓶": {
+        "amt": 1185.0,
+        "qty": 5
       },
-      "驯龙高手：没牙仔": {
-        "amt": 1173.0,
-        "qty": 2
+      "警用摩托车大追击": {
+        "amt": 1149.52,
+        "qty": 13
       },
-      "圣诞饰品精选 2": {
-        "amt": 1135.23,
-        "qty": 10
+      "15周年纪念款 劳埃德的泰坦机甲": {
+        "amt": 1149.0,
+        "qty": 1
+      },
+      "钢铁侠 Mark 3 收藏版": {
+        "amt": 1149.0,
+        "qty": 1
       },
       "公路自行车": {
         "amt": 1099.0,
         "qty": 1
       },
-      "梅西的庆祝时刻": {
-        "amt": 1099.0,
-        "qty": 1
+      "冰雪奇缘创意拼搭": {
+        "amt": 1081.88,
+        "qty": 6
       },
-      "梦幻糖果乐园": {
-        "amt": 1068.0,
-        "qty": 2
-      },
-      "僵尸地牢": {
-        "amt": 1056.0,
+      "自由的小精灵多比": {
+        "amt": 1073.0,
         "qty": 4
       },
-      "法拉利 F1® 赛车维修站": {
-        "amt": 1023.6,
+      "苍白之园": {
+        "amt": 1044.57,
+        "qty": 6
+      },
+      "乐高®运输面包车": {
+        "amt": 1041.27,
         "qty": 4
       },
-      "足球": {
-        "amt": 1019.0,
+      "电动超跑": {
+        "amt": 1033.23,
+        "qty": 12
+      },
+      "《复仇者联盟：毁灭之日》新复仇者联盟大厦": {
+        "amt": 1029.0,
         "qty": 1
       },
-      "粉黛花束": {
-        "amt": 998.0,
-        "qty": 2
+      "Monster Jam™ Grave Digger™ 火冰回力车": {
+        "amt": 1016.8,
+        "qty": 4
       },
-      "海岸警卫队直升机": {
-        "amt": 978.0,
-        "qty": 2
-      },
-      "魔法福特安格利亚飞车": {
-        "amt": 978.0,
-        "qty": 2
+      "猫儿历险记萌萌玛丽猫": {
+        "amt": 979.0,
+        "qty": 3
       },
       "数字火车——学习数数": {
         "amt": 975.6,
         "qty": 5
       },
-      "黄色摩托车": {
-        "amt": 912.31,
+      "东坡望月楼": {
+        "amt": 964.26,
+        "qty": 1
+      },
+      "劳埃德的神龙战斗机甲": {
+        "amt": 948.2,
         "qty": 11
       },
-      "圣诞袜": {
-        "amt": 899.52,
-        "qty": 3
+      "凯的神龙战斗机甲": {
+        "amt": 927.91,
+        "qty": 11
+      },
+      "蝴蝶女孩发光钥匙扣": {
+        "amt": 923.03,
+        "qty": 8
+      },
+      "山地探险车": {
+        "amt": 905.0,
+        "qty": 5
+      },
+      "Wallace & Gromit（超级无敌掌门狗）": {
+        "amt": 899.0,
+        "qty": 1
       },
       "机场航站楼": {
         "amt": 899.0,
         "qty": 1
       },
-      "治愈盆栽": {
-        "amt": 877.28,
+      "沧龙船只袭击": {
+        "amt": 899.0,
+        "qty": 1
+      },
+      "齐尔瓦的猿龙猛兽": {
+        "amt": 895.0,
         "qty": 5
       },
-      "警察大追捕运囚车": {
-        "amt": 820.0,
+      "小鸡农场": {
+        "amt": 864.0,
         "qty": 5
       },
-      "喷气式客运飞机": {
-        "amt": 811.12,
+      "圣诞花环": {
+        "amt": 849.0,
+        "qty": 1
+      },
+      "港口货运列车": {
+        "amt": 849.0,
+        "qty": 1
+      },
+      "法拉利车队HP夏尔·勒克莱尔头盔": {
+        "amt": 819.0,
+        "qty": 1
+      },
+      "仙蒂瑞拉和动物朋友的城堡": {
+        "amt": 817.0,
         "qty": 3
       },
-      "自由的小精灵多比": {
-        "amt": 804.0,
-        "qty": 3
-      },
-      "怀尔德菲勒的变形神龙机甲": {
+      "复古蒸汽火车": {
         "amt": 799.0,
         "qty": 1
       },
-      "警用摩托车大追击": {
-        "amt": 793.52,
-        "qty": 9
+      "幼年霸王龙运输车": {
+        "amt": 786.2,
+        "qty": 3
       },
-      "骷髅": {
-        "amt": 751.33,
+      "唤魔者村庄袭击": {
+        "amt": 769.0,
+        "qty": 1
+      },
+      "与猪爷爷一起乘坐火车": {
+        "amt": 768.0,
         "qty": 2
       },
-      "布加迪 Centodieci 超级跑车": {
-        "amt": 702.31,
+      "花墙": {
+        "amt": 734.3,
+        "qty": 1
+      },
+      "开花的仙人掌": {
+        "amt": 730.94,
         "qty": 3
+      },
+      "睡莲": {
+        "amt": 728.0,
+        "qty": 2
+      },
+      "黄色出租车": {
+        "amt": 723.23,
+        "qty": 6
+      },
+      "创意车辆集合": {
+        "amt": 704.01,
+        "qty": 4
+      },
+      "独角兽蛋糕送货车": {
+        "amt": 700.4,
+        "qty": 8
       },
       "3合1现代温馨房屋": {
         "amt": 699.0,
@@ -2068,33 +3717,29 @@
         "amt": 699.0,
         "qty": 1
       },
-      "苦力怕": {
-        "amt": 698.0,
-        "qty": 2
-      },
-      "迷你霍格沃茨城堡": {
-        "amt": 698.0,
-        "qty": 2
-      },
-      "创意积木盒": {
-        "amt": 686.0,
-        "qty": 4
-      },
-      "草莓熊": {
-        "amt": 668.0,
-        "qty": 2
-      },
-      "鲜花装饰香水瓶": {
-        "amt": 667.0,
+      "恐龙宝宝：无齿翼龙": {
+        "amt": 657.0,
         "qty": 3
+      },
+      "波斯菊": {
+        "amt": 656.53,
+        "qty": 5
       },
       "巴黎 - 爱之城": {
         "amt": 649.0,
         "qty": 1
       },
-      "高速列车": {
-        "amt": 641.8,
-        "qty": 4
+      "水泥搅拌车": {
+        "amt": 643.54,
+        "qty": 2
+      },
+      "棘龙逃生": {
+        "amt": 629.0,
+        "qty": 1
+      },
+      "飞机，工程车和悬浮船组合套装": {
+        "amt": 629.0,
+        "qty": 1
       },
       "1966 福特 GT40 MKII 赛车": {
         "amt": 619.0,
@@ -2104,81 +3749,129 @@
         "amt": 619.0,
         "qty": 1
       },
-      "怪物史瑞克系列": {
-        "amt": 615.27,
-        "qty": 17
-      },
       "家庭住宅": {
         "amt": 599.0,
         "qty": 1
       },
-      "瓦力与伊娃": {
+      "橡胶果实": {
         "amt": 599.0,
         "qty": 1
       },
-      "智能探险火车": {
-        "amt": 591.0,
-        "qty": 1
+      "John Deere 1470H 轮式森林收割机": {
+        "amt": 586.58,
+        "qty": 7
       },
-      "布加迪Chiron Pur Sport超级跑车": {
-        "amt": 579.0,
-        "qty": 1
+      "海绵宝宝玩偶": {
+        "amt": 576.16,
+        "qty": 5
       },
-      "机场消防车": {
-        "amt": 579.0,
+      "史迪奇和小金": {
+        "amt": 569.0,
         "qty": 1
-      },
-      "仙蒂瑞拉和动物朋友的城堡": {
-        "amt": 558.0,
-        "qty": 2
       },
       "道奇 Viper GTS-R 跑车": {
         "amt": 549.0,
         "qty": 1
       },
-      "冰雪奇缘创意拼搭": {
-        "amt": 534.88,
-        "qty": 3
-      },
-      "凯和寇的组合式战车": {
-        "amt": 521.48,
+      "首夜防卫战": {
+        "amt": 538.0,
         "qty": 2
       },
-      "黄色旅行箱": {
-        "amt": 503.0,
-        "qty": 4
+      "旋风车队-建筑装载机": {
+        "amt": 534.0,
+        "qty": 6
+      },
+      "凋灵之战": {
+        "amt": 529.0,
+        "qty": 1
+      },
+      "宠物水上乐园": {
+        "amt": 526.92,
+        "qty": 2
+      },
+      "创意花店": {
+        "amt": 516.41,
+        "qty": 2
+      },
+      "薯条餐车": {
+        "amt": 512.06,
+        "qty": 3
+      },
+      "放大版乐高®小人仔": {
+        "amt": 509.0,
+        "qty": 1
+      },
+      "水下探险": {
+        "amt": 499.99,
+        "qty": 2
       },
       "郁金香花束": {
         "amt": 499.53,
+        "qty": 1
+      },
+      "Game Boy™积木游戏机": {
+        "amt": 499.0,
+        "qty": 1
+      },
+      "乐高®得宝®豪华缤纷桶": {
+        "amt": 499.0,
         "qty": 1
       },
       "迷你生物群系": {
         "amt": 499.0,
         "qty": 1
       },
-      "布加迪 Vision GT 超级跑车": {
-        "amt": 491.56,
+      "闪电麦坤": {
+        "amt": 498.0,
         "qty": 2
       },
-      "开花的仙人掌": {
-        "amt": 488.31,
+      "警用摩托车": {
+        "amt": 496.66,
+        "qty": 6
+      },
+      "消防车": {
+        "amt": 492.9,
         "qty": 2
       },
       "Ford Bronco® 福特烈马 SUV": {
         "amt": 479.0,
         "qty": 1
       },
-      "捷豹Project 7&路虎Defender": {
-        "amt": 469.0,
+      "末影龙": {
+        "amt": 479.0,
         "qty": 1
+      },
+      "宝马 E30 M3": {
+        "amt": 474.37,
+        "qty": 2
+      },
+      "圣诞老人发光钥匙扣": {
+        "amt": 471.57,
+        "qty": 4
+      },
+      "红忍者发光钥匙扣": {
+        "amt": 471.57,
+        "qty": 4
+      },
+      "BAM LW(小人仔组合)": {
+        "amt": 468.46,
+        "qty": 6
+      },
+      "大号圣诞老人小人仔": {
+        "amt": 465.0,
+        "qty": 1
+      },
+      "F1® 赛车手与迈凯伦赛车": {
+        "amt": 456.0,
+        "qty": 4
       },
       "动物创意拼搭": {
         "amt": 449.0,
         "qty": 1
       },
-      "恐龙宝宝：无齿翼龙": {
-        "amt": 438.0,
-        "qty": 2
+      "木兰花枝": {
+        "amt": 449.0,
+        "qty": 1
       },
       "粉玫瑰花束": {
         "amt": 428.0,
@@ -2188,96 +3881,112 @@
         "amt": 419.0,
         "qty": 1
       },
-      "旋风车队-警用卡车": {
-        "amt": 418.23,
-        "qty": 5
-      },
-      "电动超跑": {
-        "amt": 416.33,
-        "qty": 5
-      },
-      "杜卡迪 Desmo450 MX 原厂摩托车": {
-        "amt": 415.62,
+      "鲤鱼跃龙门": {
+        "amt": 419.0,
         "qty": 1
       },
-      "波斯菊": {
-        "amt": 392.16,
+      "经典角色集合": {
+        "amt": 416.67,
+        "qty": 2
+      },
+      "F1® 运输卡车与奥迪F1® 赛车": {
+        "amt": 399.0,
+        "qty": 1
+      },
+      "复古相机": {
+        "amt": 378.0,
+        "qty": 2
+      },
+      "玫瑰": {
+        "amt": 360.0,
         "qty": 3
       },
-      "兰博基尼 Revuelto 与 Huracán STO": {
-        "amt": 375.0,
-        "qty": 1
-      },
-      "消防直升机": {
-        "amt": 373.33,
-        "qty": 4
-      },
-      "齐尔瓦的猿龙猛兽": {
+      "曼达洛围攻战战斗套装": {
         "amt": 358.0,
         "qty": 2
       },
-      "独角兽咖啡馆": {
-        "amt": 349.0,
+      "礼盒庆典": {
+        "amt": 358.0,
+        "qty": 2
+      },
+      "鲨鱼发光钥匙扣": {
+        "amt": 357.0,
+        "qty": 3
+      },
+      "摇滚盆栽": {
+        "amt": 352.17,
+        "qty": 2
+      },
+      "绿忍者发光钥匙扣": {
+        "amt": 351.91,
+        "qty": 3
+      },
+      "蜘蛛侠汽车大战毒液化金刚狼": {
+        "amt": 349.45,
+        "qty": 2
+      },
+      "拖拉机与市场": {
+        "amt": 345.31,
+        "qty": 2
+      },
+      "杰的神龙机甲大战": {
+        "amt": 340.38,
+        "qty": 2
+      },
+      "可爱的仓鼠": {
+        "amt": 333.54,
+        "qty": 4
+      },
+      "惊喜街机": {
+        "amt": 329.0,
         "qty": 1
       },
-      "劳埃德的神龙战斗机甲": {
-        "amt": 347.56,
-        "qty": 4
-      },
-      "创意车辆集合": {
-        "amt": 346.01,
-        "qty": 2
-      },
-      "苍白之园": {
-        "amt": 346.01,
-        "qty": 2
-      },
-      "凯的神龙战斗机甲": {
-        "amt": 342.0,
-        "qty": 4
-      },
-      "猫儿历险记萌萌玛丽猫": {
-        "amt": 336.0,
+      "兔八哥": {
+        "amt": 324.0,
         "qty": 1
       },
       "SEGA® Mega Drive™ 游戏机": {
         "amt": 322.44,
         "qty": 1
       },
-      "水泥搅拌车": {
+      "骏马": {
         "amt": 319.0,
         "qty": 1
       },
-      "钢琴与猫": {
-        "amt": 319.0,
-        "qty": 1
+      "快乐盆栽": {
+        "amt": 318.0,
+        "qty": 2
+      },
+      "迈尔斯·莫拉莱斯钥匙链": {
+        "amt": 295.0,
+        "qty": 5
+      },
+      "达斯·维德钥匙链": {
+        "amt": 289.6,
+        "qty": 5
+      },
+      "伦敦明信片": {
+        "amt": 284.78,
+        "qty": 2
       },
       "假日探险野营车": {
         "amt": 269.0,
         "qty": 1
       },
-      "消防车": {
+      "机甲大战：蜘蛛侠大战章鱼博士": {
         "amt": 269.0,
         "qty": 1
       },
-      "创意花店": {
-        "amt": 263.73,
+      "蝙蝠侠与罗宾™蝙蝠战车™": {
+        "amt": 269.0,
         "qty": 1
+      },
+      "向日葵": {
+        "amt": 258.0,
+        "qty": 2
       },
       "典雅兰": {
         "amt": 254.77,
-        "qty": 1
-      },
-      "乐高®运输面包车": {
-        "amt": 254.27,
-        "qty": 1
-      },
-      "可爱的仓鼠": {
-        "amt": 251.62,
-        "qty": 3
-      },
-      "水下探险": {
-        "amt": 250.99,
         "qty": 1
       },
       "鸡骑士": {
@@ -2288,80 +3997,80 @@
         "amt": 249.0,
         "qty": 1
       },
-      "闪电麦坤": {
+      "富贵竹": {
         "amt": 249.0,
         "qty": 1
       },
-      "财神爷": {
-        "amt": 247.39,
+      "迈凯伦W1超跑": {
+        "amt": 249.0,
         "qty": 1
       },
-      "玫瑰": {
-        "amt": 246.0,
-        "qty": 2
+      "高速改装赛车": {
+        "amt": 247.0,
+        "qty": 3
       },
-      "Monster Jam™ Grave Digger™ 火冰回力车": {
-        "amt": 242.8,
+      "禁林：守护神咒": {
+        "amt": 246.46,
         "qty": 1
       },
       "迈尔斯·莫拉莱斯机甲大战蜘蛛侠 2099": {
         "amt": 241.52,
         "qty": 2
       },
-      "F1®大电影同款APXGP赛车": {
-        "amt": 234.0,
-        "qty": 1
+      "3 合 1 创意萌宠": {
+        "amt": 239.54,
+        "qty": 3
       },
-      "海绵宝宝玩偶": {
-        "amt": 229.64,
+      "乐高幽灵发光钥匙扣": {
+        "amt": 238.0,
         "qty": 2
       },
-      "宝马 E30 M3": {
-        "amt": 225.37,
+      "乐高香蕉人发光钥匙扣": {
+        "amt": 238.0,
+        "qty": 2
+      },
+      "Ken Block '65 福特野马 Hoonicorn V1": {
+        "amt": 224.75,
+        "qty": 1
+      },
+      "蓝忍者发光钥匙扣": {
+        "amt": 222.94,
+        "qty": 2
+      },
+      "劳埃德的威猛回力赛车": {
+        "amt": 219.0,
         "qty": 1
       },
       "黄金时代超人和蝙蝠侠人偶": {
         "amt": 219.0,
         "qty": 1
       },
-      "复古相机": {
-        "amt": 199.0,
-        "qty": 1
+      "神奇独角兽": {
+        "amt": 197.23,
+        "qty": 2
       },
-      "小鸡农场": {
-        "amt": 179.0,
-        "qty": 1
+      "幽灵蜘蛛钥匙扣": {
+        "amt": 177.0,
+        "qty": 3
       },
-      "摇滚盆栽": {
-        "amt": 178.47,
-        "qty": 1
-      },
-      "礼盒庆典": {
-        "amt": 169.0,
-        "qty": 1
-      },
-      "拖拉机与市场": {
-        "amt": 166.31,
-        "qty": 1
+      "蜘蛛侠钥匙扣": {
+        "amt": 177.0,
+        "qty": 3
       },
       "复古游戏机": {
         "amt": 163.96,
         "qty": 1
       },
-      "史蒂夫针叶林冒险": {
-        "amt": 162.85,
-        "qty": 2
-      },
-      "BAM LW(小人仔组合)": {
-        "amt": 158.0,
-        "qty": 2
-      },
-      "John Deere 1470H 轮式森林收割机": {
-        "amt": 158.0,
-        "qty": 2
-      },
       "福特安格利亚飞车": {
         "amt": 149.0,
+        "qty": 1
+      },
+      "披萨小车": {
+        "amt": 139.0,
+        "qty": 1
+      },
+      "克隆人震击士兵™机甲": {
+        "amt": 129.0,
         "qty": 1
       },
       "德国明信片": {
@@ -2372,60 +4081,72 @@
         "amt": 129.0,
         "qty": 1
       },
-      "黄色出租车": {
+      "生日纸杯蛋糕": {
         "amt": 129.0,
         "qty": 1
       },
-      "F1® 赛车手与迈凯伦赛车": {
+      "雏菊": {
+        "amt": 129.0,
+        "qty": 1
+      },
+      "绿龙装女孩发光钥匙扣": {
         "amt": 119.0,
         "qty": 1
       },
-      "乐高幽灵发光钥匙扣": {
+      "霸王龙装备迷发光钥匙扣": {
         "amt": 119.0,
         "qty": 1
       },
-      "乐高香蕉人发光钥匙扣": {
-        "amt": 119.0,
+      "酷帅蝙蝠侠钥匙链": {
+        "amt": 118.0,
+        "qty": 2
+      },
+      "意大利明信片": {
+        "amt": 115.51,
         "qty": 1
       },
-      "红忍者发光钥匙扣": {
-        "amt": 119.0,
-        "qty": 1
-      },
-      "绿忍者发光钥匙扣": {
-        "amt": 119.0,
-        "qty": 1
+      "唐老鸭钥匙链": {
+        "amt": 112.25,
+        "qty": 2
       },
       "莉萝和史迪奇 安琪": {
         "amt": 110.64,
+        "qty": 1
+      },
+      "红龙裝男孩发光钥匙扣": {
+        "amt": 109.8,
         "qty": 1
       },
       "太空宝宝发光钥匙扣": {
         "amt": 108.86,
         "qty": 1
       },
-      "神奇独角兽": {
-        "amt": 103.23,
-        "qty": 1
-      },
       "乐高热狗人发光钥匙扣": {
         "amt": 99.0,
         "qty": 1
       },
-      "3 合 1 创意萌宠": {
+      "仙人掌发光钥匙扣": {
+        "amt": 99.0,
+        "qty": 1
+      },
+      "曼达洛人与古古的飞行摩托™": {
         "amt": 89.0,
         "qty": 1
       },
-      "旋风车队-建筑装载机": {
-        "amt": 89.0,
+      "金色小人仔钥匙扣": {
+        "amt": 53.9,
         "qty": 1
       },
-      "警用摩托车": {
-        "amt": 69.0,
+      "鲨鱼人钥匙扣": {
+        "amt": 53.9,
         "qty": 1
       },
-      "幽灵蜘蛛钥匙扣": {
-        "amt": 59.0,
+      "风暴骑兵钥匙链": {
+        "amt": 53.25,
+        "qty": 1
+      },
+      "乐高®迪士尼冰雪奇缘 2 艾莎钥匙链": {
+        "amt": 39.0,
         "qty": 1
       },
       "乐高®透明痛包挂件": {
@@ -2441,72 +4162,72 @@
         "store": "扬州万象汇",
         "title": "店员",
         "target": 150000.0,
-        "m_sales": 15510.0,
-        "m_qty": 21,
-        "m_cnt": 17,
-        "m_atv": 912.35,
-        "m_jd": 1.24,
+        "m_sales": 43148.0,
+        "m_qty": 76,
+        "m_cnt": 54,
+        "m_atv": 799.04,
+        "m_jd": 1.41,
         "m_wos": 629.0,
-        "m_lt": 2107.0,
-        "m_lt_qty": 3,
+        "m_lt": 3055.0,
+        "m_lt_qty": 5,
         "m_np": 0.0,
-        "m_rate": 10.3,
-        "m_prev": 12373.0,
-        "mom": 25.4
+        "m_rate": 28.8,
+        "m_prev": 16240.4,
+        "mom": 165.7
       },
       {
         "name": "李婷1",
         "store": "扬州万象汇",
         "title": "中级店长",
         "target": 78000.0,
-        "m_sales": 12692.0,
-        "m_qty": 18,
-        "m_cnt": 10,
-        "m_atv": 1269.2,
-        "m_jd": 1.8,
-        "m_wos": 0,
+        "m_sales": 37081.0,
+        "m_qty": 39,
+        "m_cnt": 24,
+        "m_atv": 1545.04,
+        "m_jd": 1.62,
+        "m_wos": 1019.0,
         "m_lt": 1118.0,
         "m_lt_qty": 2,
         "m_np": 0.0,
-        "m_rate": 16.3,
-        "m_prev": 3577.0,
-        "mom": 254.8
+        "m_rate": 47.5,
+        "m_prev": 8683.0,
+        "mom": 327.1
       },
       {
         "name": "张荟奇",
         "store": "扬州万象汇",
         "title": "店员",
         "target": 150000.0,
-        "m_sales": 9191.0,
-        "m_qty": 19,
-        "m_cnt": 15,
-        "m_atv": 612.73,
-        "m_jd": 1.27,
-        "m_wos": 0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
+        "m_sales": 32912.0,
+        "m_qty": 68,
+        "m_cnt": 49,
+        "m_atv": 671.67,
+        "m_jd": 1.39,
+        "m_wos": 178.0,
+        "m_lt": 2246.0,
+        "m_lt_qty": 4,
         "m_np": 0.0,
-        "m_rate": 6.1,
-        "m_prev": 7533.0,
-        "mom": 22.0
+        "m_rate": 21.9,
+        "m_prev": 9811.2,
+        "mom": 235.5
       },
       {
         "name": "朱洪涛",
         "store": "扬州万象汇",
         "title": "店员",
         "target": 150000.0,
-        "m_sales": 5944.0,
-        "m_qty": 16,
-        "m_cnt": 13,
-        "m_atv": 457.23,
-        "m_jd": 1.23,
+        "m_sales": 22920.1,
+        "m_qty": 45,
+        "m_cnt": 33,
+        "m_atv": 694.55,
+        "m_jd": 1.36,
         "m_wos": 309.0,
-        "m_lt": 858.0,
-        "m_lt_qty": 2,
+        "m_lt": 1087.0,
+        "m_lt_qty": 3,
         "m_np": 0.0,
-        "m_rate": 4.0,
-        "m_prev": 4879.0,
-        "mom": 21.8
+        "m_rate": 15.3,
+        "m_prev": 5520.2,
+        "mom": 315.2
       }
     ],
     "扬州京华城": [
@@ -2515,90 +4236,90 @@
         "store": "扬州京华城",
         "title": "店员",
         "target": 121777.777777778,
-        "m_sales": 11447.0,
-        "m_qty": 24,
-        "m_cnt": 18,
-        "m_atv": 635.94,
-        "m_jd": 1.33,
-        "m_wos": 1047.0,
-        "m_lt": 489.0,
+        "m_sales": 20342.0,
+        "m_qty": 51,
+        "m_cnt": 39,
+        "m_atv": 521.59,
+        "m_jd": 1.31,
+        "m_wos": -201.0,
+        "m_lt": 220.0,
         "m_lt_qty": 1,
         "m_np": 0.0,
-        "m_rate": 9.4,
-        "m_prev": 13886.0,
-        "mom": -17.6
+        "m_rate": 16.7,
+        "m_prev": 17745.0,
+        "mom": 14.6
       },
       {
         "name": "董文兵",
         "store": "扬州京华城",
         "title": "店员",
         "target": 121777.777777778,
-        "m_sales": 10344.99,
-        "m_qty": 25,
-        "m_cnt": 19,
-        "m_atv": 544.47,
-        "m_jd": 1.32,
+        "m_sales": 17079.99,
+        "m_qty": 50,
+        "m_cnt": 37,
+        "m_atv": 461.62,
+        "m_jd": 1.35,
         "m_wos": 1099.0,
-        "m_lt": 2797.53,
-        "m_lt_qty": 3,
+        "m_lt": 3116.53,
+        "m_lt_qty": 4,
         "m_np": 0.0,
-        "m_rate": 8.5,
-        "m_prev": 8099.0,
-        "mom": 27.7
+        "m_rate": 14.0,
+        "m_prev": 12456.0,
+        "mom": 37.1
       },
       {
         "name": "丁茜",
         "store": "扬州京华城",
         "title": "店员",
         "target": 121777.777777778,
-        "m_sales": 5052.0,
-        "m_qty": 18,
-        "m_cnt": 11,
-        "m_atv": 459.27,
-        "m_jd": 1.64,
+        "m_sales": 14088.0,
+        "m_qty": 53,
+        "m_cnt": 33,
+        "m_atv": 426.91,
+        "m_jd": 1.61,
         "m_wos": 1486.0,
         "m_lt": 1087.0,
         "m_lt_qty": 3,
         "m_np": 0.0,
-        "m_rate": 4.1,
-        "m_prev": 9371.0,
-        "mom": -46.1
-      },
-      {
-        "name": "李姣姣",
-        "store": "扬州京华城",
-        "title": "店员（长期兼职）",
-        "target": 121777.777777778,
-        "m_sales": 3765.0,
-        "m_qty": 15,
-        "m_cnt": 13,
-        "m_atv": 289.62,
-        "m_jd": 1.15,
-        "m_wos": 0,
-        "m_lt": 209.0,
-        "m_lt_qty": 1,
-        "m_np": 0.0,
-        "m_rate": 3.1,
-        "m_prev": 0,
-        "mom": null
+        "m_rate": 11.6,
+        "m_prev": 11139.2,
+        "mom": 26.5
       },
       {
         "name": "陆文一",
         "store": "扬州京华城",
         "title": "初级店长",
         "target": 60888.8888888889,
-        "m_sales": 3335.0,
-        "m_qty": 6,
-        "m_cnt": 5,
-        "m_atv": 667.0,
-        "m_jd": 1.2,
+        "m_sales": 8902.0,
+        "m_qty": 19,
+        "m_cnt": 16,
+        "m_atv": 556.38,
+        "m_jd": 1.19,
         "m_wos": 629.0,
-        "m_lt": 629.0,
+        "m_lt": 838.0,
+        "m_lt_qty": 2,
+        "m_np": 0.0,
+        "m_rate": 14.6,
+        "m_prev": 10477.0,
+        "mom": -15.0
+      },
+      {
+        "name": "李姣姣",
+        "store": "扬州京华城",
+        "title": "店员（长期兼职）",
+        "target": 121777.777777778,
+        "m_sales": 8261.0,
+        "m_qty": 29,
+        "m_cnt": 25,
+        "m_atv": 330.44,
+        "m_jd": 1.16,
+        "m_wos": 0,
+        "m_lt": 209.0,
         "m_lt_qty": 1,
         "m_np": 0.0,
-        "m_rate": 5.5,
-        "m_prev": 5665.0,
-        "mom": -41.1
+        "m_rate": 6.8,
+        "m_prev": 0,
+        "mom": null
       }
     ],
     "扬州江都金鹰": [
@@ -2607,54 +4328,54 @@
         "store": "扬州江都金鹰",
         "title": "初级店长",
         "target": 78333.3333333333,
-        "m_sales": 2225.0,
-        "m_qty": 6,
-        "m_cnt": 5,
-        "m_atv": 445.0,
-        "m_jd": 1.2,
+        "m_sales": 8050.0,
+        "m_qty": 22,
+        "m_cnt": 18,
+        "m_atv": 447.22,
+        "m_jd": 1.22,
         "m_wos": 0,
         "m_lt": 629.0,
         "m_lt_qty": 1,
         "m_np": 0.0,
-        "m_rate": 2.8,
-        "m_prev": 1647.0,
-        "mom": 35.1
-      },
-      {
-        "name": "朱奕然",
-        "store": "扬州江都金鹰",
-        "title": "店员",
-        "target": 78333.3333333333,
-        "m_sales": 1702.0,
-        "m_qty": 9,
-        "m_cnt": 7,
-        "m_atv": 243.14,
-        "m_jd": 1.29,
-        "m_wos": 278.0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
-        "m_np": 0.0,
-        "m_rate": 2.2,
-        "m_prev": 2206.0,
-        "mom": -22.8
+        "m_rate": 10.3,
+        "m_prev": 8701.0,
+        "mom": -7.5
       },
       {
         "name": "邰宇",
         "store": "扬州江都金鹰",
         "title": "店员（长期兼职）",
         "target": 78333.3333333333,
-        "m_sales": 1545.0,
-        "m_qty": 5,
-        "m_cnt": 5,
-        "m_atv": 309.0,
-        "m_jd": 1.0,
+        "m_sales": 4018.0,
+        "m_qty": 12,
+        "m_cnt": 11,
+        "m_atv": 365.27,
+        "m_jd": 1.09,
         "m_wos": 269.0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
+        "m_lt": 629.0,
+        "m_lt_qty": 1,
         "m_np": 0.0,
-        "m_rate": 2.0,
-        "m_prev": 1925.0,
-        "mom": -19.7
+        "m_rate": 5.1,
+        "m_prev": 4148.0,
+        "mom": -3.1
+      },
+      {
+        "name": "朱奕然",
+        "store": "扬州江都金鹰",
+        "title": "店员",
+        "target": 78333.3333333333,
+        "m_sales": 3982.0,
+        "m_qty": 20,
+        "m_cnt": 16,
+        "m_atv": 248.88,
+        "m_jd": 1.25,
+        "m_wos": 278.0,
+        "m_lt": 269.0,
+        "m_lt_qty": 1,
+        "m_np": 0.0,
+        "m_rate": 5.1,
+        "m_prev": 2953.0,
+        "mom": 34.8
       },
       {
         "name": "谭欣蔚",
@@ -2671,7 +4392,7 @@
         "m_lt_qty": 0,
         "m_np": 0,
         "m_rate": 0,
-        "m_prev": 4429.0,
+        "m_prev": 6764.0,
         "mom": -100.0
       }
     ],
@@ -2681,146 +4402,146 @@
         "store": "泰州万象城",
         "title": "店员",
         "target": 121555.555555556,
-        "m_sales": 7969.0,
-        "m_qty": 22,
-        "m_cnt": 18,
-        "m_atv": 442.72,
-        "m_jd": 1.22,
-        "m_wos": 449.0,
-        "m_lt": 229.0,
-        "m_lt_qty": 1,
+        "m_sales": 19901.0,
+        "m_qty": 72,
+        "m_cnt": 52,
+        "m_atv": 382.71,
+        "m_jd": 1.38,
+        "m_wos": 1225.0,
+        "m_lt": 1336.0,
+        "m_lt_qty": 4,
         "m_np": 0.0,
-        "m_rate": 6.6,
-        "m_prev": 5758.0,
-        "mom": 38.4
+        "m_rate": 16.4,
+        "m_prev": 11039.2,
+        "mom": 80.3
       },
       {
         "name": "王璐",
         "store": "泰州万象城",
         "title": "店员",
         "target": 121555.555555556,
-        "m_sales": 7143.0,
-        "m_qty": 28,
-        "m_cnt": 16,
-        "m_atv": 446.44,
-        "m_jd": 1.75,
+        "m_sales": 17201.0,
+        "m_qty": 73,
+        "m_cnt": 45,
+        "m_atv": 382.24,
+        "m_jd": 1.62,
         "m_wos": 898.0,
-        "m_lt": 1087.0,
-        "m_lt_qty": 3,
+        "m_lt": 1936.0,
+        "m_lt_qty": 4,
         "m_np": 0.0,
-        "m_rate": 5.9,
-        "m_prev": 7872.0,
-        "mom": -9.3
-      },
-      {
-        "name": "于小进",
-        "store": "泰州万象城",
-        "title": "店员",
-        "target": 121555.555555556,
-        "m_sales": 5056.0,
-        "m_qty": 16,
-        "m_cnt": 12,
-        "m_atv": 421.33,
-        "m_jd": 1.33,
-        "m_wos": 0,
-        "m_lt": 249.0,
-        "m_lt_qty": 1,
-        "m_np": 0.0,
-        "m_rate": 4.2,
-        "m_prev": 4842.0,
-        "mom": 4.4
+        "m_rate": 14.2,
+        "m_prev": 10633.4,
+        "mom": 61.8
       },
       {
         "name": "黄小莉1",
         "store": "泰州万象城",
         "title": "初级店长",
         "target": 60777.7777777778,
-        "m_sales": 4597.0,
-        "m_qty": 14,
-        "m_cnt": 11,
-        "m_atv": 417.91,
-        "m_jd": 1.27,
+        "m_sales": 13897.0,
+        "m_qty": 44,
+        "m_cnt": 37,
+        "m_atv": 375.59,
+        "m_jd": 1.19,
         "m_wos": 828.0,
-        "m_lt": 739.0,
-        "m_lt_qty": 2,
+        "m_lt": 1702.3,
+        "m_lt_qty": 4,
         "m_np": 0.0,
-        "m_rate": 7.6,
-        "m_prev": 6938.0,
-        "mom": -33.7
+        "m_rate": 22.9,
+        "m_prev": 8484.0,
+        "mom": 63.8
       },
       {
         "name": "王丹",
         "store": "泰州万象城",
         "title": "店员",
         "target": 121555.555555556,
-        "m_sales": 3740.0,
-        "m_qty": 10,
-        "m_cnt": 8,
-        "m_atv": 467.5,
-        "m_jd": 1.25,
+        "m_sales": 12181.0,
+        "m_qty": 40,
+        "m_cnt": 30,
+        "m_atv": 406.03,
+        "m_jd": 1.33,
         "m_wos": 0,
-        "m_lt": 629.0,
-        "m_lt_qty": 1,
+        "m_lt": 1325.4,
+        "m_lt_qty": 3,
         "m_np": 0.0,
-        "m_rate": 3.1,
-        "m_prev": 8589.0,
-        "mom": -56.5
+        "m_rate": 10.0,
+        "m_prev": 9634.0,
+        "mom": 26.4
+      },
+      {
+        "name": "于小进",
+        "store": "泰州万象城",
+        "title": "店员",
+        "target": 121555.555555556,
+        "m_sales": 11613.0,
+        "m_qty": 50,
+        "m_cnt": 41,
+        "m_atv": 283.24,
+        "m_jd": 1.22,
+        "m_wos": 0,
+        "m_lt": 707.0,
+        "m_lt_qty": 3,
+        "m_np": 0.0,
+        "m_rate": 9.6,
+        "m_prev": 10509.0,
+        "mom": 10.5
       }
     ],
     "淮安新亚": [
       {
-        "name": "汤绚尧",
+        "name": "王毅",
         "store": "淮安新亚",
-        "title": "店员（长期兼职）",
+        "title": "店员",
         "target": 52333.3333333333,
-        "m_sales": 2575.0,
-        "m_qty": 5,
-        "m_cnt": 5,
-        "m_atv": 515.0,
-        "m_jd": 1.0,
-        "m_wos": 0,
-        "m_lt": 629.0,
+        "m_sales": 4843.0,
+        "m_qty": 19,
+        "m_cnt": 16,
+        "m_atv": 302.69,
+        "m_jd": 1.19,
+        "m_wos": 529.0,
+        "m_lt": 269.0,
         "m_lt_qty": 1,
         "m_np": 0.0,
-        "m_rate": 4.9,
-        "m_prev": 7872.0,
-        "mom": -67.3
+        "m_rate": 9.3,
+        "m_prev": 2399.0,
+        "mom": 101.9
       },
       {
         "name": "钱晨",
         "store": "淮安新亚",
         "title": "店员",
         "target": 52333.3333333333,
-        "m_sales": 2176.1,
-        "m_qty": 6,
-        "m_cnt": 5,
-        "m_atv": 435.22,
-        "m_jd": 1.2,
+        "m_sales": 4834.1,
+        "m_qty": 18,
+        "m_cnt": 13,
+        "m_atv": 371.85,
+        "m_jd": 1.38,
         "m_wos": 0,
         "m_lt": 0.0,
         "m_lt_qty": 0,
         "m_np": 0.0,
-        "m_rate": 4.2,
-        "m_prev": 5205.0,
-        "mom": -58.2
+        "m_rate": 9.2,
+        "m_prev": 10241.0,
+        "mom": -52.8
       },
       {
-        "name": "王毅",
+        "name": "汤绚尧",
         "store": "淮安新亚",
-        "title": "店员",
+        "title": "店员（长期兼职）",
         "target": 52333.3333333333,
-        "m_sales": 1714.0,
-        "m_qty": 8,
-        "m_cnt": 8,
-        "m_atv": 214.25,
-        "m_jd": 1.0,
-        "m_wos": 529.0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
+        "m_sales": 4396.0,
+        "m_qty": 14,
+        "m_cnt": 13,
+        "m_atv": 338.15,
+        "m_jd": 1.08,
+        "m_wos": 199.0,
+        "m_lt": 629.0,
+        "m_lt_qty": 1,
         "m_np": 0.0,
-        "m_rate": 3.3,
-        "m_prev": 2170.0,
-        "mom": -21.0
+        "m_rate": 8.4,
+        "m_prev": 8758.0,
+        "mom": -49.8
       }
     ],
     "淮安万象城": [
@@ -2829,72 +4550,72 @@
         "store": "淮安万象城",
         "title": "店员",
         "target": 117428.571428571,
-        "m_sales": 2706.0,
-        "m_qty": 14,
-        "m_cnt": 10,
-        "m_atv": 270.6,
-        "m_jd": 1.4,
+        "m_sales": 12603.0,
+        "m_qty": 47,
+        "m_cnt": 36,
+        "m_atv": 350.08,
+        "m_jd": 1.31,
         "m_wos": 0,
-        "m_lt": 254.27,
-        "m_lt_qty": 1,
+        "m_lt": 1622.27,
+        "m_lt_qty": 3,
         "m_np": 0.0,
-        "m_rate": 2.3,
-        "m_prev": 5213.0,
-        "mom": -48.1
+        "m_rate": 10.7,
+        "m_prev": 6635.0,
+        "mom": 89.9
       },
       {
         "name": "钱晓凡",
         "store": "淮安万象城",
         "title": "店员",
         "target": 117428.571428571,
-        "m_sales": 1811.0,
-        "m_qty": 9,
-        "m_cnt": 6,
-        "m_atv": 301.83,
-        "m_jd": 1.5,
-        "m_wos": 0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
+        "m_sales": 9235.0,
+        "m_qty": 36,
+        "m_cnt": 25,
+        "m_atv": 369.4,
+        "m_jd": 1.44,
+        "m_wos": 998.0,
+        "m_lt": 458.0,
+        "m_lt_qty": 2,
         "m_np": 0.0,
-        "m_rate": 1.5,
-        "m_prev": 3926.0,
-        "mom": -53.9
+        "m_rate": 7.9,
+        "m_prev": 4536.2,
+        "mom": 103.6
       },
       {
         "name": "陈方",
         "store": "淮安万象城",
         "title": "中级店长",
         "target": 58714.2857142857,
-        "m_sales": 1681.0,
-        "m_qty": 12,
-        "m_cnt": 8,
-        "m_atv": 210.12,
-        "m_jd": 1.5,
+        "m_sales": 4650.0,
+        "m_qty": 23,
+        "m_cnt": 15,
+        "m_atv": 310.0,
+        "m_jd": 1.53,
         "m_wos": 309.0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
+        "m_lt": 229.0,
+        "m_lt_qty": 1,
         "m_np": 0.0,
-        "m_rate": 2.9,
-        "m_prev": 2452.0,
-        "mom": -31.4
+        "m_rate": 7.9,
+        "m_prev": 5209.2,
+        "mom": -10.7
       },
       {
         "name": "于思涵",
         "store": "淮安万象城",
         "title": "店员（长期兼职）",
         "target": 117428.571428571,
-        "m_sales": 1135.0,
-        "m_qty": 6,
-        "m_cnt": 6,
-        "m_atv": 189.17,
-        "m_jd": 1.0,
-        "m_wos": 0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
+        "m_sales": 4465.0,
+        "m_qty": 28,
+        "m_cnt": 24,
+        "m_atv": 186.04,
+        "m_jd": 1.17,
+        "m_wos": 179.0,
+        "m_lt": 209.0,
+        "m_lt_qty": 1,
         "m_np": 0.0,
-        "m_rate": 1.0,
-        "m_prev": 3508.0,
-        "mom": -67.6
+        "m_rate": 3.8,
+        "m_prev": 7349.0,
+        "mom": -39.2
       }
     ]
   },
@@ -2948,45 +4669,45 @@
   "_conversion": {
     "扬州万象汇": {
       "flow": 0,
-      "cnt": 65,
+      "cnt": 181,
       "rate": null
     },
     "扬州京华城": {
       "flow": 0,
-      "cnt": 73,
+      "cnt": 165,
       "rate": null
     },
     "扬州江都金鹰": {
       "flow": 0,
-      "cnt": 19,
+      "cnt": 47,
       "rate": null
     },
     "泰州万象城": {
       "flow": 0,
-      "cnt": 74,
+      "cnt": 216,
       "rate": null
     },
     "淮安新亚": {
       "flow": 0,
-      "cnt": 24,
+      "cnt": 51,
       "rate": null
     },
     "淮安万象城": {
       "flow": 0,
-      "cnt": 35,
+      "cnt": 111,
       "rate": null
     },
     "_region": {
       "flow": 0,
-      "cnt": 290,
+      "cnt": 771,
       "rate": null
     }
   },
   "_meta": {
-    "report_date": "12月4日",
-    "report_day": 4,
-    "report_day_index": 5,
-    "max_date": "2026-12-04",
+    "report_date": "12月6日",
+    "report_day": 6,
+    "report_day_index": 7,
+    "max_date": "2026-12-06",
     "store_order": [
       "扬州万象汇",
       "扬州京华城",
