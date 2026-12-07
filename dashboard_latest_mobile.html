@@ -189,7 +189,14 @@ body { background: var(--bg-page); color: var(--text-primary); }
   .rate-bar-cell { min-width:85px; text-align:center; }
   .guide-group { margin-bottom:16px; display:none; }
   .guide-group-title { font-size:16px; font-weight:700; padding:10px 0 6px; color:var(--dash-store); display:flex; align-items:center; gap:8px; }
-  .guide-table-wrap { background:var(--card); border-radius:10px; border:1px solid var(--border); overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  .guide-table-wrap { background:var(--card); border-radius:10px; border:1px solid var(--border); overflow-x:auto; -webkit-overflow-scrolling:touch; width:100%; max-width:100%; box-sizing:border-box; }
+  /* 导购详情表 18 列：压缩到容器宽度，左右与上方模块对齐、不横向溢出（2026-12-07 用户定） */
+  .guide-table-wrap table { table-layout:fixed; width:100%; min-width:0; }
+  .guide-table-wrap th, .guide-table-wrap td { padding:6px 3px; font-size:11px; line-height:1.3; white-space:normal; overflow-wrap:anywhere; }
+  .guide-table-wrap thead th { font-size:10px; }
+  @media(max-width:1023px) {
+    .guide-table-wrap table { min-width:1100px; width:1100px; }
+  }
   .guide-filter { margin:4px 0 14px; }
   .guide-select { padding:8px 14px; border-radius:8px; border:1px solid var(--border); background:var(--card); color:var(--text); font-size:14px; font-weight:600; min-width:180px; cursor:pointer; outline:none; }
   .guide-select:focus { border-color:var(--dash-store); }
@@ -299,7 +306,7 @@ body { background: var(--bg-page); color: var(--text-primary); }
 <div class="header">
   <div>
     <div class="region-label">🧱 苏中区域</div>
-    <h1>日销售看板<span style="font-size:14px;font-weight:400;color:var(--text-sub);margin-left:8px;">12月7日</span><span style="font-size:12px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.7;">更新于 12月7日</span><span style="font-size:11px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.5;">（数据截止 14:05 · 生成 14:35）</span></h1>
+    <h1>日销售看板<span style="font-size:14px;font-weight:400;color:var(--text-sub);margin-left:8px;">12月7日</span><span style="font-size:12px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.7;">更新于 12月7日</span><span style="font-size:11px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.5;">（数据截止 14:05 · 生成 14:49）</span></h1>
   </div>
 </div>
 
