@@ -1,16 +1,16 @@
 {
   "region": {
-    "day_amt": 2409.0,
-    "month_amt": 364557.19,
-    "wk28_amt": 2409.0,
+    "day_amt": 2658.0,
+    "month_amt": 364806.19,
+    "wk28_amt": 2658.0,
     "day_target": 27200.0,
     "month_target": 2426000.0,
-    "day_rate": 8.86,
-    "month_rate": 15.03,
-    "day_yoy_pct": -97.96,
-    "month_yoy_pct": -25.97,
+    "day_rate": 9.77,
+    "month_rate": 15.04,
+    "day_yoy_pct": -97.74,
+    "month_yoy_pct": -25.92,
     "day_jd": 1.0,
-    "day_kdj": 481.8,
+    "day_kdj": 443.0,
     "np_day_amt": 0.0,
     "np_month_amt": 0.0,
     "np_day_qty": 0,
@@ -22,7 +22,7 @@
     "jz_day_qty": 0,
     "jz_month_qty": 22,
     "jz_day_pct": 0.0,
-    "jz_month_pct": 1.68,
+    "jz_month_pct": 1.67,
     "qj_day_amt": 0.0,
     "qj_month_amt": 849.0,
     "qj_day_qty": 0,
@@ -47,11 +47,11 @@
     "lt78_month_amt": 26796.5,
     "lt78_day_qty": 1,
     "lt78_month_qty": 59,
-    "lt78_day_pct": 13.24,
+    "lt78_day_pct": 12.0,
     "lt78_month_pct": 7.35,
     "day_flow": 68,
-    "day_conv": 7.4,
-    "day_cnt_pos": 5
+    "day_conv": 8.8,
+    "day_cnt_pos": 6
   },
   "store_flow": {
     "扬州万象汇": 18,
@@ -278,20 +278,20 @@
       "month_qj_qty": 0
     },
     "淮安万象城": {
-      "day_amt": 0.0,
-      "wk28_amt": 0.0,
-      "month_amt": 34111.0,
+      "day_amt": 249.0,
+      "wk28_amt": 249.0,
+      "month_amt": 34360.0,
       "day_target": 4600.0,
       "month_target": 411000.0,
-      "day_rate": 0.0,
-      "month_rate": 8.3,
-      "day_yoy_pct": -100.0,
-      "month_yoy_pct": -38.37,
-      "day_jd": 0,
-      "day_kdj": 0,
-      "day_cnt": 0,
+      "day_rate": 5.41,
+      "month_rate": 8.36,
+      "day_yoy_pct": -98.22,
+      "month_yoy_pct": -37.92,
+      "day_jd": 1.0,
+      "day_kdj": 249.0,
+      "day_cnt": 1,
       "day_flow": 6,
-      "day_conv": 0.0,
+      "day_conv": 16.7,
       "day_lt_amt": 0.0,
       "day_lt_qty": 0,
       "month_lt_amt": 2518.27,
@@ -366,9 +366,9 @@
       "day_amt": 0.0,
       "wk28_amt": 0.0,
       "month_amt": 1795.0,
-      "day_pct": 0,
-      "wk28_pct": 0,
-      "month_pct": 5.3
+      "day_pct": 0.0,
+      "wk28_pct": 0.0,
+      "month_pct": 5.2
     }
   },
   "jl": {
@@ -416,9 +416,9 @@
       "day_amt": 0.0,
       "wk28_amt": 0.0,
       "month_amt": 2849.0,
-      "day_pct": 0,
-      "wk28_pct": 0,
-      "month_pct": 8.4
+      "day_pct": 0.0,
+      "wk28_pct": 0.0,
+      "month_pct": 8.3
     }
   },
   "sample": {
@@ -1063,9 +1063,9 @@
       "store": "淮安万象城",
       "title": "店员",
       "target": 117428.571428571,
-      "day": 0.0,
-      "wk28": 0.0,
-      "month": 9235.0,
+      "day": 249.0,
+      "wk28": 249.0,
+      "month": 9484.0,
       "day_mx": 0.0,
       "month_mx": 0.0,
       "day_np": 0.0,
@@ -1080,9 +1080,9 @@
       "month_lt78": 458.0,
       "wk_wos": 0,
       "day_wos": 0,
-      "day_cnt": 0,
-      "day_qty": 0,
-      "day_jd": 0
+      "day_cnt": 1,
+      "day_qty": 1,
+      "day_jd": 1.0
     },
     "于思涵": {
       "store": "淮安万象城",
