@@ -289,6 +289,47 @@ body { background: var(--bg-page); color: var(--text-primary); }
     .kg-pane-kpi table .store-name { min-width:auto; font-size:12px; white-space:nowrap; }
     /* 单元格保持单行，横向溢出交由 .table-wrap 滚动 */
     .table-wrap { -webkit-overflow-scrolling:touch; overflow-x:auto; }
+
+    /* ===== 2026-12-21 用户反馈「手机打开日看板后面的数据看不到」=====
+       手机 390px 下两处要横滑才能看全：
+       ① 顶部 KPI 卡 4 张 170px 横排（只露前 2 张）→ 改 2×2 网格全显
+       ② 门店KPI 表 14 列、min-width 1100px（只露前 3 列）→ 改「每店一张卡」，14 个指标全显
+       桌面端（≥768px）样式完全不变 */
+    .kpi-row, .kpi-row-5 { grid-template-columns:repeat(2, minmax(0,1fr)) !important; overflow-x:visible !important; gap:8px; }
+    .kpi-row .kpi-card { min-width:0 !important; padding:10px 11px !important; }
+    .kpi-row-5 .kpi-card .label { font-size:11.5px; white-space:normal; }
+    .kpi-row-5 .kpi-card .value { font-size:19px; }
+    .kpi-row-5 .kpi-card .sub { font-size:10.5px; }
+
+    /* 门店KPI 表 → 卡片视图：thead 隐藏，标签由 JS 写入 data-label */
+    .kg-pane-kpi .table-wrap { background:transparent; border:none; border-radius:0; overflow:visible; }
+    .kg-pane-kpi .table-wrap > table { display:block; width:100% !important; min-width:0 !important; table-layout:auto; }
+    .kg-pane-kpi table thead { display:none; }
+    .kg-pane-kpi table tbody { display:block; }
+    .kg-pane-kpi table tbody tr {
+      display:grid; grid-template-columns:repeat(3, minmax(0,1fr));
+      background:var(--card); border:1px solid var(--border); border-radius:10px;
+      margin-bottom:10px; overflow:hidden; box-shadow:0 1px 3px rgba(30,58,95,0.05);
+    }
+    .kg-pane-kpi table tbody tr:nth-child(even) { background:var(--card); }
+    .kg-pane-kpi table td {
+      display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-start; gap:2px;
+      padding:8px 10px !important; border-top:none; text-align:left; white-space:normal;
+      min-width:0 !important; font-size:12.5px; line-height:1.35; font-weight:500;
+    }
+    .kg-pane-kpi table td::before {
+      content:attr(data-label); font-size:10px; color:var(--text-sub); font-weight:500; white-space:nowrap;
+    }
+    /* 卡片模式下恢复「连带率」「客单价」（1023px 断点里被隐藏的两列） */
+    .kg-pane-kpi table td:nth-child(11), .kg-pane-kpi table td:nth-child(12) { display:flex; }
+    .kg-pane-kpi table td.store-name {
+      grid-column:1 / -1; flex-direction:row; align-items:center; justify-content:space-between;
+      background:linear-gradient(135deg,#1E3A5F 0%,#2B5A8C 100%); color:#fff;
+      font-size:15px; font-weight:700; padding:9px 12px !important;
+    }
+    .kg-pane-kpi table td.store-name::before { display:none; }
+    .kg-pane-kpi table td.rate-bar-cell { align-items:stretch; }
+    .kg-pane-kpi table td .rate-bar-mini { width:100%; }
   }
 
 
@@ -308,7 +349,7 @@ body { background: var(--bg-page); color: var(--text-primary); }
 <div class="header">
   <div>
     <div class="region-label">🧱 苏中北区域</div>
-    <h1>日销售看板<span style="font-size:14px;font-weight:400;color:var(--text-sub);margin-left:8px;">12月21日</span><span style="font-size:12px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.7;">更新于 12月21日</span><span style="font-size:11px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.5;">（数据截止 21:20 · 生成 21:51）</span></h1>
+    <h1>日销售看板<span style="font-size:14px;font-weight:400;color:var(--text-sub);margin-left:8px;">12月21日</span><span style="font-size:12px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.7;">更新于 12月21日</span><span style="font-size:11px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.5;">（数据截止 21:20 · 生成 21:57）</span></h1>
   </div>
 </div>
 
@@ -1754,6 +1795,17 @@ function switchKGTab(tab, btn) {
   var pane = document.querySelector('.kg-pane-' + tab);
   if (pane) pane.classList.add('active');
 }
+/* 2026-12-21 手机端卡片视图：把表头列名写进每个 td 的 data-label，CSS ::before 用 attr(data-label) 显示 */
+(function() {
+  document.querySelectorAll('.kg-pane-kpi table').forEach(function(t) {
+    var labels = Array.prototype.map.call(t.querySelectorAll('thead th'), function(th) { return th.textContent.trim(); });
+    t.querySelectorAll('tbody tr').forEach(function(tr) {
+      Array.prototype.forEach.call(tr.children, function(td, i) {
+        if (labels[i]) td.setAttribute('data-label', labels[i]);
+      });
+    });
+  });
+})();
 </script>
 
 </body>
