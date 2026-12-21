@@ -285,17 +285,12 @@ body { background: var(--bg-page); color: var(--text-primary); }
     .kg-pane-kpi table th:nth-child(12), .kg-pane-kpi table td:nth-child(12) { display:none; }
     /* 14列下隐藏连带率/客单价 */
   }
+  /* 手机端横滑提示条：桌面端隐藏（基础规则在前，媒体查询里的 display:block 才生效） */
+  .kpi-swipe-hint { display:none; font-size:12px; color:#5B7BA6; background:#EEF4FB; border:1px dashed #B9CCE4; border-radius:8px; padding:6px 10px; margin:0 0 8px; text-align:center; }
   @media(max-width:767px) {
-    .kg-pane-kpi table th, .kg-pane-kpi table td { padding:14px 10px; font-size:11px; line-height:1.55; white-space:nowrap; }
-    .kg-pane-kpi table th { padding:14px 10px; font-size:11px; white-space:nowrap; }
-    .kg-pane-kpi table .store-name { min-width:auto; font-size:12px; white-space:nowrap; }
-    /* 单元格保持单行，横向溢出交由 .table-wrap 滚动 */
-    .table-wrap { -webkit-overflow-scrolling:touch; overflow-x:auto; }
-
-    /* ===== 2026-12-21 用户反馈「手机打开日看板后面的数据看不到」=====
-       手机 390px 下两处要横滑才能看全：
-       ① 顶部 KPI 卡 4 张 170px 横排（只露前 2 张）→ 改 2×2 网格全显
-       ② 门店KPI 表 14 列、min-width 1100px（只露前 3 列）→ 改「每店一张卡」，14 个指标全显
+    /* ===== 2026-12-21 二次调整（用户：不要一店一卡，在一个模块里可以往后拉）=====
+       ① 顶部 KPI 卡 4 张保持 2×2 网格全显
+       ② 门店KPI 表保持「一张表」：横向滑动看全部 14 列，首列门店名吸左固定
        桌面端（≥768px）样式完全不变 */
     .kpi-row, .kpi-row-5 { grid-template-columns:repeat(2, minmax(0,1fr)) !important; overflow-x:visible !important; gap:8px; }
     .kpi-row .kpi-card { min-width:0 !important; padding:10px 11px !important; }
@@ -303,35 +298,24 @@ body { background: var(--bg-page); color: var(--text-primary); }
     .kpi-row-5 .kpi-card .value { font-size:19px; }
     .kpi-row-5 .kpi-card .sub { font-size:10.5px; }
 
-    /* 门店KPI 表 → 卡片视图：thead 隐藏，标签由 JS 写入 data-label */
-    .kg-pane-kpi .table-wrap { background:transparent; border:none; border-radius:0; overflow:visible; }
-    .kg-pane-kpi .table-wrap > table { display:block; width:100% !important; min-width:0 !important; table-layout:auto; }
-    .kg-pane-kpi table thead { display:none; }
-    .kg-pane-kpi table tbody { display:block; }
-    .kg-pane-kpi table tbody tr {
-      display:grid; grid-template-columns:repeat(3, minmax(0,1fr));
+    .kpi-swipe-hint { display:block; }
+    /* 门店KPI 表：横向滑动容器 */
+    .kg-pane-kpi .table-wrap {
+      overflow-x:auto; -webkit-overflow-scrolling:touch; max-width:100%;
       background:var(--card); border:1px solid var(--border); border-radius:10px;
-      margin-bottom:10px; overflow:hidden; box-shadow:0 1px 3px rgba(30,58,95,0.05);
     }
-    .kg-pane-kpi table tbody tr:nth-child(even) { background:var(--card); }
-    .kg-pane-kpi table td {
-      display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-start; gap:2px;
-      padding:8px 10px !important; border-top:none; text-align:left; white-space:normal;
-      min-width:0 !important; font-size:12.5px; line-height:1.35; font-weight:500;
-    }
-    .kg-pane-kpi table td::before {
-      content:attr(data-label); font-size:10px; color:var(--text-sub); font-weight:500; white-space:nowrap;
-    }
-    /* 卡片模式下恢复「连带率」「客单价」（1023px 断点里被隐藏的两列） */
-    .kg-pane-kpi table td:nth-child(11), .kg-pane-kpi table td:nth-child(12) { display:flex; }
-    .kg-pane-kpi table td.store-name {
-      grid-column:1 / -1; flex-direction:row; align-items:center; justify-content:space-between;
-      background:linear-gradient(135deg,#1E3A5F 0%,#2B5A8C 100%); color:#fff;
-      font-size:15px; font-weight:700; padding:9px 12px !important;
-    }
-    .kg-pane-kpi table td.store-name::before { display:none; }
-    .kg-pane-kpi table td.rate-bar-cell { align-items:stretch; }
-    .kg-pane-kpi table td .rate-bar-mini { width:100%; }
+    .kg-pane-kpi .table-wrap > table { min-width:1180px !important; width:1180px !important; table-layout:auto; }
+    .kg-pane-kpi table th, .kg-pane-kpi table td { padding:10px 8px; font-size:12px; line-height:1.5; white-space:nowrap; }
+    .kg-pane-kpi table th { padding:11px 8px; font-size:12px; }
+    .kg-pane-kpi table .store-name { min-width:auto; font-size:12.5px; white-space:nowrap; }
+    /* 恢复 1023px 断点里隐藏的「连带率」「客单价」（横滑可见） */
+    .kg-pane-kpi table th:nth-child(11), .kg-pane-kpi table td:nth-child(11),
+    .kg-pane-kpi table th:nth-child(12), .kg-pane-kpi table td:nth-child(12) { display:table-cell; }
+    /* 首列门店名吸左固定：横滑看后面列时仍知道是哪家店 */
+    .kg-pane-kpi table thead th:nth-child(1) { position:sticky; left:0; z-index:3; background:#4F88C9; }
+    .kg-pane-kpi table tbody td.store-name { position:sticky; left:0; z-index:2; background:#FFFFFF; }
+    .kg-pane-kpi table tbody tr:nth-child(even) td.store-name { background:#F5F6F9; }
+    .kg-pane-kpi table tbody tr[style*="3B6FB8"] td.store-name { background:#3B6FB8; color:#FFFFFF; }
   }
 
 
@@ -351,7 +335,7 @@ body { background: var(--bg-page); color: var(--text-primary); }
 <div class="header">
   <div>
     <div class="region-label">🧱 苏中北区域</div>
-    <h1>日销售看板<span style="font-size:14px;font-weight:400;color:var(--text-sub);margin-left:8px;">12月21日</span><span style="font-size:12px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.7;">更新于 12月21日</span><span style="font-size:11px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.5;">（数据截止 21:20 · 生成 22:01）</span></h1>
+    <h1>日销售看板<span style="font-size:14px;font-weight:400;color:var(--text-sub);margin-left:8px;">12月21日</span><span style="font-size:12px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.7;">更新于 12月21日</span><span style="font-size:11px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.5;">（数据截止 21:20 · 生成 22:04）</span></h1>
   </div>
 </div>
 
@@ -392,6 +376,7 @@ body { background: var(--bg-page); color: var(--text-primary); }
     <button class="kg-tab" data-tab="guide" onclick="switchKGTab('guide', this)">👩 导购详情</button>
   </div>
   <div class="kg-pane kg-pane-kpi active">
+  <div class="kpi-swipe-hint">↔ 左右滑动表格，查看全部指标</div>
   <div class="table-wrap">
   <table>
     <thead style="background:#4F88C9;color:#FFFFFF;">
@@ -1797,17 +1782,6 @@ function switchKGTab(tab, btn) {
   var pane = document.querySelector('.kg-pane-' + tab);
   if (pane) pane.classList.add('active');
 }
-/* 2026-12-21 手机端卡片视图：把表头列名写进每个 td 的 data-label，CSS ::before 用 attr(data-label) 显示 */
-(function() {
-  document.querySelectorAll('.kg-pane-kpi table').forEach(function(t) {
-    var labels = Array.prototype.map.call(t.querySelectorAll('thead th'), function(th) { return th.textContent.trim(); });
-    t.querySelectorAll('tbody tr').forEach(function(tr) {
-      Array.prototype.forEach.call(tr.children, function(td, i) {
-        if (labels[i]) td.setAttribute('data-label', labels[i]);
-      });
-    });
-  });
-})();
 </script>
 
 </body>
