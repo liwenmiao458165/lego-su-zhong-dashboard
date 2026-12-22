@@ -51,7 +51,7 @@
   --dash-longtail-soft:rgba(59,130,201,0.15);
   --dash-longtail-row:rgba(59,130,201,0.21);
   --dash-longtail-line:rgba(59,130,201,0.125);
-  --dash-newproduct:#0EA5BC;
+  --dash-newproduct:#0EA5BC;   /* 🆕新品（2026-12-23 起接替「🎁12月促销」列/卡） */
   --dash-newproduct-tint:rgba(14,165,188,0.08);
   --dash-newproduct-edge:rgba(14,165,188,0.22);
   --dash-newproduct-soft:rgba(14,165,188,0.15);
@@ -266,7 +266,7 @@ body { background: var(--bg-page); color: var(--text-primary); }
   .kg-pane-kpi table th:nth-child(5), .kg-pane-kpi table td:nth-child(5) { min-width:74px; }      /* 日同比 */
   .kg-pane-kpi table th:nth-child(6), .kg-pane-kpi table td:nth-child(6) { min-width:82px; }      /* 长尾款 */
   .kg-pane-kpi table th:nth-child(7), .kg-pane-kpi table td:nth-child(7) { min-width:80px; }      /* 🎄圣诞系列 */
-  .kg-pane-kpi table th:nth-child(8), .kg-pane-kpi table td:nth-child(8) { min-width:80px; }      /* 🎁12月促销 */
+  .kg-pane-kpi table th:nth-child(8), .kg-pane-kpi table td:nth-child(8) { min-width:80px; }      /* 🎁12月促销 / 🆕新品（12/23 起） */
   .kg-pane-kpi table th:nth-child(9), .kg-pane-kpi table td:nth-child(9) { min-width:72px; }      /* WOS */
   .kg-pane-kpi table th:nth-child(10), .kg-pane-kpi table td:nth-child(10) { min-width:86px; }    /* 即时零售 */
   .kg-pane-kpi table th:nth-child(11), .kg-pane-kpi table td:nth-child(11) { min-width:62px; }    /* 连带率 */
@@ -333,7 +333,7 @@ body { background: var(--bg-page); color: var(--text-primary); }
 <div class="header">
   <div>
     <div class="region-label">🧱 苏中北区域</div>
-    <h1>日销售看板<span style="font-size:14px;font-weight:400;color:var(--text-sub);margin-left:8px;">12月21日</span><span style="font-size:12px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.7;">更新于 12月21日</span><span style="font-size:11px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.5;">（数据截止 21:20 · 生成 22:04）</span></h1>
+    <h1>日销售看板<span style="font-size:14px;font-weight:400;color:var(--text-sub);margin-left:8px;">12月22日</span><span style="font-size:12px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.7;">更新于 12月22日</span><span style="font-size:11px;font-weight:400;color:var(--text-sub);margin-left:6px;opacity:0.5;">（数据截止 12:51 · 生成 13:02）</span></h1>
   </div>
 </div>
 
@@ -344,25 +344,26 @@ body { background: var(--bg-page); color: var(--text-primary); }
 <div class="kpi-row kpi-row-5" style="grid-template-columns:repeat(4,1fr)">
   <div class="kpi-card" style="background:var(--dash-store-soft);border-color:var(--dash-store-edge)">
     <div class="label" style="background:var(--dash-store);color:#FFFFFF;padding:6px 10px;border-radius:6px;margin-bottom:8px;display:inline-block">日销售</div>
-    <div class="value" style="color:var(--dash-store)">¥58,667</div>
-    <div class="sub" style="color:var(--dash-store)">日指标 ¥5.2万 | 完成率 <span style="font-weight:700;color:var(--red)">113.3%</span></div>
-    <div class="rate-bar-mini" style="width:100%;margin-top:4px"><div class="fill fill-rate-green" style="width:100.0%"></div></div>
-    <div class="tag tag-down">日同比 -69.2%</div>
+    <div class="value" style="color:var(--dash-store)">¥5,225</div>
+    <div class="sub" style="color:var(--dash-store)">日指标 ¥10.7万 | 完成率 <span style="font-weight:700;color:var(--red)">4.9%</span></div>
+    <div class="rate-bar-mini" style="width:100%;margin-top:4px"><div class="fill fill-rate-red" style="width:4.9%"></div></div>
+    <div class="tag tag-down">日同比 -89.1%</div>
   </div>
   <div class="kpi-card" style="background:var(--dash-lt78-soft);border-color:var(--dash-lt78-edge)">
     <div class="label" style="background:var(--dash-lt78);color:#FFFFFF;padding:6px 10px;border-radius:6px;margin-bottom:8px;display:inline-block">📦 长尾款</div>
-    <div class="value" style="color:var(--dash-lt78)">¥8,002</div>
-    <div class="sub" style="color:var(--dash-lt78)">12件 | 目标 ¥3,367 | 完成率 <span style="font-weight:700">237.7%</span></div>
+    <div class="value" style="color:var(--dash-lt78)">¥314</div>
+    <div class="sub" style="color:var(--dash-lt78)">1件 | 目标 ¥6,929 | 完成率 <span style="font-weight:700">4.5%</span></div>
   </div>
   <div class="kpi-card" style="background:var(--dash-sd-soft);border-color:var(--dash-sd-edge)">
     <div class="label" style="background:var(--dash-sd);color:#FFFFFF;padding:6px 10px;border-radius:6px;margin-bottom:8px;display:inline-block">🎄 圣诞系列</div>
-    <div class="value" style="color:var(--dash-sd)">¥4,327</div>
-    <div class="sub" style="color:var(--dash-sd)">占日销 <span style="font-weight:700">7.4%</span> | 月累 ¥114,772</div>
+    <div class="value" style="color:var(--dash-sd)">¥378</div>
+    <div class="sub" style="color:var(--dash-sd)">占日销 <span style="font-weight:700">7.2%</span> | 月累 ¥115,150</div>
   </div>
+  
   <div class="kpi-card" style="background:var(--dash-dec-soft);border-color:var(--dash-dec-edge)">
     <div class="label" style="background:var(--dash-dec);color:#FFFFFF;padding:6px 10px;border-radius:6px;margin-bottom:8px;display:inline-block">🎁 12月促销</div>
-    <div class="value" style="color:var(--dash-dec)">¥3,534</div>
-    <div class="sub" style="color:var(--dash-dec)">6件 | 占日销 <span style="font-weight:700">6.0%</span> | 月累 ¥66,654</div>
+    <div class="value" style="color:var(--dash-dec)">¥314</div>
+    <div class="sub" style="color:var(--dash-dec)">1件 | 占日销 <span style="font-weight:700">6.0%</span> | 月累 ¥66,968</div>
   </div>
 </div>
 
@@ -391,188 +392,176 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <th style="color:#FFFFFF;">即时零售销售</th>
         <th style="color:#FFFFFF;">连带率</th>
         <th style="color:#FFFFFF;">客单价</th>
-        <th style="color:#FFFFFF;">客流（人次）</th>
-        <th style="color:#FFFFFF;">成交率</th>
+        
       </tr>
     </thead>
     <tbody>
 
       <tr>
-        <td class="store-name">淮安新亚</td>
-        <td class="num">¥4,993</td>
-        <td>¥2,100</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">237.8%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:100.0%"></div></div></td>
-        <td><span class="yoy-down">-52.2%</span></td>
-        <td class="num" style="color:#9333ea;font-weight:600">¥314</td>
-        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td class="num">¥314</td>
-        <td class="num">¥249</td>
-        <td class="num">¥250</td>
-        <td>1.00</td>
-        <td>¥555</td>
-        <td class="num">50</td>
-        <td class="num"><span style="color:var(--green);font-weight:600">18.0%</span></td>
-      </tr>
-      <tr>
-        <td class="store-name">盐城大有镜</td>
-        <td class="num">¥3,984</td>
-        <td>¥2,400</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">166.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:100.0%"></div></div></td>
-        <td><span class="yoy-down">-58.1%</span></td>
-        <td class="num" style="color:#9333ea;font-weight:600">¥739</td>
-        <td class="num">¥739</td>
-        <td class="num">¥739</td>
-        <td class="num">¥680</td>
-        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td>1.71</td>
-        <td>¥569</td>
-        <td class="num">97</td>
-        <td class="num"><span style="color:var(--red);font-weight:600">7.2%</span></td>
-      </tr>
-      <tr>
-        <td class="store-name">徐州苏宁</td>
-        <td class="num">¥10,932</td>
-        <td>¥7,300</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">149.8%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:100.0%"></div></div></td>
-        <td><span class="yoy-down">-65.8%</span></td>
-        <td class="num" style="color:#9333ea;font-weight:600">¥2,303</td>
-        <td class="num">¥294</td>
-        <td class="num">¥909</td>
-        <td class="num">¥89</td>
-        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td>1.40</td>
-        <td>¥729</td>
-        <td class="num">123</td>
-        <td class="num"><span style="color:var(--green);font-weight:600">12.2%</span></td>
-      </tr>
-      <tr>
-        <td class="store-name">扬州江都金鹰</td>
-        <td class="num">¥3,997</td>
-        <td>¥3,100</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">128.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:100.0%"></div></div></td>
-        <td><span class="yoy-down">-66.1%</span></td>
+        <td class="store-name">盐城聚龙湖金鹰</td>
+        <td class="num">¥1,749</td>
+        <td>¥1.2万</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">14.4%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:14.4%"></div></div></td>
+        <td><span class="yoy-down">-77.3%</span></td>
         <td class="num" style="color:#9333ea;font-weight:600"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td class="num">¥1,565</td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td class="num">¥408</td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td>1.40</td>
-        <td>¥442</td>
-        <td class="num">77</td>
-        <td class="num"><span style="color:var(--green);font-weight:600">13.0%</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>1.00</td>
+        <td>¥1,749</td>
+        
       </tr>
       <tr>
         <td class="store-name">泰州万象城</td>
-        <td class="num">¥9,207</td>
-        <td>¥7,300</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">126.1%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:100.0%"></div></div></td>
-        <td><span class="yoy-down">-56.8%</span></td>
-        <td class="num" style="color:#9333ea;font-weight:600">¥1,206</td>
-        <td class="num">¥309</td>
+        <td class="num">¥1,406</td>
+        <td>¥1.5万</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">9.3%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:9.3%"></div></div></td>
+        <td><span class="yoy-down">-68.5%</span></td>
+        <td class="num" style="color:#9333ea;font-weight:600"><span style="color:var(--red);font-weight:700">¥0</span></td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td class="num">¥599</td>
-        <td class="num">¥781</td>
-        <td>1.30</td>
-        <td>¥460</td>
-        <td class="num">192</td>
-        <td class="num"><span style="color:var(--red);font-weight:600">10.4%</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num">¥499</td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>1.00</td>
+        <td>¥352</td>
+        
       </tr>
       <tr>
-        <td class="store-name">扬州京华城</td>
-        <td class="num">¥8,348</td>
-        <td>¥7,300</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">114.4%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:100.0%"></div></div></td>
-        <td><span class="yoy-down">-58.5%</span></td>
-        <td class="num" style="color:#9333ea;font-weight:600">¥948</td>
-        <td class="num">¥737</td>
-        <td class="num">¥629</td>
-        <td class="num">¥1,098</td>
+        <td class="store-name">徐州苏宁</td>
+        <td class="num">¥1,400</td>
+        <td>¥1.5万</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">9.3%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:9.3%"></div></div></td>
+        <td><span class="yoy-down">-77.5%</span></td>
+        <td class="num" style="color:#9333ea;font-weight:600">¥314</td>
+        <td class="num">¥259</td>
+        <td class="num">¥314</td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td>1.50</td>
-        <td>¥534</td>
-        <td class="num">153</td>
-        <td class="num"><span style="color:var(--red);font-weight:600">10.5%</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>1.00</td>
+        <td>¥280</td>
+        
       </tr>
       <tr>
         <td class="store-name">扬州万象汇</td>
-        <td class="num">¥7,505</td>
-        <td>¥7,100</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">105.7%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:100.0%"></div></div></td>
-        <td><span class="yoy-down">-67.3%</span></td>
-        <td class="num" style="color:#9333ea;font-weight:600">¥629</td>
-        <td class="num">¥373</td>
-        <td class="num">¥629</td>
-        <td class="num">¥269</td>
-        <td class="num">¥181</td>
-        <td>1.31</td>
-        <td>¥577</td>
-        <td class="num">79</td>
-        <td class="num"><span style="color:var(--green);font-weight:600">16.5%</span></td>
+        <td class="num">¥497</td>
+        <td>¥1.4万</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">3.4%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:3.4%"></div></div></td>
+        <td><span class="yoy-down">-91.3%</span></td>
+        <td class="num" style="color:#9333ea;font-weight:600"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num">¥119</td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>1.50</td>
+        <td>¥248</td>
+        
       </tr>
       <tr>
         <td class="store-name">连云港苏宁</td>
-        <td class="num">¥3,702</td>
-        <td>¥3,800</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">97.4%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:97.4%"></div></div></td>
-        <td><span class="yoy-down">-61.0%</span></td>
+        <td class="num">¥173</td>
+        <td>¥7,800</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">2.2%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:2.2%"></div></div></td>
+        <td><span class="yoy-down">-95.7%</span></td>
         <td class="num" style="color:#9333ea;font-weight:600"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td class="num">¥309</td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td>1.14</td>
-        <td>¥529</td>
-        <td class="num">89</td>
-        <td class="num"><span style="color:var(--red);font-weight:600">7.9%</span></td>
+        <td class="num">¥173</td>
+        <td>1.00</td>
+        <td>¥173</td>
+        
       </tr>
       <tr>
-        <td class="store-name">盐城聚龙湖金鹰</td>
-        <td class="num">¥4,815</td>
-        <td>¥5,900</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">81.6%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:81.6%"></div></div></td>
-        <td><span class="yoy-down">-73.9%</span></td>
-        <td class="num" style="color:#9333ea;font-weight:600">¥1,863</td>
+        <td class="store-name">扬州京华城</td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td class="num">¥314</td>
+        <td>¥1.5万</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">0.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:0.0%"></div></div></td>
+        <td><span class="yoy-down">-100.0%</span></td>
+        <td class="num" style="color:#9333ea;font-weight:600"><span style="color:var(--red);font-weight:700">¥0</span></td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td class="num">¥2,100</td>
-        <td>1.08</td>
-        <td>¥465</td>
-        <td class="num">37</td>
-        <td class="num"><span style="color:var(--green);font-weight:600">35.1%</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>0.00</td>
+        <td>¥0</td>
+        
+      </tr>
+      <tr>
+        <td class="store-name">扬州江都金鹰</td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>¥6,500</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">0.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:0.0%"></div></div></td>
+        <td><span class="yoy-down">-100.0%</span></td>
+        <td class="num" style="color:#9333ea;font-weight:600"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>0.00</td>
+        <td>¥0</td>
+        
+      </tr>
+      <tr>
+        <td class="store-name">淮安新亚</td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>¥4,300</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">0.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:0.0%"></div></div></td>
+        <td><span class="yoy-down">-100.0%</span></td>
+        <td class="num" style="color:#9333ea;font-weight:600"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>0.00</td>
+        <td>¥0</td>
+        
       </tr>
       <tr>
         <td class="store-name">淮安万象城</td>
-        <td class="num">¥1,184</td>
-        <td>¥5,500</td>
-        <td class="rate-bar-cell"><span style="color:var(--red)">21.5%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:21.5%"></div></div></td>
-        <td><span class="yoy-down">-96.6%</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>¥1.1万</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">0.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:0.0%"></div></div></td>
+        <td><span class="yoy-down">-100.0%</span></td>
         <td class="num" style="color:#9333ea;font-weight:600"><span style="color:var(--red);font-weight:700">¥0</span></td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
         <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-        <td>1.20</td>
-        <td>¥237</td>
-        <td class="num">62</td>
-        <td class="num"><span style="color:var(--red);font-weight:600">8.1%</span></td>
+        <td>0.00</td>
+        <td>¥0</td>
+        
+      </tr>
+      <tr>
+        <td class="store-name">盐城大有镜</td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>¥4,800</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">0.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:0.0%"></div></div></td>
+        <td><span class="yoy-down">-100.0%</span></td>
+        <td class="num" style="color:#9333ea;font-weight:600"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+        <td>0.00</td>
+        <td>¥0</td>
+        
       </tr>
 
       <tr style="background:#3B6FB8;color:#FFFFFF;font-weight:700">
         <td class="store-name">苏中北区域</td>
-        <td class="num">¥58,667</td>
-        <td>¥5.2万</td>
-        <td class="rate-bar-cell"><span style="color:var(--green)">113.3%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:100.0%"></div></div></td>
-        <td><span class="yoy-down">-69.2%</span></td>
-        <td class="num" style="color:#9333ea;font-weight:600">¥8,002</td>
-        <td class="num">¥4,327</td>
-        <td class="num">¥3,534</td>
-        <td class="num">¥3,392</td>
-        <td class="num">¥3,312</td>
-        <td>1.31</td>
-        <td>¥526</td>
-        <td class="num">959</td>
-        <td class="num"><span style="color:var(--green);font-weight:600">12.0%</span></td>
+        <td class="num">¥5,225</td>
+        <td>¥10.7万</td>
+        <td class="rate-bar-cell"><span style="color:var(--red)">4.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:4.9%"></div></div></td>
+        <td><span class="yoy-down">-89.1%</span></td>
+        <td class="num" style="color:#9333ea;font-weight:600">¥314</td>
+        <td class="num">¥378</td>
+        <td class="num">¥314</td>
+        <td class="num">¥499</td>
+        <td class="num">¥173</td>
+        <td>1.08</td>
+        <td>¥402</td>
+        
       </tr>
     </tbody>
   </table>
@@ -612,38 +601,21 @@ body { background: var(--bg-page); color: var(--text-primary); }
       <tbody>
 
         <tr>
-          <td class="store-name">文雅君</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥4,931</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥119<div style="font-size:10px;color:var(--text-sub);">月¥10,145</div></td>
-          <td class="num">6</td>
-          <td class="num">9</td>
-          <td class="num">1.50</td>
-          <td class="num">¥4,931</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥71,863</td>
-          <td>¥15.0万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">47.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:47.9%"></div></div></td>
-        </tr>
-        <tr>
           <td class="store-name">张荟奇</td>
           <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥2,124</td>
-          <td class="num" style="color:#D49A3A;font-weight:600">¥629</td>
-          <td class="num" style="color:var(--dash-dec);font-weight:600">¥629</td>
-          <td class="num" style="line-height:1.25;">¥254<div style="font-size:10px;color:var(--text-sub);">月¥7,626</div></td>
-          <td class="num">5</td>
-          <td class="num">6</td>
-          <td class="num">1.20</td>
-          <td class="num">¥2,124</td>
+          <td class="num">¥497</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥59,379</td>
+          <td class="num" style="line-height:1.25;">¥119<div style="font-size:10px;color:var(--text-sub);">月¥7,745</div></td>
+          <td class="num">2</td>
+          <td class="num">3</td>
+          <td class="num">1.50</td>
+          <td class="num">¥2,621</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥59,876</td>
           <td>¥15.0万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">39.6%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:39.6%"></div></div></td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">39.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:39.9%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">李婷1</td>
@@ -661,6 +633,23 @@ body { background: var(--bg-page); color: var(--text-primary); }
           <td class="num">¥44,572</td>
           <td>¥7.8万</td>
           <td class="rate-bar-cell"><span style="color:var(--green)">57.1%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:57.1%"></div></div></td>
+        </tr>
+        <tr>
+          <td class="store-name">文雅君</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥10,145</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥4,931</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥71,863</td>
+          <td>¥15.0万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">47.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:47.9%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">朱洪涛</td>
@@ -682,19 +671,19 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥7,055</td>
-          <td class="num">¥629</td>
-          <td class="num">¥629</td>
-          <td class="num" style="line-height:1.25;">¥373<div style="font-size:10px;color:rgba(255,255,255,.8)">月¥26,426</div></td>
-          <td class="num">11</td>
-          <td class="num">15</td>
-          <td class="num">1.36</td>
-          <td class="num">¥7,055</td>
+          <td class="num">¥497</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥221,611</td>
+          <td class="num" style="line-height:1.25;">¥119<div style="font-size:10px;color:rgba(255,255,255,.8)">月¥26,545</div></td>
+          <td class="num">2</td>
+          <td class="num">3</td>
+          <td class="num">1.50</td>
+          <td class="num">¥7,552</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥222,108</td>
           <td>¥52.8万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">42.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:42.0%"></div></div></td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">42.1%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:42.1%"></div></div></td>
         </tr>
       </tbody>
     </table>
@@ -726,55 +715,38 @@ body { background: var(--bg-page); color: var(--text-primary); }
       <tbody>
 
         <tr>
-          <td class="store-name">丁茜</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥4,306</td>
-          <td class="num" style="color:#D49A3A;font-weight:600">¥948</td>
-          <td class="num" style="color:var(--dash-dec);font-weight:600">¥629</td>
-          <td class="num" style="line-height:1.25;">¥408<div style="font-size:10px;color:var(--text-sub);">月¥1,728</div></td>
-          <td class="num">11</td>
-          <td class="num">16</td>
-          <td class="num">1.45</td>
-          <td class="num">¥4,306</td>
-          <td class="num">¥1,098</td>
-          <td class="num">¥1,098</td>
-          <td class="num">¥39,667</td>
-          <td>¥12.2万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">32.6%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:32.6%"></div></div></td>
-        </tr>
-        <tr>
-          <td class="store-name">李姣姣</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员（长期兼职）</td>
-          <td class="num">¥3,373</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥329<div style="font-size:10px;color:var(--text-sub);">月¥1,663</div></td>
-          <td class="num">4</td>
-          <td class="num">7</td>
-          <td class="num">1.75</td>
-          <td class="num">¥3,373</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥29,336</td>
-          <td>¥12.2万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">24.1%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:24.1%"></div></div></td>
-        </tr>
-        <tr>
           <td class="store-name">陆文一</td>
           <td style="font-size:11px;color:var(--text-sub)">初级店长</td>
-          <td class="num">¥669</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥3,259</div></td>
-          <td class="num">1</td>
-          <td class="num">1</td>
-          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥669</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num">¥19,403</td>
           <td>¥6.1万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">31.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:31.9%"></div></div></td>
+        </tr>
+        <tr>
+          <td class="store-name">丁茜</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,728</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥4,306</td>
+          <td class="num">¥1,098</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥39,667</td>
+          <td>¥12.2万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">32.6%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:32.6%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">董文兵</td>
@@ -810,19 +782,36 @@ body { background: var(--bg-page); color: var(--text-primary); }
           <td>¥12.2万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">43.2%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:43.2%"></div></div></td>
         </tr>
+        <tr>
+          <td class="store-name">李姣姣</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员（长期兼职）</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,663</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥3,373</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥29,336</td>
+          <td>¥12.2万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">24.1%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:24.1%"></div></div></td>
+        </tr>
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥8,348</td>
-          <td class="num">¥948</td>
-          <td class="num">¥629</td>
-          <td class="num" style="line-height:1.25;">¥737<div style="font-size:10px;color:rgba(255,255,255,.8)">月¥19,441</div></td>
-          <td class="num">16</td>
-          <td class="num">24</td>
-          <td class="num">1.50</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:rgba(255,255,255,.8)">月¥19,441</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">0.00</td>
           <td class="num">¥8,348</td>
           <td class="num">¥1,098</td>
-          <td class="num">¥1,098</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num">¥186,442</td>
           <td>¥54.8万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">34.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:34.0%"></div></div></td>
@@ -859,16 +848,16 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <tr>
           <td class="store-name">王伟</td>
           <td style="font-size:11px;color:var(--text-sub)">初级店长</td>
-          <td class="num">¥2,293</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥408<div style="font-size:10px;color:var(--text-sub);">月¥5,537</div></td>
-          <td class="num">5</td>
-          <td class="num">7</td>
-          <td class="num">1.40</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥5,537</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥2,293</td>
           <td class="num">¥408</td>
-          <td class="num">¥408</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num">¥28,898</td>
           <td>¥7.8万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">36.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:36.9%"></div></div></td>
@@ -876,13 +865,13 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <tr>
           <td class="store-name">邰宇</td>
           <td style="font-size:11px;color:var(--text-sub)">店员（长期兼职）</td>
-          <td class="num">¥1,704</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥1,157<div style="font-size:10px;color:var(--text-sub);">月¥2,211</div></td>
-          <td class="num">5</td>
-          <td class="num">7</td>
-          <td class="num">1.40</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥2,211</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥1,704</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
@@ -927,16 +916,16 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥3,997</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥1,565<div style="font-size:10px;color:rgba(255,255,255,.8)">月¥9,053</div></td>
-          <td class="num">10</td>
-          <td class="num">14</td>
-          <td class="num">1.40</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:rgba(255,255,255,.8)">月¥9,053</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">0.00</td>
           <td class="num">¥3,997</td>
           <td class="num">¥408</td>
-          <td class="num">¥408</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num">¥65,612</td>
           <td>¥23.5万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">27.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:27.9%"></div></div></td>
@@ -971,55 +960,55 @@ body { background: var(--bg-page); color: var(--text-primary); }
       <tbody>
 
         <tr>
+          <td class="store-name">王美玉</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num">¥458</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥3,062</div></td>
+          <td class="num">2</td>
+          <td class="num">2</td>
+          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">¥2,121</td>
+          <td class="num">¥599</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥56,570</td>
+          <td>¥12.2万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">46.5%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:46.5%"></div></div></td>
+        </tr>
+        <tr>
+          <td class="store-name">王丹</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num">¥449</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥5,770</div></td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">¥449</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥46,849</td>
+          <td>¥12.2万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">38.5%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:38.5%"></div></div></td>
+        </tr>
+        <tr>
           <td class="store-name">黄小莉1</td>
           <td style="font-size:11px;color:var(--text-sub)">初级店长</td>
-          <td class="num">¥3,605</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥309<div style="font-size:10px;color:var(--text-sub);">月¥1,805</div></td>
-          <td class="num">5</td>
-          <td class="num">5</td>
-          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,805</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥3,605</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num">¥41,895</td>
           <td>¥6.1万</td>
           <td class="rate-bar-cell"><span style="color:var(--green)">68.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:68.9%"></div></div></td>
-        </tr>
-        <tr>
-          <td class="store-name">王璐</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥3,158</td>
-          <td class="num" style="color:#D49A3A;font-weight:600">¥269</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥3,642</div></td>
-          <td class="num">8</td>
-          <td class="num">12</td>
-          <td class="num">1.50</td>
-          <td class="num">¥3,158</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥47,377</td>
-          <td>¥12.2万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">39.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:39.0%"></div></div></td>
-        </tr>
-        <tr>
-          <td class="store-name">王美玉</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥1,663</td>
-          <td class="num" style="color:#D49A3A;font-weight:600">¥244</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥3,062</div></td>
-          <td class="num">5</td>
-          <td class="num">7</td>
-          <td class="num">1.40</td>
-          <td class="num">¥1,663</td>
-          <td class="num">¥599</td>
-          <td class="num">¥599</td>
-          <td class="num">¥56,112</td>
-          <td>¥12.2万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">46.2%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:46.2%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">于小进</td>
@@ -1039,38 +1028,38 @@ body { background: var(--bg-page); color: var(--text-primary); }
           <td class="rate-bar-cell"><span style="color:var(--red)">39.6%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:39.6%"></div></div></td>
         </tr>
         <tr>
-          <td class="store-name">王丹</td>
+          <td class="store-name">王璐</td>
           <td style="font-size:11px;color:var(--text-sub)">店员</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥5,770</div></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥3,642</div></td>
           <td class="num">0</td>
           <td class="num">0</td>
           <td class="num">-</td>
+          <td class="num">¥3,158</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥46,400</td>
+          <td class="num">¥47,377</td>
           <td>¥12.2万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">38.2%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:38.2%"></div></div></td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">39.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:39.0%"></div></div></td>
         </tr>
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥8,426</td>
-          <td class="num">¥513</td>
+          <td class="num">¥907</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥309<div style="font-size:10px;color:rgba(255,255,255,.8)">月¥16,891</div></td>
-          <td class="num">18</td>
-          <td class="num">24</td>
-          <td class="num">1.33</td>
-          <td class="num">¥8,426</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:rgba(255,255,255,.8)">月¥16,891</div></td>
+          <td class="num">3</td>
+          <td class="num">3</td>
+          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">¥9,333</td>
           <td class="num">¥599</td>
-          <td class="num">¥599</td>
-          <td class="num">¥239,969</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥240,876</td>
           <td>¥54.7万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">43.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:43.9%"></div></div></td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">44.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:44.0%"></div></div></td>
         </tr>
       </tbody>
     </table>
@@ -1104,13 +1093,13 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <tr>
           <td class="store-name">钱晨</td>
           <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥4,494</td>
-          <td class="num" style="color:#D49A3A;font-weight:600">¥314</td>
-          <td class="num" style="color:var(--dash-dec);font-weight:600">¥314</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,431</div></td>
-          <td class="num">6</td>
-          <td class="num">6</td>
-          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥4,494</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
@@ -1121,16 +1110,16 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <tr>
           <td class="store-name">汤绚尧</td>
           <td style="font-size:11px;color:var(--text-sub)">店员（长期兼职）</td>
-          <td class="num">¥249</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥739</div></td>
-          <td class="num">1</td>
-          <td class="num">1</td>
-          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥249</td>
           <td class="num">¥249</td>
-          <td class="num">¥249</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num">¥19,943</td>
           <td>¥5.2万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">38.1%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:38.1%"></div></div></td>
@@ -1155,16 +1144,16 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥4,743</td>
-          <td class="num">¥314</td>
-          <td class="num">¥314</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:rgba(255,255,255,.8)">月¥2,827</div></td>
-          <td class="num">7</td>
-          <td class="num">7</td>
-          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">0.00</td>
           <td class="num">¥4,743</td>
           <td class="num">¥249</td>
-          <td class="num">¥249</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num">¥52,612</td>
           <td>¥15.7万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">33.5%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:33.5%"></div></div></td>
@@ -1201,53 +1190,19 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <tr>
           <td class="store-name">陈方</td>
           <td style="font-size:11px;color:var(--text-sub)">中级店长</td>
-          <td class="num">¥607</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥408</div></td>
-          <td class="num">2</td>
-          <td class="num">3</td>
-          <td class="num">1.50</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥607</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num">¥13,107</td>
           <td>¥5.9万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">22.3%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:22.3%"></div></div></td>
-        </tr>
-        <tr>
-          <td class="store-name">周小庆</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥338</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,353</div></td>
-          <td class="num">2</td>
-          <td class="num">2</td>
-          <td class="num" style="color:#dc2626">1.00</td>
-          <td class="num">¥338</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥28,198</td>
-          <td>¥11.7万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">24.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:24.0%"></div></div></td>
-        </tr>
-        <tr>
-          <td class="store-name">于思涵</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员（长期兼职）</td>
-          <td class="num">¥239</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,499</div></td>
-          <td class="num">1</td>
-          <td class="num">1</td>
-          <td class="num" style="color:#dc2626">1.00</td>
-          <td class="num">¥239</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥19,045</td>
-          <td>¥11.7万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">16.2%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:16.2%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">钱晓凡</td>
@@ -1266,16 +1221,50 @@ body { background: var(--bg-page); color: var(--text-primary); }
           <td>¥11.7万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">21.4%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:21.4%"></div></div></td>
         </tr>
+        <tr>
+          <td class="store-name">于思涵</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员（长期兼职）</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,499</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥239</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥19,045</td>
+          <td>¥11.7万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">16.2%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:16.2%"></div></div></td>
+        </tr>
+        <tr>
+          <td class="store-name">周小庆</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,353</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥338</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥28,198</td>
+          <td>¥11.7万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">24.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:24.0%"></div></div></td>
+        </tr>
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥1,184</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:rgba(255,255,255,.8)">月¥5,452</div></td>
-          <td class="num">5</td>
-          <td class="num">6</td>
-          <td class="num">1.20</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">0.00</td>
           <td class="num">¥1,184</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
@@ -1313,38 +1302,55 @@ body { background: var(--bg-page); color: var(--text-primary); }
       <tbody>
 
         <tr>
-          <td class="store-name">姜晶晶</td>
-          <td style="font-size:11px;color:var(--text-sub)">中级店长</td>
-          <td class="num">¥2,005</td>
+          <td class="store-name">nan</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员（长期兼职）</td>
+          <td class="num">¥173</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,250</div></td>
-          <td class="num">4</td>
-          <td class="num">5</td>
-          <td class="num">1.25</td>
-          <td class="num">¥2,005</td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,837</div></td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">¥173</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥38,698</td>
-          <td>¥9.5万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">40.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:40.9%"></div></div></td>
+          <td class="num">¥12,278</td>
+          <td>¥8.1万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">15.1%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:15.1%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">陈承玉</td>
           <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥1,697</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥309<div style="font-size:10px;color:var(--text-sub);">月¥618</div></td>
-          <td class="num">3</td>
-          <td class="num">3</td>
-          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥618</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥1,697</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num">¥28,511</td>
           <td>¥9.5万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">30.1%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:30.1%"></div></div></td>
+        </tr>
+        <tr>
+          <td class="store-name">姜晶晶</td>
+          <td style="font-size:11px;color:var(--text-sub)">中级店长</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,250</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥2,005</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥38,698</td>
+          <td>¥9.5万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">40.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:40.9%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">倪靖宇</td>
@@ -1363,37 +1369,20 @@ body { background: var(--bg-page); color: var(--text-primary); }
           <td>¥9.5万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">27.1%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:27.1%"></div></div></td>
         </tr>
-        <tr>
-          <td class="store-name">nan</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员（长期兼职）</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,837</div></td>
-          <td class="num">0</td>
-          <td class="num">0</td>
-          <td class="num">-</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥12,105</td>
-          <td>¥8.1万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">14.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:14.9%"></div></div></td>
-        </tr>
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥3,702</td>
+          <td class="num">¥173</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥309<div style="font-size:10px;color:rgba(255,255,255,.8)">月¥4,837</div></td>
-          <td class="num">7</td>
-          <td class="num">8</td>
-          <td class="num" style="color:#dc2626">1.14</td>
-          <td class="num">¥3,702</td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:rgba(255,255,255,.8)">月¥4,837</div></td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">¥3,875</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥104,989</td>
+          <td class="num">¥105,162</td>
           <td>¥36.5万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">28.8%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:28.8%"></div></div></td>
         </tr>
@@ -1427,32 +1416,49 @@ body { background: var(--bg-page); color: var(--text-primary); }
       <tbody>
 
         <tr>
-          <td class="store-name">公绪杰</td>
+          <td class="store-name">高畅</td>
           <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥6,517</td>
-          <td class="num" style="color:#D49A3A;font-weight:600">¥2,303</td>
-          <td class="num" style="color:var(--dash-dec);font-weight:600">¥909</td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,982</div></td>
-          <td class="num">7</td>
-          <td class="num">8</td>
-          <td class="num" style="color:#dc2626">1.14</td>
-          <td class="num">¥6,517</td>
+          <td class="num">¥801</td>
+          <td class="num" style="color:#D49A3A;font-weight:600">¥314</td>
+          <td class="num" style="color:var(--dash-dec);font-weight:600">¥314</td>
+          <td class="num" style="line-height:1.25;">¥259<div style="font-size:10px;color:var(--text-sub);">月¥2,208</div></td>
+          <td class="num">4</td>
+          <td class="num">4</td>
+          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">¥801</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥43,612</td>
+          <td class="num">¥32,241</td>
           <td>¥12.2万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">35.8%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:35.8%"></div></div></td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">26.5%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:26.5%"></div></div></td>
+        </tr>
+        <tr>
+          <td class="store-name">李文文</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num">¥599</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥3,230</div></td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">¥599</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥42,286</td>
+          <td>¥12.2万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">34.7%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:34.7%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">李楚</td>
           <td style="font-size:11px;color:var(--text-sub)">中级店长</td>
-          <td class="num">¥2,393</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥2,862</div></td>
-          <td class="num">4</td>
-          <td class="num">7</td>
-          <td class="num">1.75</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥2,393</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
@@ -1461,15 +1467,32 @@ body { background: var(--bg-page); color: var(--text-primary); }
           <td class="rate-bar-cell"><span style="color:var(--green)">52.3%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:52.3%"></div></div></td>
         </tr>
         <tr>
+          <td class="store-name">公绪杰</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,982</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥6,517</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥43,612</td>
+          <td>¥12.2万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">35.8%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:35.8%"></div></div></td>
+        </tr>
+        <tr>
           <td class="store-name">朱晴晴</td>
           <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥1,933</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;">¥294<div style="font-size:10px;color:var(--text-sub);">月¥2,648</div></td>
-          <td class="num">3</td>
-          <td class="num">7</td>
-          <td class="num">2.33</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥2,648</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥1,933</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
@@ -1477,56 +1500,22 @@ body { background: var(--bg-page); color: var(--text-primary); }
           <td>¥12.2万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">35.2%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:35.2%"></div></div></td>
         </tr>
-        <tr>
-          <td class="store-name">高畅</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,949</div></td>
-          <td class="num">0</td>
-          <td class="num">0</td>
-          <td class="num">-</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥31,440</td>
-          <td>¥12.2万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">25.8%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:25.8%"></div></div></td>
-        </tr>
-        <tr>
-          <td class="store-name">李文文</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥3,230</div></td>
-          <td class="num">0</td>
-          <td class="num">0</td>
-          <td class="num">-</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥41,687</td>
-          <td>¥12.2万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">34.2%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:34.2%"></div></div></td>
-        </tr>
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥10,843</td>
-          <td class="num">¥2,303</td>
-          <td class="num">¥909</td>
-          <td class="num" style="line-height:1.25;">¥294<div style="font-size:10px;color:rgba(255,255,255,.8)">月¥12,672</div></td>
-          <td class="num">14</td>
-          <td class="num">22</td>
-          <td class="num">1.57</td>
-          <td class="num">¥10,843</td>
+          <td class="num">¥1,400</td>
+          <td class="num">¥314</td>
+          <td class="num">¥314</td>
+          <td class="num" style="line-height:1.25;">¥259<div style="font-size:10px;color:rgba(255,255,255,.8)">月¥12,931</div></td>
+          <td class="num">5</td>
+          <td class="num">5</td>
+          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">¥12,243</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥191,486</td>
+          <td class="num">¥192,886</td>
           <td>¥54.8万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">34.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:34.9%"></div></div></td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">35.2%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:35.2%"></div></div></td>
         </tr>
       </tbody>
     </table>
@@ -1558,55 +1547,21 @@ body { background: var(--bg-page); color: var(--text-primary); }
       <tbody>
 
         <tr>
-          <td class="store-name">薛程</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥1,100</td>
-          <td class="num" style="color:#D49A3A;font-weight:600">¥314</td>
-          <td class="num" style="color:var(--dash-dec);font-weight:600">¥314</td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥957</div></td>
-          <td class="num">4</td>
-          <td class="num">5</td>
-          <td class="num">1.25</td>
-          <td class="num">¥1,100</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥34,382</td>
-          <td>¥6.4万</td>
-          <td class="rate-bar-cell"><span style="color:var(--green)">53.4%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:53.4%"></div></div></td>
-        </tr>
-        <tr>
           <td class="store-name">陈冬玲</td>
           <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥847</td>
-          <td class="num" style="color:#D49A3A;font-weight:600">¥1,549</td>
+          <td class="num">¥1,749</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥2,247</div></td>
-          <td class="num">4</td>
-          <td class="num">4</td>
+          <td class="num">1</td>
+          <td class="num">1</td>
           <td class="num" style="color:#dc2626">1.00</td>
-          <td class="num">¥847</td>
+          <td class="num">¥2,596</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥37,318</td>
+          <td class="num">¥39,067</td>
           <td>¥10.7万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">34.8%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:34.8%"></div></div></td>
-        </tr>
-        <tr>
-          <td class="store-name">史曼</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥768</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥5,261</div></td>
-          <td class="num">2</td>
-          <td class="num">2</td>
-          <td class="num" style="color:#dc2626">1.00</td>
-          <td class="num">¥768</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥38,574</td>
-          <td>¥10.7万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">35.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:35.9%"></div></div></td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">36.4%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:36.4%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">李尊</td>
@@ -1624,6 +1579,40 @@ body { background: var(--bg-page); color: var(--text-primary); }
           <td class="num">¥5,307</td>
           <td>¥5.4万</td>
           <td class="rate-bar-cell"><span style="color:var(--red)">9.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:9.9%"></div></div></td>
+        </tr>
+        <tr>
+          <td class="store-name">史曼</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥5,261</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥768</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥38,574</td>
+          <td>¥10.7万</td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">35.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:35.9%"></div></div></td>
+        </tr>
+        <tr>
+          <td class="store-name">薛程</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥957</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥1,100</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥34,382</td>
+          <td>¥6.4万</td>
+          <td class="rate-bar-cell"><span style="color:var(--green)">53.4%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:53.4%"></div></div></td>
         </tr>
         <tr>
           <td class="store-name">张宁</td>
@@ -1645,19 +1634,19 @@ body { background: var(--bg-page); color: var(--text-primary); }
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥2,715</td>
-          <td class="num">¥1,863</td>
-          <td class="num">¥314</td>
+          <td class="num">¥1,749</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:rgba(255,255,255,.8)">月¥10,180</div></td>
-          <td class="num">10</td>
-          <td class="num">11</td>
-          <td class="num" style="color:#dc2626">1.10</td>
-          <td class="num">¥2,715</td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">¥4,464</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥149,056</td>
+          <td class="num">¥150,805</td>
           <td>¥44.0万</td>
-          <td class="rate-bar-cell"><span style="color:var(--red)">33.9%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:33.9%"></div></div></td>
+          <td class="rate-bar-cell"><span style="color:var(--red)">34.3%</span><div class="rate-bar-mini"><div class="fill fill-rate-red" style="width:34.3%"></div></div></td>
         </tr>
       </tbody>
     </table>
@@ -1689,32 +1678,15 @@ body { background: var(--bg-page); color: var(--text-primary); }
       <tbody>
 
         <tr>
-          <td class="store-name">潘玲玲</td>
-          <td style="font-size:11px;color:var(--text-sub)">店员</td>
-          <td class="num">¥2,355</td>
-          <td class="num" style="color:#D49A3A;font-weight:600">¥739</td>
-          <td class="num" style="color:var(--dash-dec);font-weight:600">¥739</td>
-          <td class="num" style="line-height:1.25;">¥739<div style="font-size:10px;color:var(--text-sub);">月¥1,018</div></td>
-          <td class="num">4</td>
-          <td class="num">5</td>
-          <td class="num">1.25</td>
-          <td class="num">¥2,355</td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
-          <td class="num">¥42,808</td>
-          <td>¥5.9万</td>
-          <td class="rate-bar-cell"><span style="color:var(--green)">73.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:73.0%"></div></div></td>
-        </tr>
-        <tr>
           <td class="store-name">张杰</td>
           <td style="font-size:11px;color:var(--text-sub)">高级运营专家</td>
-          <td class="num">¥949</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月<span style="color:var(--red);font-weight:700">¥0</span></div></td>
-          <td class="num">1</td>
-          <td class="num">1</td>
-          <td class="num" style="color:#dc2626">1.00</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
           <td class="num">¥949</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
@@ -1739,16 +1711,33 @@ body { background: var(--bg-page); color: var(--text-primary); }
           <td>¥5.9万</td>
           <td class="rate-bar-cell"><span style="color:var(--green)">59.8%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:59.8%"></div></div></td>
         </tr>
+        <tr>
+          <td class="store-name">潘玲玲</td>
+          <td style="font-size:11px;color:var(--text-sub)">店员</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:var(--text-sub);">月¥1,018</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">-</td>
+          <td class="num">¥2,355</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num">¥42,808</td>
+          <td>¥5.9万</td>
+          <td class="rate-bar-cell"><span style="color:var(--green)">73.0%</span><div class="rate-bar-mini"><div class="fill fill-rate-green" style="width:73.0%"></div></div></td>
+        </tr>
         <tr style="background:#10B981;color:#FFFFFF;font-weight:700">
           <td class="store-name">合计</td>
           <td>-</td>
-          <td class="num">¥3,304</td>
-          <td class="num">¥739</td>
-          <td class="num">¥739</td>
-          <td class="num" style="line-height:1.25;">¥739<div style="font-size:10px;color:rgba(255,255,255,.8)">月¥2,086</div></td>
-          <td class="num">5</td>
-          <td class="num">6</td>
-          <td class="num">1.20</td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
+          <td class="num" style="line-height:1.25;"><span style="color:var(--red);font-weight:700">¥0</span><div style="font-size:10px;color:rgba(255,255,255,.8)">月¥2,086</div></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">0.00</td>
           <td class="num">¥3,304</td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
           <td class="num"><span style="color:var(--red);font-weight:700">¥0</span></td>
