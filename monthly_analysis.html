@@ -209,13 +209,13 @@ function concTop(s){
   const [n,a,q]=ents[0];const pct=d.month_amt>0?a/d.month_amt*100:0;
   const c='TOP1产品「'+n+'」销售'+fmtAmt(a)+'（'+q+'件），占月销售'+pct.toFixed(1)+'%。';
   let o='';if(pct>25)o='TOP1单品依赖度过高（>25%），警惕库存不足和缺货风险，建议培养第二梯队爆款。';
-  // check 当月新品是否进入TOP10
+  // check 12月及以后上市新品是否进入TOP10
   const newProds=DATA['_new_products']||[];
   if(newProds.length>0){
     const top10Names=ents.slice(0,10).map(([k])=>k);
     const newInTop=newProds.filter(np=>top10Names.some(tn=>tn.includes(np)||np.includes(tn)));
-    if(newInTop.length>0)o+='当月新品「'+newInTop.join('、')+'」进入TOP10，表现突出，建议加大陈列和推荐力度。';
-    else o+='当月新品无一款进入TOP10，需关注新品陈列位置和推荐话术，加强新品首周曝光。';
+    if(newInTop.length>0)o+='12月及以后上市新品「'+newInTop.join('、')+'」进入TOP10，表现突出，建议加大陈列和推荐力度。';
+    else o+='12月及以后上市新品无一款进入TOP10，需关注新品陈列位置和推荐话术，加强新品首周曝光。';
   }
   // check 区域TOP10产品门店是否也在TOP10
   const rpd=(DATA['_products']||{})['_region']||{};
@@ -235,10 +235,10 @@ function concNew(key){
   const detailKey = isR ? '_region' : key;
   const na=d.new_amt||0, rate=d.new_rate||0, rRate=r.new_rate||0;
   const label = isR ? '区域' : key;
-  const c = label+'新品（12月上市新品）销售'+fmtAmt(na)+'，占月销售'+rate.toFixed(1)+'%（'+(isR?('区域'+rate.toFixed(1)):'区域'+rRate.toFixed(1))+'%）。';
+  const c = label+'新品（≥2026-12-01上市）销售'+fmtAmt(na)+'，占月销售'+rate.toFixed(1)+'%（'+(isR?('区域'+rate.toFixed(1)):'区域'+rRate.toFixed(1))+'%）。';
   let o='';
   if(!isR){
-    if(rate < rRate-1) o='新品占比低于区域'+(rRate-rate).toFixed(1)+'个百分点，建议加强当月新品首周陈列、堆头和导购主推话术。';
+    if(rate < rRate-1) o='新品占比低于区域'+(rRate-rate).toFixed(1)+'个百分点，建议加强12月及以后上市新品首周陈列、堆头和导购主推话术。';
     else if(rate > rRate+1) o='新品占比高于区域，新品推荐动销突出，保持并提炼陈列经验推广。';
     else o='新品占比与区域持平，维持当前新品铺货和推荐节奏。';
   } else {
