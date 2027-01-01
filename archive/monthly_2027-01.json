@@ -98,22 +98,22 @@
     ]
   },
   "扬州江都金鹰": {
-    "month_amt": 17136.0,
-    "mom": 1094.1,
+    "month_amt": 16617.0,
+    "mom": 1058.0,
     "mom_prev": 1435.0,
-    "yoy": -40.5,
+    "yoy": -42.3,
     "yoy_prev": 28789.0,
     "target": 370000.0,
-    "month_rate": 4.6,
-    "month_cnt": 46,
-    "month_qty": 70,
-    "month_atv": 372.52,
-    "month_jd": 1.52,
+    "month_rate": 4.5,
+    "month_cnt": 45,
+    "month_qty": 69,
+    "month_atv": 369.27,
+    "month_jd": 1.53,
     "month_wos": 1037.0,
     "new_amt": 2766.0,
     "new_qty": 14,
     "new_cnt": 14,
-    "new_rate": 16.1,
+    "new_rate": 16.6,
     "month_jl": 188.0,
     "month_lt": 477.77,
     "month_lt_qty": 2,
@@ -130,16 +130,16 @@
     "daily": [
       {
         "day": 1,
-        "amt": 17136.0,
+        "amt": 16617.0,
         "target": 11935.48,
-        "rate": 143.6,
+        "rate": 139.2,
         "yoy_amt": 28789.0,
-        "yoy_pct": -40.5,
+        "yoy_pct": -42.3,
         "lt": 477.77,
         "lt_qty": 2,
         "wos": 1037.0,
         "jl": 188.0,
-        "tx_cnt": 46
+        "tx_cnt": 45
       }
     ],
     "daily_prev": [
@@ -147,22 +147,22 @@
     ]
   },
   "泰州万象城": {
-    "month_amt": 76825.17,
-    "mom": 1444.5,
+    "month_amt": 77274.17,
+    "mom": 1453.6,
     "mom_prev": 4974.0,
-    "yoy": 12.5,
+    "yoy": 13.2,
     "yoy_prev": 68287.0,
     "target": 820000.0,
     "month_rate": 9.4,
     "month_cnt": 203,
-    "month_qty": 301,
-    "month_atv": 378.45,
-    "month_jd": 1.48,
+    "month_qty": 302,
+    "month_atv": 380.66,
+    "month_jd": 1.49,
     "month_wos": 2766.0,
-    "new_amt": 18136.98,
-    "new_qty": 95,
+    "new_amt": 18585.98,
+    "new_qty": 96,
     "new_cnt": 79,
-    "new_rate": 23.6,
+    "new_rate": 24.1,
     "month_jl": 2422.0,
     "month_lt": 2408.15,
     "month_lt_qty": 8,
@@ -179,11 +179,11 @@
     "daily": [
       {
         "day": 1,
-        "amt": 76825.17,
+        "amt": 77274.17,
         "target": 26451.61,
-        "rate": 290.4,
+        "rate": 292.1,
         "yoy_amt": 68287.0,
-        "yoy_pct": 12.5,
+        "yoy_pct": 13.2,
         "lt": 2408.15,
         "lt_qty": 8,
         "wos": 2766.0,
@@ -294,22 +294,22 @@
     ]
   },
   "连云港苏宁": {
-    "month_amt": 33038.0,
-    "mom": 293.8,
+    "month_amt": 33207.0,
+    "mom": 295.8,
     "mom_prev": 8389.0,
-    "yoy": -3.0,
+    "yoy": -2.5,
     "yoy_prev": 34067.0,
     "target": 420000.0,
     "month_rate": 7.9,
-    "month_cnt": 81,
-    "month_qty": 107,
-    "month_atv": 407.88,
+    "month_cnt": 82,
+    "month_qty": 108,
+    "month_atv": 404.96,
     "month_jd": 1.32,
     "month_wos": 0.0,
     "new_amt": 4229.12,
     "new_qty": 19,
     "new_cnt": 18,
-    "new_rate": 12.8,
+    "new_rate": 12.7,
     "month_jl": 676.0,
     "month_lt": 686.37,
     "month_lt_qty": 3,
@@ -326,16 +326,16 @@
     "daily": [
       {
         "day": 1,
-        "amt": 33038.0,
+        "amt": 33207.0,
         "target": 13548.39,
-        "rate": 243.9,
+        "rate": 245.1,
         "yoy_amt": 34067.0,
-        "yoy_pct": -3.0,
+        "yoy_pct": -2.5,
         "lt": 686.37,
         "lt_qty": 3,
         "wos": 0.0,
         "jl": 676.0,
-        "tx_cnt": 81
+        "tx_cnt": 82
       }
     ],
     "daily_prev": [
@@ -343,23 +343,23 @@
     ]
   },
   "徐州苏宁": {
-    "month_amt": 64222.0,
-    "mom": 1002.1,
+    "month_amt": 65416.36,
+    "mom": 1022.6,
     "mom_prev": 5827.0,
-    "yoy": -33.4,
+    "yoy": -32.2,
     "yoy_prev": 96476.5,
     "target": 920000.0,
-    "month_rate": 7.0,
-    "month_cnt": 168,
-    "month_qty": 231,
-    "month_atv": 382.27,
-    "month_jd": 1.38,
+    "month_rate": 7.1,
+    "month_cnt": 173,
+    "month_qty": 235,
+    "month_atv": 378.13,
+    "month_jd": 1.36,
     "month_wos": 648.0,
-    "new_amt": 21198.44,
-    "new_qty": 96,
-    "new_cnt": 76,
-    "new_rate": 33.0,
-    "month_jl": 646.0,
+    "new_amt": 21227.44,
+    "new_qty": 97,
+    "new_cnt": 77,
+    "new_rate": 32.4,
+    "month_jl": 932.0,
     "month_lt": 803.02,
     "month_lt_qty": 4,
     "month_qj": 0.0,
@@ -375,16 +375,16 @@
     "daily": [
       {
         "day": 1,
-        "amt": 64222.0,
+        "amt": 65416.36,
         "target": 29677.42,
-        "rate": 216.4,
+        "rate": 220.4,
         "yoy_amt": 96476.5,
-        "yoy_pct": -33.4,
+        "yoy_pct": -32.2,
         "lt": 803.02,
         "lt_qty": 4,
         "wos": 648.0,
-        "jl": 646.0,
-        "tx_cnt": 168
+        "jl": 932.0,
+        "tx_cnt": 173
       }
     ],
     "daily_prev": [
@@ -441,22 +441,22 @@
     ]
   },
   "盐城大有镜": {
-    "month_amt": 20181.0,
-    "mom": 2201.1,
+    "month_amt": 20480.0,
+    "mom": 2235.2,
     "mom_prev": 877.0,
-    "yoy": -29.9,
+    "yoy": -28.8,
     "yoy_prev": 28776.75,
     "target": 300000.0,
-    "month_rate": 6.7,
-    "month_cnt": 43,
-    "month_qty": 58,
-    "month_atv": 469.33,
-    "month_jd": 1.35,
+    "month_rate": 6.8,
+    "month_cnt": 44,
+    "month_qty": 59,
+    "month_atv": 465.45,
+    "month_jd": 1.34,
     "month_wos": 0.0,
     "new_amt": 1612.7,
     "new_qty": 12,
     "new_cnt": 10,
-    "new_rate": 8.0,
+    "new_rate": 7.9,
     "month_jl": 1205.0,
     "month_lt": 1195.33,
     "month_lt_qty": 3,
@@ -473,16 +473,16 @@
     "daily": [
       {
         "day": 1,
-        "amt": 20181.0,
+        "amt": 20480.0,
         "target": 9677.42,
-        "rate": 208.5,
+        "rate": 211.6,
         "yoy_amt": 28776.75,
-        "yoy_pct": -29.9,
+        "yoy_pct": -28.8,
         "lt": 1195.33,
         "lt_qty": 3,
         "wos": 0.0,
         "jl": 1205.0,
-        "tx_cnt": 43
+        "tx_cnt": 44
       }
     ],
     "daily_prev": [
@@ -490,14 +490,14 @@
     ]
   },
   "_region": {
-    "month_amt": 402812.17,
+    "month_amt": 404404.52999999997,
     "mom_prev": 37618.1,
     "yoy_prev": 586885.0,
     "target": 5600000.0,
-    "month_cnt": 965,
-    "month_qty": 1459,
+    "month_cnt": 971,
+    "month_qty": 1465,
     "month_wos": 11698.0,
-    "month_jl": 9959.0,
+    "month_jl": 10245.0,
     "month_lt": 10514.179999999998,
     "month_lt_qty": 39,
     "month_qj": 0.0,
@@ -510,23 +510,23 @@
     "month_sd_qty": 0,
     "month_cny_prod": 26188.05,
     "month_cny_prod_qty": 63,
-    "mom": 970.8,
-    "yoy": -31.4,
+    "mom": 975.0,
+    "yoy": -31.1,
     "month_rate": 7.2,
-    "month_atv": 417.42,
+    "month_atv": 416.48,
     "month_jd": 1.51,
-    "new_amt": 101487.36,
-    "new_qty": 494,
-    "new_cnt": 354,
+    "new_amt": 101965.36,
+    "new_qty": 496,
+    "new_cnt": 355,
     "new_rate": 25.2,
     "daily": [
       {
         "day": 1,
-        "amt": 402812.17,
+        "amt": 404404.53,
         "target": 180645.16,
-        "rate": 223.0,
+        "rate": 223.9,
         "yoy_amt": 586885.0,
-        "yoy_pct": -37.0,
+        "yoy_pct": -36.7,
         "lt": 10514.18,
         "lt_qty": 39
       }
@@ -573,7 +573,7 @@
       "CREATOR": 82.58
     },
     "扬州江都金鹰": {
-      "TECHNIC": 5638.34,
+      "TECHNIC": 5119.34,
       "NINJAGO": 2043.06,
       "LEL": 1971.11,
       "CITY": 1505.89,
@@ -639,7 +639,7 @@
       "TECHNIC": 2532.35,
       "MINECRAFT": 2169.53,
       "NINJAGO": 1527.0,
-      "LEL": 1329.59,
+      "LEL": 1498.59,
       "BOTANICALS": 1104.55,
       "FRIENDS": 993.08,
       "EDITIONS": 929.0,
@@ -651,8 +651,8 @@
     },
     "徐州苏宁": {
       "TECHNIC": 6200.48,
+      "ICONS": 5185.0,
       "NINJAGO": 4837.18,
-      "ICONS": 4616.0,
       "CITY": 4543.88,
       "LEL": 3782.75,
       "HARRY POTTER TM": 3674.98,
@@ -660,13 +660,14 @@
       "SUPER MARIO": 2573.22,
       "MONKIE KID": 2116.0,
       "SUPER HEROES": 2018.89,
-      "MINECRAFT": 1784.97,
+      "MINECRAFT": 1862.33,
       "BOTANICALS": 1381.67,
       "DUPLO": 976.84,
       "FRIENDS": 860.66,
       "CREATOR": 817.0,
       "EDITIONS": 789.0,
-      "JURASSIC WORLD": 569.0
+      "JURASSIC WORLD": 569.0,
+      "DISNEY ANIMATION": 519.0
     },
     "盐城聚龙湖金鹰": {
       "TECHNIC": 5944.85,
@@ -688,9 +689,9 @@
     },
     "盐城大有镜": {
       "NINJAGO": 8658.66,
+      "LEL": 1787.77,
       "CITY": 1778.59,
       "TECHNIC": 1557.0,
-      "LEL": 1488.77,
       "DISNEY ANIMATION": 1311.93,
       "HARRY POTTER TM": 1279.0,
       "EDITIONS": 889.0,
@@ -700,14 +701,14 @@
       "MINECRAFT": 78.4
     },
     "_region": {
-      "TECHNIC": 51430.7,
+      "TECHNIC": 50911.7,
       "NINJAGO": 42215.56,
       "CITY": 37726.52,
-      "ICONS": 27381.29,
-      "MINECRAFT": 21082.92,
-      "LEL": 20784.39,
+      "ICONS": 27950.29,
+      "LEL": 21252.39,
+      "MINECRAFT": 21160.28,
       "SPEED CHAMPIONS": 15291.89,
-      "DISNEY ANIMATION": 14536.51,
+      "DISNEY ANIMATION": 15055.51,
       "HARRY POTTER TM": 13144.39,
       "FRIENDS": 10386.8,
       "DUPLO": 9641.63,
@@ -1619,10 +1620,6 @@
         "amt": 1078.0,
         "qty": 2
       },
-      "宝马 M4 GT3 EVO 赛车": {
-        "amt": 1038.0,
-        "qty": 2
-      },
       "法拉利 488 Pista 跑车": {
         "amt": 1030.19,
         "qty": 2
@@ -1641,6 +1638,10 @@
       },
       "定制款福特野马GT赛车": {
         "amt": 767.37,
+        "qty": 1
+      },
+      "宝马 M4 GT3 EVO 赛车": {
+        "amt": 519.0,
         "qty": 1
       },
       "傲骨梅": {
@@ -1893,6 +1894,10 @@
         "amt": 929.0,
         "qty": 1
       },
+      "酷霸的慌乱比赛": {
+        "amt": 898.0,
+        "qty": 2
+      },
       "齐尔瓦的猿龙猛兽": {
         "amt": 895.0,
         "qty": 5
@@ -2094,10 +2099,6 @@
         "qty": 2
       },
       "芍药花束": {
-        "amt": 449.0,
-        "qty": 1
-      },
-      "酷霸的慌乱比赛": {
         "amt": 449.0,
         "qty": 1
       },
@@ -3011,6 +3012,10 @@
         "amt": 516.29,
         "qty": 1
       },
+      "高速列车": {
+        "amt": 507.0,
+        "qty": 3
+      },
       "迷你生物群系": {
         "amt": 471.71,
         "qty": 1
@@ -3070,10 +3075,6 @@
       "电动超跑": {
         "amt": 341.83,
         "qty": 4
-      },
-      "高速列车": {
-        "amt": 338.0,
-        "qty": 2
       },
       "草莓熊": {
         "amt": 319.0,
@@ -3281,6 +3282,10 @@
         "amt": 1765.88,
         "qty": 1
       },
+      "驯龙高手：没牙仔": {
+        "amt": 1707.0,
+        "qty": 3
+      },
       "街机弹珠机": {
         "amt": 1619.0,
         "qty": 1
@@ -3292,10 +3297,6 @@
       "齐天大圣终极变形机甲": {
         "amt": 1179.0,
         "qty": 1
-      },
-      "驯龙高手：没牙仔": {
-        "amt": 1138.0,
-        "qty": 2
       },
       "忍者双生泰坦机甲": {
         "amt": 1129.0,
@@ -3313,10 +3314,6 @@
         "amt": 974.71,
         "qty": 6
       },
-      "末影龙": {
-        "amt": 946.64,
-        "qty": 2
-      },
       "吉祥狮": {
         "amt": 864.96,
         "qty": 4
@@ -3326,8 +3323,8 @@
         "qty": 2
       },
       "系列 30": {
-        "amt": 804.0,
-        "qty": 28
+        "amt": 833.0,
+        "qty": 29
       },
       "法拉利车队HP夏尔·勒克莱尔头盔": {
         "amt": 789.0,
@@ -3393,6 +3390,10 @@
         "amt": 538.0,
         "qty": 2
       },
+      "安琪": {
+        "amt": 519.0,
+        "qty": 1
+      },
       "宝马 M4 GT3 EVO 赛车": {
         "amt": 519.0,
         "qty": 1
@@ -3410,6 +3411,10 @@
         "qty": 2
       },
       "向日葵花束": {
+        "amt": 469.0,
+        "qty": 1
+      },
+      "末影龙": {
         "amt": 469.0,
         "qty": 1
       },
@@ -3509,11 +3514,19 @@
         "amt": 310.35,
         "qty": 1
       },
+      "苦力怕": {
+        "amt": 286.0,
+        "qty": 1
+      },
       "赛车对战快艇": {
         "amt": 269.0,
         "qty": 1
       },
       "鲜花装饰香水瓶": {
+        "amt": 269.0,
+        "qty": 1
+      },
+      "鸡骑士": {
         "amt": 269.0,
         "qty": 1
       },
@@ -4153,6 +4166,10 @@
         "amt": 338.0,
         "qty": 2
       },
+      "圣诞袜": {
+        "amt": 299.0,
+        "qty": 1
+      },
       "熊猫观光巴士": {
         "amt": 252.72,
         "qty": 1
@@ -4367,17 +4384,17 @@
         "amt": 4324.83,
         "qty": 9
       },
-      "末影龙": {
-        "amt": 4238.28,
-        "qty": 9
-      },
-      "宝马 M4 GT3 EVO 赛车": {
-        "amt": 4152.0,
-        "qty": 8
+      "驯龙高手：没牙仔": {
+        "amt": 3990.88,
+        "qty": 7
       },
       "警用巡逻艇大追击": {
         "amt": 3862.03,
         "qty": 15
+      },
+      "末影龙": {
+        "amt": 3760.64,
+        "qty": 8
       },
       "足球": {
         "amt": 3716.0,
@@ -4388,8 +4405,12 @@
         "qty": 3
       },
       "系列 30": {
-        "amt": 3639.64,
-        "qty": 129
+        "amt": 3668.64,
+        "qty": 130
+      },
+      "宝马 M4 GT3 EVO 赛车": {
+        "amt": 3633.0,
+        "qty": 7
       },
       "乐高®哈利·波特系列-霍格沃兹城堡(豪华收藏版)": {
         "amt": 3525.98,
@@ -4399,17 +4420,13 @@
         "amt": 3479.0,
         "qty": 1
       },
-      "驯龙高手：没牙仔": {
-        "amt": 3421.88,
-        "qty": 6
+      "高速列车": {
+        "amt": 3427.71,
+        "qty": 21
       },
       "生命源龙": {
         "amt": 3264.75,
         "qty": 4
-      },
-      "高速列车": {
-        "amt": 3258.71,
-        "qty": 20
       },
       "迷你霍格沃茨城堡": {
         "amt": 3245.52,
@@ -4426,6 +4443,10 @@
       "熊猫观光巴士": {
         "amt": 3196.26,
         "qty": 12
+      },
+      "安琪": {
+        "amt": 3172.24,
+        "qty": 6
       },
       "定制款福特野马GT赛车": {
         "amt": 2991.37,
@@ -4450,10 +4471,6 @@
       "乐高® ǀ迪士尼乐园大街": {
         "amt": 2699.0,
         "qty": 1
-      },
-      "安琪": {
-        "amt": 2653.24,
-        "qty": 5
       },
       "《蝙蝠侠归来》蝙蝠战车": {
         "amt": 2583.89,
@@ -4615,6 +4632,10 @@
         "amt": 1516.73,
         "qty": 6
       },
+      "苦力怕": {
+        "amt": 1515.09,
+        "qty": 5
+      },
       "路易吉vs.酷霸Jr.": {
         "amt": 1510.1,
         "qty": 7
@@ -4667,6 +4688,10 @@
         "amt": 1317.0,
         "qty": 3
       },
+      "酷霸的慌乱比赛": {
+        "amt": 1305.27,
+        "qty": 3
+      },
       "马力欧卡丁车™：马力欧 ＆ 标准型卡丁车": {
         "amt": 1279.42,
         "qty": 1
@@ -4682,10 +4707,6 @@
       "消防车": {
         "amt": 1258.92,
         "qty": 5
-      },
-      "苦力怕": {
-        "amt": 1229.09,
-        "qty": 4
       },
       "帝国“兰姆达级”穿梭机": {
         "amt": 1189.07,
@@ -4754,6 +4775,10 @@
       "史蒂夫针叶林冒险": {
         "amt": 1028.1,
         "qty": 12
+      },
+      "鸡骑士": {
+        "amt": 1023.92,
+        "qty": 4
       },
       "水下探险": {
         "amt": 1012.72,
@@ -4835,10 +4860,6 @@
         "amt": 858.0,
         "qty": 2
       },
-      "酷霸的慌乱比赛": {
-        "amt": 856.27,
-        "qty": 2
-      },
       "恶魂站": {
         "amt": 839.0,
         "qty": 1
@@ -4910,10 +4931,6 @@
       "爱洛公主的迷你城堡": {
         "amt": 765.0,
         "qty": 5
-      },
-      "鸡骑士": {
-        "amt": 754.92,
-        "qty": 3
       },
       "旋风车队 - 垃圾回收车": {
         "amt": 751.44,
@@ -5271,6 +5288,10 @@
         "amt": 309.34,
         "qty": 1
       },
+      "圣诞袜": {
+        "amt": 299.0,
+        "qty": 1
+      },
       "爱心": {
         "amt": 288.93,
         "qty": 3
@@ -5582,102 +5603,146 @@
     }
   },
   "_guides": {
-    "扬州万象汇": [
+    "徐州苏宁": [
       {
-        "name": "文雅君",
-        "store": "扬州万象汇",
-        "title": "中级陈列专家",
-        "target": 88571.4285714286,
-        "m_sales": 12764.0,
-        "m_qty": 46,
-        "m_cnt": 24,
-        "m_atv": 531.83,
-        "m_jd": 1.92,
-        "m_wos": 779.0,
-        "m_lt": 246.8,
-        "m_lt_qty": 1,
-        "m_np": 4873.35,
-        "m_sd": 0.0,
-        "m_sd_qty": 0,
-        "m_cny_prod": 2306.0,
-        "m_cny_prod_qty": 4,
-        "m_rate": 14.4,
-        "m_prev": 2924.0,
-        "mom": 336.5
-      },
-      {
-        "name": "李婷1",
-        "store": "扬州万象汇",
-        "title": "中级店长",
-        "target": 44285.7142857143,
-        "m_sales": 12486.0,
-        "m_qty": 55,
-        "m_cnt": 9,
-        "m_atv": 1387.33,
-        "m_jd": 6.11,
+        "name": "朱晴晴",
+        "store": "徐州苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 17382.0,
+        "m_qty": 44,
+        "m_cnt": 32,
+        "m_atv": 543.19,
+        "m_jd": 1.38,
         "m_wos": 0,
         "m_lt": 0.0,
         "m_lt_qty": 0,
-        "m_np": 3297.0,
+        "m_np": 4264.15,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 1185.4,
+        "m_cny_prod_qty": 3,
+        "m_rate": 0,
+        "m_prev": 1475.0,
+        "mom": 1078.4
+      },
+      {
+        "name": "李楚",
+        "store": "徐州苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 14688.0,
+        "m_qty": 32,
+        "m_cnt": 28,
+        "m_atv": 524.57,
+        "m_jd": 1.14,
+        "m_wos": 0,
+        "m_lt": 538.0,
+        "m_lt_qty": 2,
+        "m_np": 4280.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 1548.0,
+        "m_cny_prod_qty": 2,
+        "m_rate": 0,
+        "m_prev": 1326.0,
+        "mom": 1007.7
+      },
+      {
+        "name": "公绪杰",
+        "store": "徐州苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 11681.0,
+        "m_qty": 40,
+        "m_cnt": 24,
+        "m_atv": 486.71,
+        "m_jd": 1.67,
+        "m_wos": 0,
+        "m_lt": 206.02,
+        "m_lt_qty": 1,
+        "m_np": 5643.72,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 713.48,
+        "m_cny_prod_qty": 2,
+        "m_rate": 0,
+        "m_prev": 1095.0,
+        "mom": 966.8
+      },
+      {
+        "name": "李文文",
+        "store": "徐州苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 10768.36,
+        "m_qty": 74,
+        "m_cnt": 55,
+        "m_atv": 195.79,
+        "m_jd": 1.35,
+        "m_wos": 229.0,
+        "m_lt": 59.0,
+        "m_lt_qty": 1,
+        "m_np": 4180.91,
         "m_sd": 0.0,
         "m_sd_qty": 0,
         "m_cny_prod": 0.0,
         "m_cny_prod_qty": 0,
-        "m_rate": 28.2,
+        "m_rate": 0,
         "m_prev": 0,
         "mom": null
       },
       {
-        "name": "张荟奇",
-        "store": "扬州万象汇",
-        "title": "店员",
-        "target": 88571.4285714286,
-        "m_sales": 9280.0,
-        "m_qty": 32,
-        "m_cnt": 24,
-        "m_atv": 386.67,
-        "m_jd": 1.33,
-        "m_wos": 0,
-        "m_lt": 627.93,
-        "m_lt_qty": 2,
-        "m_np": 2042.0,
-        "m_sd": 0.0,
-        "m_sd_qty": 0,
-        "m_cny_prod": 0.0,
-        "m_cny_prod_qty": 0,
-        "m_rate": 10.5,
-        "m_prev": 675.0,
-        "mom": 1274.8
-      },
-      {
-        "name": "朱洪涛",
-        "store": "扬州万象汇",
-        "title": "店员",
-        "target": 88571.4285714286,
-        "m_sales": 5104.0,
-        "m_qty": 16,
-        "m_cnt": 11,
-        "m_atv": 464.0,
-        "m_jd": 1.45,
-        "m_wos": 0,
+        "name": "高畅",
+        "store": "徐州苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 9702.0,
+        "m_qty": 38,
+        "m_cnt": 27,
+        "m_atv": 359.33,
+        "m_jd": 1.41,
+        "m_wos": 419.0,
         "m_lt": 0.0,
         "m_lt_qty": 0,
-        "m_np": 1940.62,
+        "m_np": 2669.66,
         "m_sd": 0.0,
         "m_sd_qty": 0,
-        "m_cny_prod": 0.0,
+        "m_cny_prod": 758.0,
+        "m_cny_prod_qty": 2,
+        "m_rate": 0,
+        "m_prev": 1754.0,
+        "mom": 453.1
+      },
+      {
+        "name": "WOS企微小程序-新场景",
+        "store": "徐州苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 0,
+        "m_qty": 0,
+        "m_cnt": 0,
+        "m_atv": 0,
+        "m_jd": 0,
+        "m_wos": 0,
+        "m_lt": 0,
+        "m_lt_qty": 0,
+        "m_np": 0,
+        "m_sd": 0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0,
         "m_cny_prod_qty": 0,
-        "m_rate": 5.8,
-        "m_prev": 868.0,
-        "mom": 488.0
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
       }
     ],
     "扬州京华城": [
       {
         "name": "王永群",
         "store": "扬州京华城",
-        "title": "初级培训专家",
-        "target": 142857.142857143,
+        "title": "",
+        "target": 0.0,
         "m_sales": 17978.0,
         "m_qty": 42,
         "m_cnt": 22,
@@ -5691,15 +5756,15 @@
         "m_sd_qty": 0,
         "m_cny_prod": 1498.0,
         "m_cny_prod_qty": 2,
-        "m_rate": 12.6,
+        "m_rate": 0,
         "m_prev": 1845.0,
         "mom": 874.4
       },
       {
         "name": "丁茜",
         "store": "扬州京华城",
-        "title": "储备陈列专家",
-        "target": 142857.142857143,
+        "title": "",
+        "target": 0.0,
         "m_sales": 12927.0,
         "m_qty": 45,
         "m_cnt": 26,
@@ -5713,15 +5778,15 @@
         "m_sd_qty": 0,
         "m_cny_prod": 2445.0,
         "m_cny_prod_qty": 5,
-        "m_rate": 9.0,
+        "m_rate": 0,
         "m_prev": 2221.0,
         "mom": 482.0
       },
       {
         "name": "陆文一",
         "store": "扬州京华城",
-        "title": "初级店长",
-        "target": 71428.5714285714,
+        "title": "",
+        "target": 0.0,
         "m_sales": 10773.0,
         "m_qty": 47,
         "m_cnt": 14,
@@ -5735,15 +5800,15 @@
         "m_sd_qty": 0,
         "m_cny_prod": 0.0,
         "m_cny_prod_qty": 0,
-        "m_rate": 15.1,
+        "m_rate": 0,
         "m_prev": 1019.0,
         "mom": 957.2
       },
       {
         "name": "董文兵",
         "store": "扬州京华城",
-        "title": "店员",
-        "target": 142857.142857143,
+        "title": "",
+        "target": 0.0,
         "m_sales": 10765.0,
         "m_qty": 38,
         "m_cnt": 22,
@@ -5757,83 +5822,37 @@
         "m_sd_qty": 0,
         "m_cny_prod": 1298.0,
         "m_cny_prod_qty": 2,
-        "m_rate": 7.5,
+        "m_rate": 0,
         "m_prev": 0,
         "mom": null
-      }
-    ],
-    "扬州江都金鹰": [
+      },
       {
-        "name": "王伟",
-        "store": "扬州江都金鹰",
-        "title": "初级店长",
-        "target": 30000.0,
-        "m_sales": 6559.0,
-        "m_qty": 23,
-        "m_cnt": 15,
-        "m_atv": 437.27,
-        "m_jd": 1.53,
+        "name": "李姣姣",
+        "store": "扬州京华城",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 8091.0,
+        "m_qty": 25,
+        "m_cnt": 18,
+        "m_atv": 449.5,
+        "m_jd": 1.39,
         "m_wos": 0,
-        "m_lt": 248.77,
+        "m_lt": -108.02,
         "m_lt_qty": 1,
-        "m_np": 1025.0,
+        "m_np": 828.0,
         "m_sd": 0.0,
         "m_sd_qty": 0,
-        "m_cny_prod": 549.0,
-        "m_cny_prod_qty": 1,
-        "m_rate": 21.9,
-        "m_prev": 159.0,
-        "mom": 4025.2
+        "m_cny_prod": 0.0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
       },
       {
-        "name": "邰宇",
-        "store": "扬州江都金鹰",
-        "title": "店员（长期兼职）",
-        "target": 60000.0,
-        "m_sales": 5320.0,
-        "m_qty": 22,
-        "m_cnt": 17,
-        "m_atv": 312.94,
-        "m_jd": 1.29,
-        "m_wos": 0,
-        "m_lt": 229.0,
-        "m_lt_qty": 1,
-        "m_np": 1045.0,
-        "m_sd": 0.0,
-        "m_sd_qty": 0,
-        "m_cny_prod": 529.0,
-        "m_cny_prod_qty": 1,
-        "m_rate": 8.9,
-        "m_prev": 907.0,
-        "mom": 486.5
-      },
-      {
-        "name": "朱奕然",
-        "store": "扬州江都金鹰",
-        "title": "店员",
-        "target": 60000.0,
-        "m_sales": 4990.0,
-        "m_qty": 22,
-        "m_cnt": 12,
-        "m_atv": 415.83,
-        "m_jd": 1.83,
-        "m_wos": 958.0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
-        "m_np": 617.0,
-        "m_sd": 0.0,
-        "m_sd_qty": 0,
-        "m_cny_prod": 229.0,
-        "m_cny_prod_qty": 1,
-        "m_rate": 8.3,
-        "m_prev": 240.0,
-        "mom": 1979.2
-      },
-      {
-        "name": "谭欣蔚",
-        "store": "扬州江都金鹰",
-        "title": "店员",
-        "target": 60000.0,
+        "name": "张婷婷",
+        "store": "扬州京华城",
+        "title": "",
+        "target": 0.0,
         "m_sales": 0,
         "m_qty": 0,
         "m_cnt": 0,
@@ -5847,7 +5866,7 @@
         "m_sd_qty": 0,
         "m_cny_prod": 0,
         "m_cny_prod_qty": 0,
-        "m_rate": 0.0,
+        "m_rate": 0,
         "m_prev": 0,
         "mom": null
       }
@@ -5856,8 +5875,8 @@
       {
         "name": "黄小莉1",
         "store": "泰州万象城",
-        "title": "初级店长",
-        "target": 42222.2222222222,
+        "title": "",
+        "target": 0.0,
         "m_sales": 20501.0,
         "m_qty": 69,
         "m_cnt": 53,
@@ -5871,15 +5890,15 @@
         "m_sd_qty": 0,
         "m_cny_prod": 1028.0,
         "m_cny_prod_qty": 2,
-        "m_rate": 48.6,
+        "m_rate": 0,
         "m_prev": 706.0,
         "mom": 2803.8
       },
       {
         "name": "王美玉",
         "store": "泰州万象城",
-        "title": "店员",
-        "target": 84444.4444444444,
+        "title": "",
+        "target": 0.0,
         "m_sales": 15283.0,
         "m_qty": 58,
         "m_cnt": 39,
@@ -5893,37 +5912,37 @@
         "m_sd_qty": 0,
         "m_cny_prod": 1185.4,
         "m_cny_prod_qty": 3,
-        "m_rate": 18.1,
+        "m_rate": 0,
         "m_prev": 2079.0,
         "mom": 635.1
       },
       {
         "name": "王璐",
         "store": "泰州万象城",
-        "title": "店员",
-        "target": 84444.4444444444,
-        "m_sales": 14334.0,
-        "m_qty": 56,
+        "title": "",
+        "target": 0.0,
+        "m_sales": 14783.0,
+        "m_qty": 57,
         "m_cnt": 33,
-        "m_atv": 434.36,
-        "m_jd": 1.7,
+        "m_atv": 447.97,
+        "m_jd": 1.73,
         "m_wos": 0,
         "m_lt": 0.0,
         "m_lt_qty": 0,
-        "m_np": 1920.93,
+        "m_np": 2369.93,
         "m_sd": 0.0,
         "m_sd_qty": 0,
         "m_cny_prod": 507.91,
         "m_cny_prod_qty": 1,
-        "m_rate": 17.0,
+        "m_rate": 0,
         "m_prev": 1122.0,
-        "mom": 1177.5
+        "mom": 1217.6
       },
       {
         "name": "王丹",
         "store": "泰州万象城",
-        "title": "店员",
-        "target": 84444.4444444444,
+        "title": "",
+        "target": 0.0,
         "m_sales": 12976.17,
         "m_qty": 53,
         "m_cnt": 30,
@@ -5937,15 +5956,15 @@
         "m_sd_qty": 0,
         "m_cny_prod": 458.0,
         "m_cny_prod_qty": 2,
-        "m_rate": 15.4,
+        "m_rate": 0,
         "m_prev": 1067.0,
         "mom": 1116.1
       },
       {
         "name": "于小进",
         "store": "泰州万象城",
-        "title": "店员",
-        "target": 84444.4444444444,
+        "title": "",
+        "target": 0.0,
         "m_sales": 10728.0,
         "m_qty": 53,
         "m_cnt": 38,
@@ -5959,97 +5978,7 @@
         "m_sd_qty": 0,
         "m_cny_prod": -112.0,
         "m_cny_prod_qty": 3,
-        "m_rate": 12.7,
-        "m_prev": 0,
-        "mom": null
-      }
-    ],
-    "淮安新亚": [
-      {
-        "name": "钱晨",
-        "store": "淮安新亚",
-        "title": "初级培训专家",
-        "target": 27500.0,
-        "m_sales": 6347.0,
-        "m_qty": 15,
-        "m_cnt": 12,
-        "m_atv": 528.92,
-        "m_jd": 1.25,
-        "m_wos": 0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
-        "m_np": 2631.05,
-        "m_sd": 0.0,
-        "m_sd_qty": 0,
-        "m_cny_prod": 434.05,
-        "m_cny_prod_qty": 2,
-        "m_rate": 23.1,
-        "m_prev": 158.0,
-        "mom": 3917.1
-      },
-      {
-        "name": "王毅",
-        "store": "淮安新亚",
-        "title": "中级陈列专家",
-        "target": 27500.0,
-        "m_sales": 5580.0,
-        "m_qty": 11,
-        "m_cnt": 9,
-        "m_atv": 620.0,
-        "m_jd": 1.22,
-        "m_wos": 529.0,
-        "m_lt": 269.0,
-        "m_lt_qty": 1,
-        "m_np": 1456.0,
-        "m_sd": 0.0,
-        "m_sd_qty": 0,
-        "m_cny_prod": 1456.0,
-        "m_cny_prod_qty": 4,
-        "m_rate": 20.3,
-        "m_prev": 529.0,
-        "mom": 954.8
-      },
-      {
-        "name": "汤绚尧",
-        "store": "淮安新亚",
-        "title": "店员（长期兼职）",
-        "target": 27500.0,
-        "m_sales": 1901.0,
-        "m_qty": 9,
-        "m_cnt": 7,
-        "m_atv": 271.57,
-        "m_jd": 1.29,
-        "m_wos": 0,
-        "m_lt": 0.0,
-        "m_lt_qty": 0,
-        "m_np": 647.0,
-        "m_sd": 0.0,
-        "m_sd_qty": 0,
-        "m_cny_prod": 438.0,
-        "m_cny_prod_qty": 2,
-        "m_rate": 6.9,
-        "m_prev": 0,
-        "mom": null
-      },
-      {
-        "name": "雍善淼",
-        "store": "淮安新亚",
-        "title": "店员",
-        "target": 27500.0,
-        "m_sales": 0,
-        "m_qty": 0,
-        "m_cnt": 0,
-        "m_atv": 0,
-        "m_jd": 0,
-        "m_wos": 0,
-        "m_lt": 0,
-        "m_lt_qty": 0,
-        "m_np": 0,
-        "m_sd": 0,
-        "m_sd_qty": 0,
-        "m_cny_prod": 0,
-        "m_cny_prod_qty": 0,
-        "m_rate": 0.0,
+        "m_rate": 0,
         "m_prev": 0,
         "mom": null
       }
@@ -6058,8 +5987,8 @@
       {
         "name": "钱晓凡",
         "store": "淮安万象城",
-        "title": "店员",
-        "target": 74285.7142857143,
+        "title": "",
+        "target": 0.0,
         "m_sales": 12010.0,
         "m_qty": 42,
         "m_cnt": 32,
@@ -6073,15 +6002,15 @@
         "m_sd_qty": 0,
         "m_cny_prod": 229.0,
         "m_cny_prod_qty": 1,
-        "m_rate": 16.2,
+        "m_rate": 0,
         "m_prev": 767.0,
         "mom": 1465.8
       },
       {
         "name": "周小庆",
         "store": "淮安万象城",
-        "title": "店员",
-        "target": 74285.7142857143,
+        "title": "",
+        "target": 0.0,
         "m_sales": 8316.0,
         "m_qty": 45,
         "m_cnt": 34,
@@ -6095,15 +6024,15 @@
         "m_sd_qty": 0,
         "m_cny_prod": 0.0,
         "m_cny_prod_qty": 0,
-        "m_rate": 11.2,
+        "m_rate": 0,
         "m_prev": 0,
         "mom": null
       },
       {
         "name": "于思涵",
         "store": "淮安万象城",
-        "title": "店员（长期兼职）",
-        "target": 74285.7142857143,
+        "title": "",
+        "target": 0.0,
         "m_sales": 5951.0,
         "m_qty": 29,
         "m_cnt": 20,
@@ -6117,15 +6046,15 @@
         "m_sd_qty": 0,
         "m_cny_prod": 443.0,
         "m_cny_prod_qty": 2,
-        "m_rate": 8.0,
+        "m_rate": 0,
         "m_prev": 89.0,
         "mom": 6586.5
       },
       {
         "name": "陈方",
         "store": "淮安万象城",
-        "title": "中级店长",
-        "target": 37142.8571428571,
+        "title": "",
+        "target": 0.0,
         "m_sales": 3341.0,
         "m_qty": 9,
         "m_cnt": 6,
@@ -6139,9 +6068,549 @@
         "m_sd_qty": 0,
         "m_cny_prod": 519.0,
         "m_cny_prod_qty": 1,
-        "m_rate": 9.0,
+        "m_rate": 0,
         "m_prev": 457.0,
         "mom": 631.1
+      }
+    ],
+    "连云港苏宁": [
+      {
+        "name": "姜晶晶",
+        "store": "连云港苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 13903.0,
+        "m_qty": 37,
+        "m_cnt": 29,
+        "m_atv": 479.41,
+        "m_jd": 1.28,
+        "m_wos": 0,
+        "m_lt": 269.0,
+        "m_lt_qty": 1,
+        "m_np": 866.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 549.0,
+        "m_cny_prod_qty": 1,
+        "m_rate": 0,
+        "m_prev": 6866.0,
+        "mom": 102.5
+      },
+      {
+        "name": "倪靖宇",
+        "store": "连云港苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 9296.0,
+        "m_qty": 24,
+        "m_cnt": 19,
+        "m_atv": 489.26,
+        "m_jd": 1.26,
+        "m_wos": 0,
+        "m_lt": 202.24,
+        "m_lt_qty": 1,
+        "m_np": 736.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0.0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 1245.0,
+        "mom": 646.7
+      },
+      {
+        "name": "陈承玉",
+        "store": "连云港苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 7658.0,
+        "m_qty": 32,
+        "m_cnt": 19,
+        "m_atv": 403.05,
+        "m_jd": 1.68,
+        "m_wos": 0,
+        "m_lt": 215.13,
+        "m_lt_qty": 1,
+        "m_np": 2548.12,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 1788.61,
+        "m_cny_prod_qty": 3,
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
+      },
+      {
+        "name": "张宇轩",
+        "store": "连云港苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 1591.0,
+        "m_qty": 9,
+        "m_cnt": 9,
+        "m_atv": 176.78,
+        "m_jd": 1.0,
+        "m_wos": 0,
+        "m_lt": 0.0,
+        "m_lt_qty": 0,
+        "m_np": 79.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0.0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
+      },
+      {
+        "name": "朱圆圆",
+        "store": "连云港苏宁",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 0,
+        "m_qty": 0,
+        "m_cnt": 0,
+        "m_atv": 0,
+        "m_jd": 0,
+        "m_wos": 0,
+        "m_lt": 0,
+        "m_lt_qty": 0,
+        "m_np": 0,
+        "m_sd": 0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
+      }
+    ],
+    "盐城聚龙湖金鹰": [
+      {
+        "name": "张宁",
+        "store": "盐城聚龙湖金鹰",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 10994.0,
+        "m_qty": 38,
+        "m_cnt": 26,
+        "m_atv": 422.85,
+        "m_jd": 1.46,
+        "m_wos": 0,
+        "m_lt": -640.0,
+        "m_lt_qty": 1,
+        "m_np": 2620.62,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 984.2,
+        "m_cny_prod_qty": 2,
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
+      },
+      {
+        "name": "史曼",
+        "store": "盐城聚龙湖金鹰",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 10444.0,
+        "m_qty": 53,
+        "m_cnt": 30,
+        "m_atv": 348.13,
+        "m_jd": 1.77,
+        "m_wos": 229.0,
+        "m_lt": 0.0,
+        "m_lt_qty": 0,
+        "m_np": 2577.72,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 977.0,
+        "m_cny_prod_qty": 3,
+        "m_rate": 0,
+        "m_prev": 1142.1,
+        "mom": 814.5
+      },
+      {
+        "name": "陈冬玲",
+        "store": "盐城聚龙湖金鹰",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 8357.0,
+        "m_qty": 34,
+        "m_cnt": 23,
+        "m_atv": 363.35,
+        "m_jd": 1.48,
+        "m_wos": 0,
+        "m_lt": 1068.0,
+        "m_lt_qty": 2,
+        "m_np": 883.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 229.0,
+        "m_cny_prod_qty": 1,
+        "m_rate": 0,
+        "m_prev": 328.0,
+        "mom": 2447.9
+      },
+      {
+        "name": "薛程",
+        "store": "盐城聚龙湖金鹰",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 6263.0,
+        "m_qty": 27,
+        "m_cnt": 23,
+        "m_atv": 272.3,
+        "m_jd": 1.17,
+        "m_wos": 799.0,
+        "m_lt": 229.0,
+        "m_lt_qty": 1,
+        "m_np": 332.2,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 229.0,
+        "m_cny_prod_qty": 1,
+        "m_rate": 0,
+        "m_prev": 978.0,
+        "mom": 540.4
+      },
+      {
+        "name": "李尊",
+        "store": "盐城聚龙湖金鹰",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 0,
+        "m_qty": 0,
+        "m_cnt": 0,
+        "m_atv": 0,
+        "m_jd": 0,
+        "m_wos": 0,
+        "m_lt": 0,
+        "m_lt_qty": 0,
+        "m_np": 0,
+        "m_sd": 0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 237.0,
+        "mom": -100.0
+      }
+    ],
+    "盐城大有镜": [
+      {
+        "name": "顾季",
+        "store": "盐城大有镜",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 8453.0,
+        "m_qty": 17,
+        "m_cnt": 14,
+        "m_atv": 603.79,
+        "m_jd": 1.21,
+        "m_wos": 0,
+        "m_lt": 0.0,
+        "m_lt_qty": 0,
+        "m_np": 396.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0.0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 629.0,
+        "mom": 1243.9
+      },
+      {
+        "name": "潘玲玲",
+        "store": "盐城大有镜",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 7262.0,
+        "m_qty": 28,
+        "m_cnt": 18,
+        "m_atv": 403.44,
+        "m_jd": 1.56,
+        "m_wos": 0,
+        "m_lt": 306.33,
+        "m_lt_qty": 2,
+        "m_np": 868.7,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0.0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 248.0,
+        "mom": 2828.2
+      },
+      {
+        "name": "张杰",
+        "store": "盐城大有镜",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 3560.0,
+        "m_qty": 10,
+        "m_cnt": 9,
+        "m_atv": 395.56,
+        "m_jd": 1.11,
+        "m_wos": 0,
+        "m_lt": 889.0,
+        "m_lt_qty": 1,
+        "m_np": 348.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 229.0,
+        "m_cny_prod_qty": 1,
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
+      }
+    ],
+    "扬州万象汇": [
+      {
+        "name": "文雅君",
+        "store": "扬州万象汇",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 12764.0,
+        "m_qty": 46,
+        "m_cnt": 24,
+        "m_atv": 531.83,
+        "m_jd": 1.92,
+        "m_wos": 779.0,
+        "m_lt": 246.8,
+        "m_lt_qty": 1,
+        "m_np": 4873.35,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 2306.0,
+        "m_cny_prod_qty": 4,
+        "m_rate": 0,
+        "m_prev": 2924.0,
+        "mom": 336.5
+      },
+      {
+        "name": "李婷1",
+        "store": "扬州万象汇",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 12486.0,
+        "m_qty": 55,
+        "m_cnt": 9,
+        "m_atv": 1387.33,
+        "m_jd": 6.11,
+        "m_wos": 0,
+        "m_lt": 0.0,
+        "m_lt_qty": 0,
+        "m_np": 3297.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0.0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
+      },
+      {
+        "name": "张荟奇",
+        "store": "扬州万象汇",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 9280.0,
+        "m_qty": 32,
+        "m_cnt": 24,
+        "m_atv": 386.67,
+        "m_jd": 1.33,
+        "m_wos": 0,
+        "m_lt": 627.93,
+        "m_lt_qty": 2,
+        "m_np": 2042.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0.0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 675.0,
+        "mom": 1274.8
+      },
+      {
+        "name": "朱洪涛",
+        "store": "扬州万象汇",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 5104.0,
+        "m_qty": 16,
+        "m_cnt": 11,
+        "m_atv": 464.0,
+        "m_jd": 1.45,
+        "m_wos": 0,
+        "m_lt": 0.0,
+        "m_lt_qty": 0,
+        "m_np": 1940.62,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0.0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 868.0,
+        "mom": 488.0
+      }
+    ],
+    "扬州江都金鹰": [
+      {
+        "name": "王伟",
+        "store": "扬州江都金鹰",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 6559.0,
+        "m_qty": 23,
+        "m_cnt": 15,
+        "m_atv": 437.27,
+        "m_jd": 1.53,
+        "m_wos": 0,
+        "m_lt": 248.77,
+        "m_lt_qty": 1,
+        "m_np": 1025.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 549.0,
+        "m_cny_prod_qty": 1,
+        "m_rate": 0,
+        "m_prev": 159.0,
+        "mom": 4025.2
+      },
+      {
+        "name": "邰宇",
+        "store": "扬州江都金鹰",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 5320.0,
+        "m_qty": 22,
+        "m_cnt": 17,
+        "m_atv": 312.94,
+        "m_jd": 1.29,
+        "m_wos": 0,
+        "m_lt": 229.0,
+        "m_lt_qty": 1,
+        "m_np": 1045.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 529.0,
+        "m_cny_prod_qty": 1,
+        "m_rate": 0,
+        "m_prev": 907.0,
+        "mom": 486.5
+      },
+      {
+        "name": "朱奕然",
+        "store": "扬州江都金鹰",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 4471.0,
+        "m_qty": 21,
+        "m_cnt": 11,
+        "m_atv": 406.45,
+        "m_jd": 1.91,
+        "m_wos": 958.0,
+        "m_lt": 0.0,
+        "m_lt_qty": 0,
+        "m_np": 617.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 229.0,
+        "m_cny_prod_qty": 1,
+        "m_rate": 0,
+        "m_prev": 240.0,
+        "mom": 1762.9
+      },
+      {
+        "name": "谭欣蔚",
+        "store": "扬州江都金鹰",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 0,
+        "m_qty": 0,
+        "m_cnt": 0,
+        "m_atv": 0,
+        "m_jd": 0,
+        "m_wos": 0,
+        "m_lt": 0,
+        "m_lt_qty": 0,
+        "m_np": 0,
+        "m_sd": 0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 0,
+        "m_cny_prod_qty": 0,
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
+      }
+    ],
+    "淮安新亚": [
+      {
+        "name": "钱晨",
+        "store": "淮安新亚",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 6347.0,
+        "m_qty": 15,
+        "m_cnt": 12,
+        "m_atv": 528.92,
+        "m_jd": 1.25,
+        "m_wos": 0,
+        "m_lt": 0.0,
+        "m_lt_qty": 0,
+        "m_np": 2631.05,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 434.05,
+        "m_cny_prod_qty": 2,
+        "m_rate": 0,
+        "m_prev": 158.0,
+        "mom": 3917.1
+      },
+      {
+        "name": "王毅",
+        "store": "淮安新亚",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 5580.0,
+        "m_qty": 11,
+        "m_cnt": 9,
+        "m_atv": 620.0,
+        "m_jd": 1.22,
+        "m_wos": 529.0,
+        "m_lt": 269.0,
+        "m_lt_qty": 1,
+        "m_np": 1456.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 1456.0,
+        "m_cny_prod_qty": 4,
+        "m_rate": 0,
+        "m_prev": 529.0,
+        "mom": 954.8
+      },
+      {
+        "name": "汤绚尧",
+        "store": "淮安新亚",
+        "title": "",
+        "target": 0.0,
+        "m_sales": 1901.0,
+        "m_qty": 9,
+        "m_cnt": 7,
+        "m_atv": 271.57,
+        "m_jd": 1.29,
+        "m_wos": 0,
+        "m_lt": 0.0,
+        "m_lt_qty": 0,
+        "m_np": 647.0,
+        "m_sd": 0.0,
+        "m_sd_qty": 0,
+        "m_cny_prod": 438.0,
+        "m_cny_prod_qty": 2,
+        "m_rate": 0,
+        "m_prev": 0,
+        "mom": null
       }
     ]
   },
@@ -6203,13 +6672,13 @@
     "month_amt": 0.0
   },
   "_new_products": [
+    "系列 30",
     "马力欧的水管跳跃！",
     "快乐沐浴：动物造型漂浮圈套装",
     "F1®赛车手与梅赛德斯-AMG赛车",
     "路易吉vs.酷霸Jr.",
     "太阳系行星轨道",
     "耀西与马力欧的家",
-    "系列 30",
     "与马力欧比赛",
     "芍药花束",
     "吉祥狮",
@@ -6471,6 +6940,11 @@
         "qty": 2
       },
       {
+        "name": "酷霸的慌乱比赛",
+        "amt": 898.0,
+        "qty": 2
+      },
+      {
         "name": "警用卡车和卧底警车",
         "amt": 868.0,
         "qty": 2
@@ -6499,11 +6973,6 @@
         "name": "2027年F1®大奖赛赛程",
         "amt": 649.0,
         "qty": 1
-      },
-      {
-        "name": "耀西与马力欧的家",
-        "amt": 607.09,
-        "qty": 2
       }
     ],
     "淮安新亚": [
@@ -6680,8 +7149,8 @@
       },
       {
         "name": "系列 30",
-        "amt": 804.0,
-        "qty": 28
+        "amt": 833.0,
+        "qty": 29
       },
       {
         "name": "霍格沃茨特快列车与 9¾ 站台",
@@ -6826,8 +7295,8 @@
       },
       {
         "name": "系列 30",
-        "amt": 3639.64,
-        "qty": 129
+        "amt": 3668.64,
+        "qty": 130
       },
       {
         "name": "熊猫观光巴士",
@@ -6864,7 +7333,7 @@
     },
     "扬州江都金鹰": {
       "flow": 0,
-      "cnt": 46,
+      "cnt": 45,
       "rate": null
     },
     "泰州万象城": {
@@ -6884,12 +7353,12 @@
     },
     "连云港苏宁": {
       "flow": 0,
-      "cnt": 81,
+      "cnt": 82,
       "rate": null
     },
     "徐州苏宁": {
       "flow": 0,
-      "cnt": 168,
+      "cnt": 173,
       "rate": null
     },
     "盐城聚龙湖金鹰": {
@@ -6899,12 +7368,12 @@
     },
     "盐城大有镜": {
       "flow": 0,
-      "cnt": 43,
+      "cnt": 44,
       "rate": null
     },
     "_region": {
       "flow": 0,
-      "cnt": 965,
+      "cnt": 971,
       "rate": null
     }
   },
@@ -6926,6 +7395,7 @@
       "盐城大有镜"
     ],
     "new_product_since": "2026-12-01",
+    "show_guide_target": false,
     "closed_stores": {}
   }
 }
